@@ -1,0 +1,3399 @@
+{
+ "animal": "frogs",
+ "title": "Frogs and toads (order Anura)",
+ "built": "2026-11-30",
+ "sources": {
+  "checklist": "GBIF Backbone Taxonomy, taxon 952 (https://www.gbif.org/species/952)",
+  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included"
+ },
+ "count": 130,
+ "species": [
+  {
+   "id": "Avitabatrachus_uliana",
+   "scientificName": "Avitabatrachus uliana",
+   "authority": "Báez et al., 2000",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Avitabatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8468718,
+    "wikidata": "Q4828995",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Aygroua_anoualensis",
+   "scientificName": "Aygroua anoualensis",
+   "authority": "Jones et al., 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Aygroua"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8576997,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Beelzebufo_ampinga",
+   "scientificName": "Beelzebufo ampinga",
+   "authority": "Evans et al., 2008",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Beelzebufo"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964784,
+    "wikidata": "Q18822516",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Cordicephalus_gracilis",
+   "scientificName": "Cordicephalus gracilis",
+   "authority": "Nevo, 1968",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Cordicephalus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935790,
+    "wikidata": "Q5169975",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Cordicephalus longicostatus"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Cratia_gracilis",
+   "scientificName": "Cratia gracilis",
+   "authority": "Baez et al., 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Cratia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8555317,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Czatkobatrachus_polonicus",
+   "scientificName": "Czatkobatrachus polonicus",
+   "authority": "Evans & Borsuk-Bialynicka, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Czatkobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4983741,
+    "wikidata": "Q20717731",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eurycephalella_alcinae",
+   "scientificName": "Eurycephalella alcinae",
+   "authority": "Baez et al., 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Eurycephalella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8589995,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gracilibatrachus_avallei",
+   "scientificName": "Gracilibatrachus avallei",
+   "authority": "Baez, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Gracilibatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8514437,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Hungarobatrachus_szukacsi",
+   "scientificName": "Hungarobatrachus szukacsi",
+   "authority": "Szentesi & Venczel, 2010",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Hungarobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8441173,
+    "wikidata": "Q20718430",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Iberobatrachus_angelae",
+   "scientificName": "Iberobatrachus angelae",
+   "authority": "Baez, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Iberobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8621264,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Liaobatrachus_grabaui",
+   "scientificName": "Liaobatrachus grabaui",
+   "authority": "Ji & Ji, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Liaobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8516062,
+    "wikidata": "Q20718631",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Callobatrachus sanyanensis"
+   ],
+   "names": {
+    "zh": "葛氏辽蟾",
+    "zh-cn": "葛氏辽蟾",
+    "zh-hans": "葛氏辽蟾",
+    "zh-tw": "葛氏遼蟾"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Liaobatrachus_zhaoi",
+   "scientificName": "Liaobatrachus zhaoi",
+   "authority": "Dong et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Liaobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8477766,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Mesophryne_beipiaoensis",
+   "scientificName": "Mesophryne beipiaoensis",
+   "authority": "(Gao & Wang, 2001)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Mesophryne"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9399607,
+    "wikidata": "Q6821563",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Dalianbatrachus mengi",
+    "Liaobatrachus beipiaoensis"
+   ],
+   "names": {
+    "zh": "北票中蟾",
+    "zh-tw": "北票中蟾"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Nezpercius_dodsoni",
+   "scientificName": "Nezpercius dodsoni",
+   "authority": "Blob et al., 2001",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Nezpercius"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8695132,
+    "wikidata": "Q20718837",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Patagopipa_corsolinii",
+   "scientificName": "Patagopipa corsolinii",
+   "authority": "Aranciaga Rolando et al., 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Patagopipa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11177693,
+    "wikidata": "Q87699378",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Prosalirus_bitis",
+   "scientificName": "Prosalirus bitis",
+   "authority": "Shubin & Jenkins, 1995",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Prosalirus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8506228,
+    "wikidata": "Q2117594",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ast": "Prosalirus",
+    "eo": "Prosalirus",
+    "es": "Prosalirus",
+    "ko": "프로살리루스",
+    "nl": "Prosalirus",
+    "pl": "Prosalirus",
+    "pt": "Prosalirus",
+    "zh": "原螈",
+    "zh-cn": "原螈",
+    "zh-hans": "原螈"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Shelania_laurenti",
+   "scientificName": "Shelania laurenti",
+   "authority": "Baez & Pugener, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Shelania"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935795,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Shelania_pascuali",
+   "scientificName": "Shelania pascuali",
+   "authority": "Casamiquela, 1960",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Shelania"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935794,
+    "wikidata": "Q20719297",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Sunnybatrachus_purbeckensis",
+   "scientificName": "Sunnybatrachus purbeckensis",
+   "authority": "Evans & McGowan, 2002",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Sunnybatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8685553,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Thoraciliacus_rostriceps",
+   "scientificName": "Thoraciliacus rostriceps",
+   "authority": "Nevo, 1968",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Thoraciliacus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964765,
+    "wikidata": "Q7796135",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Vulcanobatrachus_mandelai",
+   "scientificName": "Vulcanobatrachus mandelai",
+   "authority": "Trueb et al., 2005",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Unknown",
+    "genus": "Vulcanobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964749,
+    "wikidata": "Q3563819",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Altanulia_alifanovi",
+   "scientificName": "Altanulia alifanovi",
+   "authority": "Gubin, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Altanulia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11129189,
+    "wikidata": "Q141204350",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Aralobatrachus_robustus",
+   "scientificName": "Aralobatrachus robustus",
+   "authority": "Nessov, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Aralobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8490153,
+    "wikidata": "Q20717041",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Bakonybatrachus_fedori",
+   "scientificName": "Bakonybatrachus fedori",
+   "authority": "Szentesi & Venczel, 2012",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Bakonybatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8701423,
+    "wikidata": "Q21247294",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Enneabatrachus_hechti",
+   "scientificName": "Enneabatrachus hechti",
+   "authority": "Evans & Milner, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Enneabatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964799,
+    "wikidata": "Q5379140",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ast": "Enneabatrachus",
+    "ca": "Enneabatrachus",
+    "da": "Enneabatrachus",
+    "es": "Enneabatrachus",
+    "fr": "Enneabatrachus",
+    "it": "Enneabatrachus",
+    "la": "Enneabatrachus",
+    "nb": "Enneabatrachus",
+    "nl": "Enneabatrachus",
+    "pl": "Enneabatrachus",
+    "pt": "Enneabatrachus",
+    "sv": "Enneabatrachus",
+    "vec": "Enneabatrachus"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Eodiscoglossus_oxoniensis",
+   "scientificName": "Eodiscoglossus oxoniensis",
+   "authority": "Evans et al., 1990",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Eodiscoglossus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964803,
+    "wikidata": "Q19741788",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eodiscoglossus_santonjae",
+   "scientificName": "Eodiscoglossus santonjae",
+   "authority": "Villalta, 1957",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Eodiscoglossus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964802,
+    "wikidata": "Q20717927",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Estesina_elegans",
+   "scientificName": "Estesina elegans",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Estesina"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8457943,
+    "wikidata": "Q20717979",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Itemirella_cretacea",
+   "scientificName": "Itemirella cretacea",
+   "authority": "Nessov, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Itemirella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9390964,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Kizylkuma_antiqua",
+   "scientificName": "Kizylkuma antiqua",
+   "authority": "Nessov, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Kizylkuma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8616960,
+    "wikidata": "Q20718541",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Latonia_gigantea",
+   "scientificName": "Latonia gigantea",
+   "authority": "(Lartet, 1851)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Latonia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8572581,
+    "wikidata": "Q33958505",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Latonia feifari",
+    "Rana batthyanyi",
+    "Rana gigantea",
+    "Rana sansaniensis"
+   ],
+   "names": {
+    "ja": "ラトニア・ギガンテア"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Latonia_ragei",
+   "scientificName": "Latonia ragei",
+   "authority": "Hossini, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Latonia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8625822,
+    "wikidata": "Q33958495",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ja": "ラトニア・ラゲイ"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Latonia_seyfriedi",
+   "scientificName": "Latonia seyfriedi",
+   "authority": "von Meyer, 1843",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Latonia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935805,
+    "wikidata": "Q20718595",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Paradiscoglossus_americanus",
+   "scientificName": "Paradiscoglossus americanus",
+   "authority": "Estes & Sanchíz, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Paradiscoglossus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964804,
+    "wikidata": "Q20718980",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Paralatonia_transylvanica",
+   "scientificName": "Paralatonia transylvanica",
+   "authority": "Venczel & Csiki, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Paralatonia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8581128,
+    "wikidata": "Q20718986",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Procerobatrachus_paulus",
+   "scientificName": "Procerobatrachus paulus",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Procerobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8485794,
+    "wikidata": "Q20719110",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Prodiscoglossus_vertaizoni",
+   "scientificName": "Prodiscoglossus vertaizoni",
+   "authority": "(Friant, 1944)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Prodiscoglossus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8585827,
+    "wikidata": "Q33958508",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Latonia vertaizoni"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Saevesoederberghia_egredia",
+   "scientificName": "Saevesoederberghia egredia",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Saevesoederberghia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8663520,
+    "wikidata": "Q20719243",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scotiophryne_pustulosa",
+   "scientificName": "Scotiophryne pustulosa",
+   "authority": "Estes, 1969",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Scotiophryne"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964806,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Zaphrissa_eurypelis",
+   "scientificName": "Zaphrissa eurypelis",
+   "authority": "Cope, 1866",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Alytidae",
+    "genus": "Zaphrissa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8462174,
+    "wikidata": "Q20719598",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eobarbourula_delfinoi",
+   "scientificName": "Eobarbourula delfinoi",
+   "authority": "Folie et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Bombinatoridae",
+    "genus": "Eobarbourula"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9346369,
+    "wikidata": "Q21254386",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Hatzegobatrachus_grigorescui",
+   "scientificName": "Hatzegobatrachus grigorescui",
+   "authority": "Venczel & Csiki, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Bombinatoridae",
+    "genus": "Hatzegobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8634564,
+    "wikidata": "Q20718390",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Baurubatrachus_pricei",
+   "scientificName": "Baurubatrachus pricei",
+   "authority": "Báez & Perí, 1989",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Calyptocephalellidae",
+    "genus": "Baurubatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964785,
+    "wikidata": "Q2892064",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ca": "Baurubatrachus",
+    "da": "Baurubatrachus",
+    "ja": "バウルバトラクス",
+    "nb": "Baurubatrachus",
+    "pl": "Baurubatrachus",
+    "sv": "Baurubatrachus"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Calyptocephalella_sabrosa",
+   "scientificName": "Calyptocephalella sabrosa",
+   "authority": "Muzzopappa, Martinelli, Garderes & Rougier, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Calyptocephalellidae",
+    "genus": "Calyptocephalella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11192594,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Calyptocephalella_satan",
+   "scientificName": "Calyptocephalella satan",
+   "authority": "Agnolin, 2012",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Calyptocephalellidae",
+    "genus": "Calyptocephalella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11180522,
+    "wikidata": "Q141241764",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Uberabatrachus_carvalhoi",
+   "scientificName": "Uberabatrachus carvalhoi",
+   "authority": "Báez et al., 2012",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Ceratophryidae",
+    "genus": "Uberabatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8444926,
+    "wikidata": "Q21304850",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Wawelia_gerholdi",
+   "scientificName": "Wawelia gerholdi",
+   "authority": "Casamiquela, 1963",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Ceratophryidae",
+    "genus": "Wawelia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8566854,
+    "wikidata": "Q7975615",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ceb": "Wawelia",
+    "fr": "Wawelia",
+    "sv": "Wawelia",
+    "war": "Wawelia"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Cretasalia_tsybini",
+   "scientificName": "Cretasalia tsybini",
+   "authority": "Gubin, 1999",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Cretasalia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964771,
+    "wikidata": "Q20717636",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eopelobates_leptocolaptus",
+   "scientificName": "Eopelobates leptocolaptus",
+   "authority": "(Borsuk-Bialynicka, 1978)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9442284,
+    "wikidata": "Q141193943",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Gobiates leptocolaptus"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eopelobates_sosedkoi",
+   "scientificName": "Eopelobates sosedkoi",
+   "authority": "(Nessov, 1981)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9638202,
+    "wikidata": "Q141198685",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Gobiates sosedkoi"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_asiaticus",
+   "scientificName": "Gobiates asiaticus",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8523029,
+    "wikidata": "Q141196620",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_bogatchovi",
+   "scientificName": "Gobiates bogatchovi",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8499432,
+    "wikidata": "Q141199660",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_dzhyrakudukensis",
+   "scientificName": "Gobiates dzhyrakudukensis",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8627159,
+    "wikidata": "Q141199974",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_fritschi",
+   "scientificName": "Gobiates fritschi",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8471213,
+    "wikidata": "Q141199846",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_furcatus",
+   "scientificName": "Gobiates furcatus",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8653039,
+    "wikidata": "Q141198096",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_khermeentsavi",
+   "scientificName": "Gobiates khermeentsavi",
+   "authority": "Spinar & Tatarinov, 1986",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8601820,
+    "wikidata": "Q141194762",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Gobiates kermeentsavi"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_kizylkumensis",
+   "scientificName": "Gobiates kizylkumensis",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8546909,
+    "wikidata": "Q141196710",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_spinari",
+   "scientificName": "Gobiates spinari",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8679226,
+    "wikidata": "Q141198945",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiates_tatarinovi",
+   "scientificName": "Gobiates tatarinovi",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8571299,
+    "wikidata": "Q141197207",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Gobiatoides_parvus",
+   "scientificName": "Gobiatoides parvus",
+   "authority": "Ročec & Nessov, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Gobiatidae",
+    "genus": "Gobiatoides"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8595894,
+    "wikidata": "Q20718205",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Hyla_baderi",
+   "scientificName": "Hyla baderi",
+   "authority": "Lynch, 1965",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Hylidae",
+    "genus": "Hyla"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964792,
+    "wikidata": "Q125141397",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Hyla_europaea",
+   "scientificName": "Hyla europaea",
+   "authority": "Noble, 1928",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Hylidae",
+    "genus": "Hyla"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964793,
+    "wikidata": "Q125141412",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Hyla_miocenica",
+   "scientificName": "Hyla miocenica",
+   "authority": "Holman, 1966",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Hylidae",
+    "genus": "Hyla"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8486038,
+    "wikidata": "Q125141427",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Proacris_mintoni",
+   "scientificName": "Proacris mintoni",
+   "authority": "Holman, 1961",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Hylidae",
+    "genus": "Proacris"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964794,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Pseudacris_nordensis",
+   "scientificName": "Pseudacris nordensis",
+   "authority": "Chantell, 1964",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Hylidae",
+    "genus": "Pseudacris"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964795,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Leiopelma_acricarina",
+   "scientificName": "Leiopelma acricarina",
+   "authority": "Worthy, Tennyson, Scofield & Hand, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leiopelmatidae",
+    "genus": "Leiopelma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8528589,
+    "wikidata": "Q21348569",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Leiopelma_auroraensis",
+   "scientificName": "Leiopelma auroraensis",
+   "authority": "Worthy, 1987",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leiopelmatidae",
+    "genus": "Leiopelma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4816789,
+    "wikidata": "Q1815412",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "zh": "极光滑跖蟾",
+    "zh-cn": "极光滑跖蟾",
+    "zh-hans": "极光滑跖蟾"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Leiopelma_markhami",
+   "scientificName": "Leiopelma markhami",
+   "authority": "Worthy, 1987",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leiopelmatidae",
+    "genus": "Leiopelma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4816790,
+    "wikidata": "Q3229207",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": "2282414",
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "en-ca": "Markham's frog",
+    "en-gb": "Markham's frog",
+    "zh": "马氏滑跖蟾",
+    "zh-cn": "马氏滑跖蟾",
+    "zh-hans": "马氏滑跖蟾"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Leiopelma_miocaenale",
+   "scientificName": "Leiopelma miocaenale",
+   "authority": "Worthy, Tennyson, Scofield & Hand, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leiopelmatidae",
+    "genus": "Leiopelma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8541231,
+    "wikidata": "Q21348577",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Leiopelma_waitomoensis",
+   "scientificName": "Leiopelma waitomoensis",
+   "authority": "Worthy, 1987",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leiopelmatidae",
+    "genus": "Leiopelma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4816788,
+    "wikidata": "Q3229209",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Vieraella_herbstii",
+   "scientificName": "Vieraella herbstii",
+   "authority": "Reig, 1961",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leiopelmatidae",
+    "genus": "Vieraella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8567121,
+    "wikidata": "Q2021524",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ff": "Vieraella",
+    "fi": "Vieraella",
+    "he": "ויאראלה",
+    "nl": "Vieraella",
+    "pl": "Vieraella",
+    "pt": "Vieraella herbsti",
+    "ru": "Vieraella herbsti",
+    "vi": "Vieraella"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Arariphrynus_placidoi",
+   "scientificName": "Arariphrynus placidoi",
+   "authority": "Leal & Brito, 2006",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leptodactylidae",
+    "genus": "Arariphrynus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8688499,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eorubeta_nevadensis",
+   "scientificName": "Eorubeta nevadensis",
+   "authority": "Hecht, 1960",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leptodactylidae",
+    "genus": "Eorubeta"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964786,
+    "wikidata": "Q104642076",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Estesiella_boliviensis",
+   "scientificName": "Estesiella boliviensis",
+   "authority": "Baez, 1995",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leptodactylidae",
+    "genus": "Estesiella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8604648,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Estesius boliviensis"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Indobatrachus_malabaricus",
+   "scientificName": "Indobatrachus malabaricus",
+   "authority": "Verma, 1965",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leptodactylidae",
+    "genus": "Indobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8447684,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Indobatrachus_trivalis",
+   "scientificName": "Indobatrachus trivalis",
+   "authority": "Chiplonker, 1941",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leptodactylidae",
+    "genus": "Indobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11148443,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Neoprocoela_edentatus",
+   "scientificName": "Neoprocoela edentatus",
+   "authority": "Schaeffer, 1949",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Leptodactylidae",
+    "genus": "Neoprocoela"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964788,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Lechriodus_casca",
+   "scientificName": "Lechriodus casca",
+   "authority": "Tyler & Godthelp, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Limnodynastidae",
+    "genus": "Lechriodus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8489896,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Lechriodus_intergerivus",
+   "scientificName": "Lechriodus intergerivus",
+   "authority": "Tyler, 1989",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Limnodynastidae",
+    "genus": "Lechriodus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964787,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Australobatrachus_ilius",
+   "scientificName": "Australobatrachus ilius",
+   "authority": "Tyler, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Microhylidae",
+    "genus": "Australobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8461923,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Albionbatrachus_wightensis",
+   "scientificName": "Albionbatrachus wightensis",
+   "authority": "Meszoely et al., 1984",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Albionbatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964751,
+    "wikidata": "Q20716960",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Messelobatrachus_tobieni",
+   "scientificName": "Messelobatrachus tobieni",
+   "authority": "Wuttke, 1988",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Messelobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11216451,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Neusibatrachus_wilferti",
+   "scientificName": "Neusibatrachus wilferti",
+   "authority": "Seiffert, 1972",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Neusibatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8654401,
+    "wikidata": "Q20718835",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Palaeobatrachus_eurydices",
+   "scientificName": "Palaeobatrachus eurydices",
+   "authority": "Villa, Roček, Tschopp, van den Hoek Ostende & Delfino, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9247332,
+    "wikidata": "Q129936231",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Palaeobatrachus_laubei",
+   "scientificName": "Palaeobatrachus laubei",
+   "authority": "Bieber, 1881",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11144342,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Palaeobatrachus_luedecki",
+   "scientificName": "Palaeobatrachus luedecki",
+   "authority": "Wolterstorff, 1886",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11214635,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Palaeobatrachus_occidentalis",
+   "scientificName": "Palaeobatrachus occidentalis",
+   "authority": "Estes & Sanchíz, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964752,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Palaeobatrachus_robustus",
+   "scientificName": "Palaeobatrachus robustus",
+   "authority": "Hossini & Rage, 2000",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8544224,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Palaeophrynos_grandipes",
+   "scientificName": "Palaeophrynos grandipes",
+   "authority": "(Giebel, 1851)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11130334,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Palaeobatrachus grandipes"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Pliobatrachus_langhae",
+   "scientificName": "Pliobatrachus langhae",
+   "authority": "Fejérváry, 1917",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Pliobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11164241,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Rana_diluviana",
+   "scientificName": "Rana diluviana",
+   "authority": "(Goldfuss, 1831)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Palaeobatrachidae",
+    "genus": "Palaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4816997,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Palaeobatrachus diluvianus"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Elkobatrachus_brocki",
+   "scientificName": "Elkobatrachus brocki",
+   "authority": "Henrici & Haynes, 2006",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Elkobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8535454,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eopelobates_anthracinus",
+   "scientificName": "Eopelobates anthracinus",
+   "authority": "Parker, 1929",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Eopelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964810,
+    "wikidata": "Q20717937",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eopelobates_bayeri",
+   "scientificName": "Eopelobates bayeri",
+   "authority": "Spinar, 1952",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Eopelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964809,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eopelobates_grandis",
+   "scientificName": "Eopelobates grandis",
+   "authority": "Zweifel, 1956",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Eopelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964808,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Halleobatrachus_hiuschei",
+   "scientificName": "Halleobatrachus hiuschei",
+   "authority": "(Kuhn, 1941)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Eopelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11129900,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Eopelobates hiuschei"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Macropelobates_cratus",
+   "scientificName": "Macropelobates cratus",
+   "authority": "Gao, 1986",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Macropelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11161931,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Macropelobates_osborni",
+   "scientificName": "Macropelobates osborni",
+   "authority": "Noble, 1924",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Macropelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8517347,
+    "wikidata": "Q20718678",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Pelobates_fahlbuschi",
+   "scientificName": "Pelobates fahlbuschi",
+   "authority": "Böhme, 2010",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Pelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8633214,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Propelodytes_wagneri",
+   "scientificName": "Propelodytes wagneri",
+   "authority": "(Weitzel, 1938)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Eopelobates"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11209258,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Eopelobates wagneri"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Uldzinia_kurochkini",
+   "scientificName": "Uldzinia kurochkini",
+   "authority": "Gubin, 1996",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelobatidae",
+    "genus": "Uldzinia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11196819,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Aerugoamnis_paulus",
+   "scientificName": "Aerugoamnis paulus",
+   "authority": "Henrici et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelodytidae",
+    "genus": "Aerugoamnis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9388991,
+    "wikidata": "Q130250798",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Miopelodytes_gilmorei",
+   "scientificName": "Miopelodytes gilmorei",
+   "authority": "Taylor, 1941",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelodytidae",
+    "genus": "Miopelodytes"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8584141,
+    "wikidata": "Q20718757",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Tephrodytes_brassicarvalis",
+   "scientificName": "Tephrodytes brassicarvalis",
+   "authority": "Henrici, 1994",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pelodytidae",
+    "genus": "Tephrodytes"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9397451,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eoxenopoides_reuningi",
+   "scientificName": "Eoxenopoides reuningi",
+   "authority": "Haughton, 1931",
+   "en": "Eoxenopoides",
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Eoxenopoides"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8624358,
+    "wikidata": "Q3055657",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ast": "Eoxenopoides",
+    "ca": "Eoxenopoides",
+    "da": "Eoxenopoides",
+    "de": "Eoxenopoides",
+    "en": "Eoxenopoides",
+    "es": "Eoxenopoides",
+    "it": "Eoxenopoides",
+    "la": "Eoxenopoides",
+    "nb": "Eoxenopoides",
+    "nl": "Eoxenopoides",
+    "pl": "Eoxenopoides",
+    "pt": "Eoxenopoides",
+    "sv": "Eoxenopoides",
+    "vec": "Eoxenopoides"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Llankibatrachus_truebae",
+   "scientificName": "Llankibatrachus truebae",
+   "authority": "Báez & Pugener, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Llankibatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964762,
+    "wikidata": "Q921008",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Oumtkoutia_anae",
+   "scientificName": "Oumtkoutia anae",
+   "authority": "Rage & Dutheil, 2008",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Oumtkoutia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964753,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Pachybatrachus_taqueti",
+   "scientificName": "Pachybatrachus taqueti",
+   "authority": "(Báez & Rage, 1998)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Pachycentrata"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9536441,
+    "wikidata": "Q3360059",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Pachycentrata taqueti"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Saltenia_ibanezi",
+   "scientificName": "Saltenia ibanezi",
+   "authority": "Reig, 1959",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Saltenia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8451666,
+    "wikidata": "Q3470230",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Shomronella_jordanica",
+   "scientificName": "Shomronella jordanica",
+   "authority": "Estes et al., 1978",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Shomronella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964754,
+    "wikidata": "Q7500316",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "ast": "Shomronella",
+    "es": "Shomronella",
+    "fr": "Shomronella",
+    "it": "Shomronella",
+    "vec": "Shomronella"
+   },
+   "sticker": null
+  },
+  {
+   "id": "Singidella_latecostata",
+   "scientificName": "Singidella latecostata",
+   "authority": "Báez & Harrison, 2005",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Singidella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964761,
+    "wikidata": "Q728826",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Xenopus_arabiensis",
+   "scientificName": "Xenopus arabiensis",
+   "authority": "Henrici & Báez, 2001",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Xenopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935791,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Xenopus_hasaunus",
+   "scientificName": "Xenopus hasaunus",
+   "authority": "Spinar, 1980",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Xenopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11170105,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Xenopus_romeri",
+   "scientificName": "Xenopus romeri",
+   "authority": "Estes, 1975",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Xenopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935792,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Xenopus_stromeri",
+   "scientificName": "Xenopus stromeri",
+   "authority": "Ahl, 1926",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Pipidae",
+    "genus": "Xenopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11188765,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Rana_pliocenica",
+   "scientificName": "Rana pliocenica",
+   "authority": "Zweifel, 1954",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Ranidae",
+    "genus": "Rana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9663401,
+    "wikidata": "Q125233494",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Rana_pusilla",
+   "scientificName": "Rana pusilla",
+   "authority": "(Owen, 1847)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Ranidae",
+    "genus": "Rana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9578038,
+    "wikidata": "Q20731891",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Indobatrachus pusillus",
+    "Oxyglossus pusillus"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Indorana_prasadi",
+   "scientificName": "Indorana prasadi",
+   "authority": "Folie et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Rhacophoridae",
+    "genus": "Indorana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9492372,
+    "wikidata": "Q21277009",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Chelomophrynus_bayi",
+   "scientificName": "Chelomophrynus bayi",
+   "authority": "Henrici, 1991",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Rhinophrynidae",
+    "genus": "Chelomophrynus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964766,
+    "wikidata": "Q20717554",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Eorhinophrynus_septentrionalis",
+   "scientificName": "Eorhinophrynus septentrionalis",
+   "authority": "Hecht, 1959",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Rhinophrynidae",
+    "genus": "Eorhinophrynus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964769,
+    "wikidata": "Q20717941",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Rhadinosteus_parvus",
+   "scientificName": "Rhadinosteus parvus",
+   "authority": "Henrici, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Rhinophrynidae",
+    "genus": "Rhadinosteus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964768,
+    "wikidata": "Q20719220",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Rhinophrynus_canadensis",
+   "scientificName": "Rhinophrynus canadensis",
+   "authority": "Holman, 1963",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Rhinophrynidae",
+    "genus": "Rhinophrynus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964767,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Prospea_holoserisca",
+   "scientificName": "Prospea holoserisca",
+   "authority": "Chen et al., 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Prospea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8613880,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scaphiopus_alexanderi",
+   "scientificName": "Scaphiopus alexanderi",
+   "authority": "(Zweifel, 1956)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Spea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964817,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Spea alexanderi"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scaphiopus_diversus",
+   "scientificName": "Scaphiopus diversus",
+   "authority": "(Taylor, 1942)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Spea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9580222,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Neoscaphiopus noblei",
+    "Scaphiopus noblei",
+    "Spea diversus"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scaphiopus_neuter",
+   "scientificName": "Scaphiopus neuter",
+   "authority": "(Kluge, 1966)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Spea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964811,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Spea neuter"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scaphiopus_pliobatrachus",
+   "scientificName": "Scaphiopus pliobatrachus",
+   "authority": "(Taylor, 1936)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Spea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9308547,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Scaphiopus antiquus",
+    "Spea pliobatrachus"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scaphiopus_studeri",
+   "scientificName": "Scaphiopus studeri",
+   "authority": "(Taylor, 1938)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Spea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8929918,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Spea studeri"
+   ],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Scaphiopus_wardorum",
+   "scientificName": "Scaphiopus wardorum",
+   "authority": "(Estes & Tihen, 1964)",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Scaphiopodidae",
+    "genus": "Scaphiopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964814,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  },
+  {
+   "id": "Theatonius_lancensis",
+   "scientificName": "Theatonius lancensis",
+   "authority": "Fox, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": "Anura",
+    "family": "Tregobatrachidae",
+    "genus": "Theatonius"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964772,
+    "wikidata": "Q20719440",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "sticker": null
+  }
+ ]
+}

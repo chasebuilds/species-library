@@ -1,0 +1,4 @@
+# Cached API downloads (about 25 MB). Rebuild with: python build.py <group> --refresh
+*/raw/
+__pycache__/
+*.pyc

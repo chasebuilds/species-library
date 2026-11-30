@@ -1,0 +1,116 @@
+{
+ "species": 7697,
+ "fossil_species_set_aside": 130,
+ "families": 58,
+ "genera": 465,
+ "with_wikidata": 7503,
+ "with_english_name": 6181,
+ "with_inaturalist_id": 6836,
+ "languages": 179,
+ "top_languages": [
+  [
+   "en",
+   6181
+  ],
+  [
+   "nv",
+   1699
+  ],
+  [
+   "zh",
+   792
+  ],
+  [
+   "nl",
+   731
+  ],
+  [
+   "zh-cn",
+   713
+  ],
+  [
+   "arz",
+   711
+  ],
+  [
+   "hi",
+   620
+  ],
+  [
+   "zh-hans",
+   609
+  ],
+  [
+   "zh-tw",
+   351
+  ],
+  [
+   "ar",
+   342
+  ],
+  [
+   "vi",
+   334
+  ],
+  [
+   "bg",
+   298
+  ],
+  [
+   "ta",
+   289
+  ],
+  [
+   "ru",
+   265
+  ],
+  [
+   "fa",
+   245
+  ],
+  [
+   "uk",
+   235
+  ],
+  [
+   "de",
+   230
+  ],
+  [
+   "te",
+   219
+  ],
+  [
+   "zh-hant",
+   201
+  ],
+  [
+   "ja",
+   177
+  ]
+ ],
+ "iucn": {
+  "LC": 3381,
+  "EN": 1024,
+  "DD": 819,
+  "VU": 704,
+  "none": 675,
+  "CR": 668,
+  "NT": 386,
+  "EX": 34,
+  "NE": 4,
+  "EW": 2
+ },
+ "largest_families": {
+  "Craugastoridae": 913,
+  "Hylidae": 761,
+  "Microhylidae": 736,
+  "Bufonidae": 655,
+  "Rhacophoridae": 453,
+  "Ranidae": 447,
+  "Megophryidae": 283,
+  "Mantellidae": 265,
+  "Leptodactylidae": 241,
+  "Eleutherodactylidae": 238
+ }
+}
