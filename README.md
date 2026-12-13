@@ -11,6 +11,10 @@ exist. Art comes later: each record has a `sticker` slot that stays `null` until
 
 The [octopus collection](octopuses/README.md) includes 377 species, names in 85 languages and a WoRMS name crosswalk. Download [gallery.html](gallery.html) and select Octopuses to browse the collection offline.
 
+## Kentucky flight calendar
+
+Browse 2025 adult butterfly and moth sightings by county and month in the [Kentucky flight calendar](butterflies-moths/kentucky-calendar/README.md).
+
 ## Build a group
 
 ```

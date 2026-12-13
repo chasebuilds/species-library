@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kentucky flight calendar</title><style>
+*{box-sizing:border-box}html{min-height:100%;background:radial-gradient(ellipse at 85% 10%,#edc97d,transparent 65%),#e5e7d6}
+body{max-width:52rem;margin:auto;padding:clamp(1rem,5vw,4rem);color:#352b21;font:1rem/1.6 system-ui}
+h1{font:normal clamp(2.4rem,6vw,4rem)/1.1 Georgia,serif}section{background:#fffaf0b8;border:1px solid #fff9;border-radius:1.5rem;padding:1.5rem;backdrop-filter:blur(12px)}
+label{display:inline-grid;margin:0 1rem 1rem 0;gap:.2rem}select{border-radius:2rem;font:inherit;padding:.35rem .8rem}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #bbb8a6;padding:.35rem}a{color:#405419}
+</style><h1>Kentucky flight calendar</h1><p>Adult butterfly and moth sightings recorded in 2025. Select a county and month to see which species observers reported.</p>
+<section><label>County<select id="county"><option value="">All recorded counties</option></select></label>
+<label>Month<select id="month"><option value="">All months</option></select></label><p id="count" role="status"></p>
+<table><thead><tr><th>Scientific name</th><th>Observations</th></tr></thead><tbody></tbody></table></section>
+<p>Months reflect adult sightings, including resting individuals. Coverage varies with observer effort. <a href="sources.csv">Source datasets</a> · <a href="observations.csv">Download counts</a></p>
+<script type="application/json" id="data">__DATA__</script><script>
+const data=JSON.parse(document.querySelector('#data').textContent);
+const county=document.querySelector('#county'),month=document.querySelector('#month');
+data.counties.forEach(x=>county.add(new Option(x,x)));data.months.forEach((x,i)=>month.add(new Option(x,i+1)));
+function draw(){
+ const totals=new Map();let observations=0;
+ for(const [c,m,id,name,n] of data.rows){
+  if((county.value&&county.value!==c)||(month.value&&Number(month.value)!==m))continue;
+  const total=totals.get(id)||{id,name,n:0};total.n+=n;totals.set(id,total);observations+=n;
+ }
+ const body=document.querySelector('tbody');body.replaceChildren();
+ for(const row of [...totals.values()].sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name))){
+  const tr=body.insertRow(),a=document.createElement('a');a.href='https://www.gbif.org/species/'+row.id;a.textContent=row.name;
+  tr.insertCell().append(a);tr.insertCell().textContent=row.n;
+ }
+ document.querySelector('#count').textContent=totals.size?totals.size+' species · '+observations.toLocaleString()+' sightings':'No matching adult sightings in this snapshot.';
+}county.onchange=draw;month.onchange=draw;draw();
+</script></html>
