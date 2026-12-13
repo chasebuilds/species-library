@@ -7,6 +7,10 @@ exist. Art comes later: each record has a `sticker` slot that stays `null` until
 |---|---|---|---|---|---|
 | Frogs and toads (order Anura) | [`frogs/`](frogs/) | 7,697 | 58 | 179 | 2026-11-30 |
 
+## Octopuses
+
+The [octopus collection](octopuses/README.md) includes 377 species, names in 85 languages and a WoRMS name crosswalk. Download [gallery.html](gallery.html) and select Octopuses to browse the collection offline.
+
 ## Build a group
 
 ```

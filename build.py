@@ -5,6 +5,7 @@
 """
 import csv
 import json
+import traits
 import sys
 import time
 import urllib.parse
@@ -20,8 +21,14 @@ GBIF_BACKBONE = "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
 
 # animal folder -> (GBIF backbone key of the group, display name)
 ANIMALS = {
+    "octopuses": (459, "Octopuses (order Octopoda)"),
     "frogs": (952, "Frogs and toads (order Anura)"),
+    "birds": (212, "Birds (class Aves)"),
+    "mammals": (359, "Mammals (class Mammalia)"),
+    "sharks": (121, "Sharks, rays and skates (class Elasmobranchii)"),
+    "turtles": (11418114, "Turtles, tortoises and terrapins (order Testudines)"),
 }
+MAX_FILE = 45_000_000  # keep every data file under 50 MB: past this, split by family
 
 # Wikidata properties pulled for every species
 WD_IDS = {
@@ -43,44 +50,60 @@ GBIF_THREAT = {
 
 
 def get_json(url, data=None):
-    for attempt in range(6):
+    for attempt in range(7):
         try:
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=180) as r:
                 return json.load(r)
-        except Exception as e:  # rate limits and timeouts: back off and retry
-            if attempt == 5:
+        except Exception as e:  # rate limits and timeouts: back off (exponential, honour Retry-After) and retry
+            if attempt == 6:
                 raise
-            print(f"  retry {attempt + 1}: {e}")
-            time.sleep(5 * (attempt + 1))
+            wait = 5 * 2 ** attempt
+            retry_after = getattr(getattr(e, "headers", None), "get", lambda *_: None)("Retry-After")
+            if retry_after and retry_after.isdigit():
+                wait = max(wait, int(retry_after))
+            print(f"  retry {attempt + 1} in {wait}s: {e}")
+            time.sleep(wait)
 
 
-def fetch_gbif(taxon_key, out):
+def fetch_gbif(taxon_key, out, page=500):
+    """Paginate the GBIF species search. Each page is cached in raw/pages/ so an interrupted run resumes."""
+    pages = out.parent / "pages"
+    pages.mkdir(exist_ok=True)
     rows, offset = [], 0
     while True:
-        q = urllib.parse.urlencode({
-            "datasetKey": GBIF_BACKBONE, "higherTaxonKey": taxon_key, "rank": "SPECIES",
-            "status": "ACCEPTED", "limit": 1000, "offset": offset,
-        })
-        d = get_json(f"https://api.gbif.org/v1/species/search?{q}")
-        for r in d["results"]:
-            r.pop("descriptions", None)  # long free text, not needed
-            rows.append(r)
+        cache = pages / f"gbif_{offset:06d}.json"
+        if cache.exists():
+            d = json.loads(cache.read_text(encoding="utf-8"))
+        else:
+            q = urllib.parse.urlencode({
+                "datasetKey": GBIF_BACKBONE, "higherTaxonKey": taxon_key, "rank": "SPECIES",
+                "status": "ACCEPTED", "limit": page, "offset": offset,
+            })
+            d = get_json(f"https://api.gbif.org/v1/species/search?{q}")
+            for r in d["results"]:
+                r.pop("descriptions", None)  # long free text, not needed
+            cache.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+            time.sleep(0.5)
+        rows.extend(d["results"])
         print(f"  gbif {len(rows)}/{d['count']}")
         if d["endOfRecords"]:
             break
-        offset += 1000
+        offset += page
     out.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+    for f in pages.glob("gbif_*.json"):
+        f.unlink()
 
 
 def fetch_synonyms(keys, out):
     """Old names for each species. Wikidata often keeps the main item under an old name."""
     def one(k):
+        time.sleep(0.05)  # spread the requests out
         d = get_json(f"https://api.gbif.org/v1/species/{k}/synonyms?limit=200")
         return k, [{"key": s["key"], "name": s.get("canonicalName")} for s in d["results"] if s.get("canonicalName")]
 
     result = {}
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(6) as pool:
         for i, (k, syn) in enumerate(pool.map(one, keys), 1):
             result[str(k)] = syn
             if i % 1000 == 0:
@@ -130,6 +153,88 @@ def slug(s):
     return s.strip().replace(" ", "_")
 
 
+def write_worms_crosswalk(raw, data, records, refresh):
+    """Link exact GBIF backbone matches to the WoRMS checklist published through GBIF."""
+    dataset = "2d59e5db-57ad-41ff-97d6-11f5fb264527"
+    cache = raw / "worms_octopoda.json"
+    if refresh or not cache.exists():
+        url = f"https://api.gbif.org/v1/species/search?datasetKey={dataset}"
+        orders = get_json(url + "&rank=ORDER&q=Octopoda")["results"]
+        order = next(r for r in orders if r.get("canonicalName") == "Octopoda" and r.get("nubKey") == 459)
+        rows = []
+        while True:
+            page = get_json(f"{url}&higherTaxonKey={order['key']}&rank=SPECIES&limit=500&offset={len(rows)}")
+            rows.extend(page["results"])
+            if page["endOfRecords"]:
+                break
+        cache.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf8")
+    rows = json.loads(cache.read_text(encoding="utf8"))
+    by_key = {r["key"]: r for r in rows}
+    by_name = {r["scientificName"]: r["id"] for r in records}
+    with (data / "worms_names.csv").open("w", newline="", encoding="utf8") as f:
+        w = csv.writer(f)
+        w.writerow(["library_id", "worms_name", "worms_status", "aphia_id", "accepted_name", "accepted_aphia_id"])
+        for r in sorted(rows, key=lambda row: row["key"]):
+            accepted = by_key.get(r.get("acceptedKey", r["key"]), {})
+            if accepted.get("taxonomicStatus") != "ACCEPTED":
+                accepted = {}
+            name = accepted.get("canonicalName", "")
+            w.writerow([by_name.get(name) or by_name.get(r.get("canonicalName")) or "",
+                        r.get("canonicalName"), r.get("taxonomicStatus"), r.get("taxonID","").split(":")[-1],
+                        name, accepted.get("taxonID","").split(":")[-1]])
+
+
+def write_records(data, name, meta, records):
+    """data/<name>.json, or one file per family in data/<name>/ plus an index when it would pass MAX_FILE."""
+    one = data / f"{name}.json"
+    folder = data / name
+    text = json.dumps({**meta, "count": len(records), "species": records}, ensure_ascii=False, indent=1)
+    for f in folder.glob("*.json") if folder.exists() else []:
+        f.unlink()
+    if len(text.encode("utf-8")) <= MAX_FILE:
+        one.write_text(text, encoding="utf-8")
+        return
+    folder.mkdir(exist_ok=True)
+    by_family = defaultdict(list)
+    for r in records:
+        by_family[r["taxonomy"]["family"]].append(r)
+    files = {}
+    for fam, recs in sorted(by_family.items()):
+        path = folder / f"{slug(fam)}.json"
+        path.write_text(json.dumps({**meta, "family": fam, "count": len(recs), "species": recs},
+                                   ensure_ascii=False, indent=1), encoding="utf-8")
+        files[fam] = {"file": f"{name}/{path.name}", "count": len(recs)}
+    one.write_text(json.dumps({**meta, "count": len(records), "split": True,
+                               "note": f"too large for one file: one file per family in {name}/", "files": files},
+                              ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def write_names(data, rows, family_of):
+    """data/names.csv, or one CSV per family in data/names/ (no top-level file) when it would pass MAX_FILE."""
+    import io
+    buf = io.StringIO(newline="")
+    w = csv.DictWriter(buf, fieldnames=["id", "scientificName", "lang", "name"])
+    w.writeheader()
+    w.writerows(rows)
+    folder, one = data / "names", data / "names.csv"
+    for f in folder.glob("*.csv") if folder.exists() else []:
+        f.unlink()
+    if len(buf.getvalue().encode("utf-8")) <= MAX_FILE:
+        one.write_text(buf.getvalue(), encoding="utf-8", newline="")
+        return
+    if one.exists():
+        one.unlink()
+    folder.mkdir(exist_ok=True)
+    by_family = defaultdict(list)
+    for r in rows:
+        by_family[family_of[r["id"]]].append(r)
+    for fam, recs in sorted(by_family.items()):
+        with open(folder / f"{slug(fam)}.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["id", "scientificName", "lang", "name"])
+            w.writeheader()
+            w.writerows(recs)
+
+
 def build(animal, refresh=False):
     taxon_key, title = ANIMALS[animal]
     base = ROOT / animal
@@ -137,6 +242,9 @@ def build(animal, refresh=False):
     raw.mkdir(parents=True, exist_ok=True)
     data.mkdir(exist_ok=True)
 
+    if refresh:
+        for f in (raw / "pages").glob("gbif_*.json"):
+            f.unlink()
     gbif_file, syn_file, wd_file = raw / "gbif_species.json", raw / "gbif_synonyms.json", raw / "wikidata_items.json"
     if refresh or not gbif_file.exists():
         fetch_gbif(taxon_key, gbif_file)
@@ -175,6 +283,27 @@ def build(animal, refresh=False):
         if sp:
             sp_items[sp].append(it)
 
+    # Wikidata mass / length / colour for each species' main item, cached like the other downloads
+    ranked = {k: sorted(v, key=lambda it: (-it["links"], -len(it["labels"]))) for k, v in sp_items.items()}
+    wdt_file = raw / "wikidata_traits.json"
+    if refresh or not wdt_file.exists():
+        qids = sorted({c[0]["qid"] for c in ranked.values()})
+        wdt_file.write_text(json.dumps(traits.fetch_wikidata_traits(qids, get_json)), encoding="utf-8")
+    wd_traits = json.loads(wdt_file.read_text(encoding="utf-8"))
+
+    # open trait datasets (AVONET, EltonTraits, AmphiBIO), matched by accepted name, then by unique old name
+    tables = traits.LOADERS[animal]() if animal in traits.LOADERS else []
+
+    def dataset_rec(sci, k):
+        for table in tables:
+            if sci in table:
+                return table[sci]
+        for table in tables:
+            for s in synonyms.get(k, []):
+                if s["name"] in table and name_to_sp.get(s["name"]) == k:
+                    return table[s["name"]]
+        return None
+
     species, fossils, name_rows, langs = [], [], [], Counter()
     for r in sorted(gbif, key=lambda r: (r.get("family") or "", r["canonicalName"])):
         sci, k = r["canonicalName"], str(r["key"])
@@ -194,6 +323,8 @@ def build(animal, refresh=False):
         pick = lambda f: next((it[f] for it in cands if it.get(f)), None)
         status = IUCN_STATUS.get(pick("status")) or next(
             (GBIF_THREAT[t] for t in r.get("threatStatuses", []) if t in GBIF_THREAT), None)
+        appearance, sources = traits.build_appearance(animal, dataset_rec(sci, k), wd_traits.get(main.get("qid")))
+        note = traits.looks_note(animal, appearance)
         family, genus = r.get("family") or "Unknown", r.get("genus") or sci.split()[0]
         rec = {
             "id": slug(sci),
@@ -206,6 +337,10 @@ def build(animal, refresh=False):
             "ids": {"gbif": r["key"], "wikidata": main.get("qid"), **{n: pick(n) for n in WD_IDS.values()}},
             "synonyms": sorted({s["name"] for s in synonyms.get(k, [])} - {sci}),
             "names": dict(sorted(names.items())),
+            "appearance": appearance,
+            "sources": sources,
+            "looksNote": note,
+            "noteSource": traits.NOTE_SOURCE if note else None,
             "sticker": None,  # filled in once art exists: {"file": "stickers/<family>/<id>.webp", ...}
         }
         # GBIF marks fossil-only species extinct; recently extinct ones carry an IUCN EX status instead
@@ -222,17 +357,14 @@ def build(animal, refresh=False):
         "sources": {
             "checklist": f"GBIF Backbone Taxonomy, taxon {taxon_key} (https://www.gbif.org/species/{taxon_key})",
             "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
+            "appearance": {k: traits.SOURCES[k] for k in ([traits.TRAIT_SOURCE[animal]] if animal in traits.TRAIT_SOURCE else []) + ["wikidata"]},
         },
     }
-    (data / "species.json").write_text(json.dumps({**meta, "count": len(species), "species": species},
-                                                  ensure_ascii=False, indent=1), encoding="utf-8")
-    (data / "fossils.json").write_text(json.dumps({**meta, "count": len(fossils), "species": fossils},
-                                                  ensure_ascii=False, indent=1), encoding="utf-8")
-
-    with open(data / "names.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["id", "scientificName", "lang", "name"])
-        w.writeheader()
-        w.writerows(name_rows)
+    write_records(data, "species", meta, species)
+    write_records(data, "fossils", meta, fossils)
+    if animal == "octopuses":
+        write_worms_crosswalk(raw, data, species + fossils, refresh)
+    write_names(data, name_rows, {r["id"]: r["taxonomy"]["family"] for r in species})
 
     with open(data / "checklist.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -251,6 +383,11 @@ def build(animal, refresh=False):
         "with_wikidata": sum(1 for s in species if s["ids"]["wikidata"]),
         "with_english_name": sum(1 for s in species if s["en"]),
         "with_inaturalist_id": sum(1 for s in species if s["ids"]["inaturalist"]),
+        "with_appearance_data": sum(1 for s in species if traits.has_data(s["appearance"])),
+        "with_looks_note": sum(1 for s in species if s["looksNote"]),
+        "appearance_fields_filled": {f: sum(1 for s in species if s["appearance"].get(f) is not None)
+                                     for f in traits.FIELDS[animal]},
+        "appearance_from": dict(Counter(src for s in species for src in s["sources"])),
         "languages": len(langs),
         "top_languages": langs.most_common(20),
         "iucn": dict(Counter(s["iucnStatus"] or "none" for s in species).most_common()),

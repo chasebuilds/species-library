@@ -1,0 +1,123 @@
+{
+ "species": 377,
+ "fossil_species_set_aside": 32,
+ "families": 15,
+ "genera": 62,
+ "with_wikidata": 363,
+ "with_english_name": 184,
+ "with_inaturalist_id": 292,
+ "with_appearance_data": 2,
+ "with_looks_note": 2,
+ "appearance_fields_filled": {
+  "massG": 0,
+  "lengthCm": 0,
+  "colors": 2
+ },
+ "appearance_from": {
+  "wikidata": 2
+ },
+ "languages": 85,
+ "top_languages": [
+  [
+   "zh",
+   260
+  ],
+  [
+   "zh-cn",
+   206
+  ],
+  [
+   "zh-hans",
+   204
+  ],
+  [
+   "en",
+   184
+  ],
+  [
+   "zh-tw",
+   35
+  ],
+  [
+   "ja",
+   25
+  ],
+  [
+   "ko",
+   18
+  ],
+  [
+   "fa",
+   14
+  ],
+  [
+   "he",
+   13
+  ],
+  [
+   "ar",
+   12
+  ],
+  [
+   "arz",
+   12
+  ],
+  [
+   "zh-hant",
+   12
+  ],
+  [
+   "zh-hk",
+   12
+  ],
+  [
+   "de",
+   11
+  ],
+  [
+   "vi",
+   11
+  ],
+  [
+   "hi",
+   9
+  ],
+  [
+   "bg",
+   9
+  ],
+  [
+   "ca",
+   8
+  ],
+  [
+   "eu",
+   8
+  ],
+  [
+   "tr",
+   8
+  ]
+ ],
+ "iucn": {
+  "LC": 137,
+  "DD": 125,
+  "none": 109,
+  "EN": 2,
+  "VU": 2,
+  "NT": 1,
+  "CR": 1
+ },
+ "largest_families": {
+  "Octopodidae": 206,
+  "Opisthoteuthidae": 42,
+  "Megaleledonidae": 41,
+  "Enteroctopodidae": 37,
+  "Amphitretidae": 10,
+  "Argonautidae": 8,
+  "Bathypolypodidae": 8,
+  "Eledonidae": 8,
+  "Cirroctopodidae": 4,
+  "Cirroteuthidae": 4
+ }
+}

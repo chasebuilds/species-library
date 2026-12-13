@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Species library gallery</title>
+<style>
+:root { --wall:#cdb9a3; --wall-2:#e9ddcf; --wood:#6b4a33; --wood-2:#8a6447; --floor:#b89a80; --glow:#fff6e6; --leaf:#6f7f52;
+  --ink:#2a2019; --ink-2:rgba(42,32,25,.64); --ink-3:rgba(42,32,25,.4);
+  --glass:rgba(255,250,244,.24); --edge:rgba(255,255,255,.58); --card:rgba(255,252,248,.56); --card-hi:rgba(255,255,255,.8);
+  --shadow:rgba(70,40,20,.22); --me:#e2583a; --solid:#2a2019; --solid-fg:#fbf5ee;
+  --f-ui:"Onest","Segoe UI",system-ui,sans-serif; --f-num:"Geist Mono",ui-monospace,"Cascadia Mono",monospace }
+@media (prefers-color-scheme: dark) { :root { --wall:#2a1f19; --wall-2:#3b2c22; --wood:#1d140e; --wood-2:#33241a; --floor:#241a14; --glow:#ffb867; --leaf:#2f3a24;
+  --ink:#f6ece2; --ink-2:rgba(246,236,226,.68); --ink-3:rgba(246,236,226,.4);
+  --glass:rgba(34,24,18,.34); --edge:rgba(255,255,255,.14); --card:rgba(48,36,28,.58); --card-hi:rgba(70,54,42,.78);
+  --shadow:rgba(0,0,0,.45); --me:#ff7a55; --solid:#f6ece2; --solid-fg:#2a2019; color-scheme: dark } }
+* { box-sizing:border-box }
+body { margin:0; background:var(--wall); color:var(--ink); font:14px/1.5 var(--f-ui); -webkit-font-smoothing:antialiased }
+.room { position:fixed; inset:0; z-index:0; background:radial-gradient(60% 50% at 78% 14%, var(--glow), transparent 70%),
+  linear-gradient(180deg, var(--wall-2) 0%, var(--wall) 62%, var(--floor) 62.2%, var(--floor) 100%) }
+.room i { position:absolute; display:block }
+.room .panel { left:0; top:0; width:11%; height:70%; background:repeating-linear-gradient(90deg, var(--wood) 0 18px, var(--wood-2) 18px 22px) }
+.room .window { right:8%; top:9%; width:22%; height:30%; border-radius:4px; background:linear-gradient(160deg, var(--glow), var(--wall-2)); opacity:.85 }
+.room .plant { right:2%; bottom:12%; width:130px; height:260px; border-radius:60px 60px 20px 20px; background:radial-gradient(ellipse at 50% 30%, var(--leaf), transparent 70%) }
+.room .lamp { left:24%; top:14%; width:180px; height:180px; border-radius:50%; background:radial-gradient(circle, var(--glow) 0%, transparent 65%) }
+.glass { background:var(--glass); backdrop-filter:blur(24px) saturate(150%); -webkit-backdrop-filter:blur(24px) saturate(150%);
+  border:1px solid var(--edge); box-shadow:inset 0 1px 0 var(--edge), 0 24px 60px -20px var(--shadow) }
+.app { position:relative; z-index:1; max-width:1240px; margin:0 auto; padding:18px 16px 40px; display:flex; flex-direction:column; gap:14px }
+.bar { display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:8px 10px; border-radius:999px }
+.bar h1 { margin:0 10px 0 8px; font-size:16px; font-weight:650; letter-spacing:-.02em; white-space:nowrap }
+.tabs { display:flex; gap:4px; flex-wrap:wrap }
+.tabs button { font:inherit; font-size:13px; font-weight:500; color:var(--ink-2); background:transparent; border:0; padding:7px 14px; border-radius:999px; cursor:pointer; transition:background .2s,color .2s }
+.tabs button:hover { color:var(--ink) }
+.tabs button[aria-pressed="true"] { background:var(--card-hi); color:var(--ink); box-shadow:0 4px 14px -6px var(--shadow) }
+.ctl { margin-left:auto; display:flex; gap:8px; flex-wrap:wrap }
+.ctl input, .ctl select { font:inherit; font-size:13px; color:var(--ink); background:var(--card); border:1px solid var(--edge); border-radius:999px; padding:7px 14px; min-width:0 }
+.ctl input { width:210px } .ctl select { max-width:200px }
+.ctl input:focus-visible, .ctl select:focus-visible, .tabs button:focus-visible { outline:2px solid var(--me); outline-offset:2px }
+.stage { border-radius:28px; padding:clamp(14px,2.6vw,26px) }
+.head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:10px; margin-bottom:16px }
+.head h2 { margin:0; font-size:clamp(22px,3vw,30px); font-weight:600; letter-spacing:-.025em }
+.head p { margin:4px 0 0; color:var(--ink-2); max-width:70ch }
+.count { font:11px var(--f-num); padding:7px 12px; border-radius:999px; background:var(--solid); color:var(--solid-fg); white-space:nowrap }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(210px,1fr)); gap:14px }
+.card { background:var(--card); border:1px solid var(--edge); border-radius:18px; box-shadow:inset 0 1px 0 var(--edge); overflow:hidden; display:flex; flex-direction:column;
+  transition:transform .25s cubic-bezier(.2,.8,.2,1), background .25s }
+.card:hover { transform:translateY(-4px); background:var(--card-hi) }
+.art { padding:8px 8px 0 } .art svg { display:block; width:100%; height:auto; border-radius:12px }
+.meta { padding:10px 14px 14px; display:flex; flex-direction:column; gap:3px }
+.meta b { font-size:14px; font-weight:600; line-height:1.3 }
+.meta i { font-size:12.5px; color:var(--ink-2) }
+.meta small { font-size:11.5px; color:var(--ink-3) }
+.meta p { margin:6px 0 0; font-size:12px; color:var(--ink-2) }
+.pill { display:inline-block; width:fit-content; margin-top:6px; font:10.5px var(--f-num); padding:2px 8px; border-radius:999px; background:var(--card-hi); color:var(--ink-2) }
+.empty { padding:40px; text-align:center; color:var(--ink-2) }
+.foot { font-size:12px; color:var(--ink-2); max-width:90ch; padding:0 6px }
+.foot a { color:inherit }
+@media (prefers-reduced-motion: reduce) { .card { transition:none } }
+@media (max-width:640px) { .bar { border-radius:24px } .ctl { margin-left:0; width:100% } .ctl input { flex:1; width:auto } }
+</style>
+</head>
+<body>
+<div class="room" aria-hidden="true"><i class="panel"></i><i class="window"></i><i class="lamp"></i><i class="plant"></i></div>
+<div class="app">
+  <header class="bar glass">
+    <h1>Species library</h1>
+    <nav class="tabs" id="tabs" aria-label="Animal group"></nav>
+    <div class="ctl">
+      <input id="q" type="search" placeholder="Search name or family" aria-label="Search species">
+      <select id="fam" aria-label="Filter by family"></select>
+    </div>
+  </header>
+  <main class="stage glass">
+    <div class="head"><div><h2 id="title"></h2><p id="sub"></p></div><span class="count" id="count"></span></div>
+    <div class="grid" id="grid"></div>
+  </main>
+  <p class="foot">Every portrait is stylized and drawn by code from the numbers in the data (beak, wing, tail and size proportions where known). It is not an exact picture of the animal and not a photo. Colour comes from Wikidata when it lists one, otherwise from a palette picked from the family name, so colour alone says nothing about the real animal. Trait sources: AVONET, EltonTraits, AmphiBIO, Wikidata (see the README for licences). A few hundred species are shown here; the full set is in each group's <code>svg/</code> folder.</p>
+</div>
+<script>
+const DATA = __DATA__;
+const NAMES = {frogs:["Frogs and toads","Order Anura. Size class drives the drawing."], birds:["Birds","Class Aves. Beak, wing, tail and leg proportions come from AVONET where measured."],
+  mammals:["Mammals","Class Mammalia. Body size from EltonTraits."], sharks:["Sharks and rays","Class Elasmobranchii. Body length from Wikidata where listed."],
+  turtles:["Turtles and tortoises","Order Testudines. Shell size from Wikidata where listed."],
+  octopuses:["Octopuses","Order Octopoda. Stylized portraits use a shared eight-arm outline."]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let group = Object.keys(NAMES).find(g => DATA.some(d => d.g === g));
+function tabs() {
+  $("tabs").innerHTML = Object.keys(NAMES).filter(g => DATA.some(d => d.g === g)).map(g =>
+    `<button type="button" data-g="${g}" aria-pressed="${g === group}">${NAMES[g][0]}</button>`).join("");
+}
+function families() {
+  const f = [...new Set(DATA.filter(d => d.g === group).map(d => d.fam))].sort();
+  $("fam").innerHTML = `<option value="">All families (${f.length})</option>` + f.map(x => `<option>${esc(x)}</option>`).join("");
+}
+function draw() {
+  const q = $("q").value.trim().toLowerCase(), fam = $("fam").value;
+  const rows = DATA.filter(d => d.g === group && (!fam || d.fam === fam) &&
+    (!q || [d.sci,d.en,d.fam,...(d.synonyms || [])].join(" ").toLowerCase().includes(q)));
+  $("title").textContent = NAMES[group][0]; $("sub").textContent = NAMES[group][1];
+  $("count").textContent = `${rows.length} shown`;
+  $("grid").innerHTML = rows.length ? rows.map(d => `<article class="card"><div class="art">${d.svg}</div><div class="meta">
+      <b>${esc(d.en || d.sci)}</b>${d.en ? `<i>${esc(d.sci)}</i>` : ""}<small>${esc(d.fam)}</small>
+      ${d.note ? `<p>${esc(d.note)}</p>` : ""}<span class="pill">${d.real ? "proportions from data" : "default proportions"}</span></div></article>`).join("")
+    : `<div class="empty">No species match that search.</div>`;
+}
+$("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; group = b.dataset.g; $("q").value = ""; tabs(); families(); draw() });
+$("q").addEventListener("input", draw); $("fam").addEventListener("change", draw);
+tabs(); families(); draw();
+</script>
+</body>
+</html>

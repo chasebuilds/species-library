@@ -1,0 +1,1107 @@
+{
+ "animal": "octopuses",
+ "title": "Octopuses (order Octopoda)",
+ "built": "2026-12-12",
+ "sources": {
+  "checklist": "GBIF Backbone Taxonomy, taxon 459 (https://www.gbif.org/species/459)",
+  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
+  "appearance": {
+   "wikidata": {
+    "name": "Wikidata (properties P2067 mass, P2043 length, P462 colour)",
+    "license": "CC0 1.0",
+    "url": "https://www.wikidata.org/"
+   }
+  }
+ },
+ "count": 32,
+ "species": [
+  {
+   "id": "Paleocirroteuthis_haggarti",
+   "scientificName": "Paleocirroteuthis haggarti",
+   "authority": "Tanabe, 2008",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Unknown",
+    "genus": "Paleocirroteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11137387,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Paleocirroteuthis_pacifica",
+   "scientificName": "Paleocirroteuthis pacifica",
+   "authority": "Tanabe, 2008",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Unknown",
+    "genus": "Paleocirroteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11221629,
+    "wikidata": "Q139553750",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Argonauta_absyrtus",
+   "scientificName": "Argonauta absyrtus",
+   "authority": "Martill & Barker, 2006",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Argonauta"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5932093,
+    "wikidata": "Q4789671",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "zh": "緒爾托斯船蛸"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Argonauta_biarmata",
+   "scientificName": "Argonauta biarmata",
+   "authority": "Ponzi, 1876",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Argonauta"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11144983,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Argonauta_oweri",
+   "scientificName": "Argonauta oweri",
+   "authority": "C.A.Fleming, 1945",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Argonauta"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8424791,
+    "wikidata": "Q4789673",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Argonauta_tokunagai",
+   "scientificName": "Argonauta tokunagai",
+   "authority": "Yokoyama, 1913",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Argonauta"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8638434,
+    "wikidata": "Q4789676",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "zh": "德永氏船蛸"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Izumonauta_lata",
+   "scientificName": "Izumonauta lata",
+   "authority": "T.Kobayashi, 1954",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Izumonauta"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 7901426,
+    "wikidata": "Q106071670",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kapal_batavus",
+   "scientificName": "Kapal batavus",
+   "authority": "K.Martin, 1930",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Kapal"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 12188573,
+    "wikidata": "Q6366398",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "id": "Kapal (genus)"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Mizuhobaris_izumoensis",
+   "scientificName": "Mizuhobaris izumoensis",
+   "authority": "(Yokoyama, 1913)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Argonautidae",
+    "genus": "Mizuhobaris"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4941792,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Celaeno_conica",
+   "scientificName": "Celaeno conica",
+   "authority": "(Wagner, 1859)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Listroteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11191090,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Listroteuthis conica"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Celaenoteuthis_incerta",
+   "scientificName": "Celaenoteuthis incerta",
+   "authority": "Naef, 1922",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Celaenoteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9139906,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Engeseriteuthis_arcuatus",
+   "scientificName": "Engeseriteuthis arcuatus",
+   "authority": "Fuchs, Iba, Heyng, Iijima, Klug, Larson & Schweigert, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Engeseriteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10612616,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Etchesia_martilli",
+   "scientificName": "Etchesia martilli",
+   "authority": "Fuchs, 2017",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Etchesia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10473630,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kelaeno_scutellaris",
+   "scientificName": "Kelaeno scutellaris",
+   "authority": "(Muenster, 1842)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Muensterella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9359012,
+    "wikidata": "Q29088204",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Acanthoteuthis scutellaris",
+    "Celaeno scutellaris",
+    "Muensterella scutellaris"
+   ],
+   "names": {
+    "ja": "ムエンステレラ",
+    "zh": "明斯特蛸屬"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Muensterella_jillae",
+   "scientificName": "Muensterella jillae",
+   "authority": "Fuchs, Iba, Heyng, Iijima, Klug, Larson & Schweigert, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Muensterella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9873682,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Muensterella_spinosa",
+   "scientificName": "Muensterella spinosa",
+   "authority": "Fuchs, Iba, Heyng, Iijima, Klug, Larson & Schweigert, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Muensterella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10513059,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Muensterellina_johnjagti",
+   "scientificName": "Muensterellina johnjagti",
+   "authority": "Fuchs, Iba, Heyng, Iijima, Klug, Larson & Schweigert, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Muensterellina"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10582344,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tyrionella_fauseri",
+   "scientificName": "Tyrionella fauseri",
+   "authority": "Fuchs, Iba, Heyng, Iijima, Klug, Larson & Schweigert, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Muensterellidae",
+    "genus": "Tyrionella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10367809,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Styletoctopus_annae",
+   "scientificName": "Styletoctopus annae",
+   "authority": "Fuchs, Bracchi & Weis, 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Styletoctopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8898997,
+    "wikidata": "Q7629474",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {
+    "cs": "Styletoctopus",
+    "tr": "Styletoctopus",
+    "zh": "口锥蛸属"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Calais_newboldi",
+   "scientificName": "Calais newboldi",
+   "authority": "(Woodward, 1896)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeoctopodidae",
+    "genus": "Palaeoctopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9527427,
+    "wikidata": "Q41166685",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Beloteuthis libanotica",
+    "Palaeoctopus newboldi",
+    "Parateudopsis libanotica"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Keuppia_hyperbolaris",
+   "scientificName": "Keuppia hyperbolaris",
+   "authority": "Fuchs, Bracchi & Weis, 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeoctopodidae",
+    "genus": "Keuppia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8931317,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Keuppia_levante",
+   "scientificName": "Keuppia levante",
+   "authority": "Fuchs, Bracchi & Weis, 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeoctopodidae",
+    "genus": "Keuppia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8874228,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Palaeoctopus_pelagicus",
+   "scientificName": "Palaeoctopus pelagicus",
+   "authority": "Fuchs, Ifrim & Stinnesbeck, 2008",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeoctopodidae",
+    "genus": "Palaeoctopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4947892,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Enchoteuthis_melanae",
+   "scientificName": "Enchoteuthis melanae",
+   "authority": "Miller & Walker, 1968",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Enchoteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11160049,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Kansasteuthis lindneri",
+    "Niobrarateuthis walkeri"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Marekites_nebrodensis",
+   "scientificName": "Marekites nebrodensis",
+   "authority": "Fuchs, Reitano, Insacco & Iba, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Marekites"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9068331,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Muensterella_tonii",
+   "scientificName": "Muensterella tonii",
+   "authority": "(Wade, 1993)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Enchoteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11128006,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Enchoteuthis tonii"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Rachiteuthis_acutali",
+   "scientificName": "Rachiteuthis acutali",
+   "authority": "Jattiot et al., 2015",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Rachiteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8789993,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Rachiteuthis_donovani",
+   "scientificName": "Rachiteuthis donovani",
+   "authority": "Fuchs, 2006",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Rachiteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8940633,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Styloteuthis_vinarensis",
+   "scientificName": "Styloteuthis vinarensis",
+   "authority": "(Fritsch, 1910)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Marekites"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11186418,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Marekites vinarensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tusoteuthis_cobbani",
+   "scientificName": "Tusoteuthis cobbani",
+   "authority": "(Larson, 2010)",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Enchoteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11114549,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [
+    "Enchoteuthis cobbani"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tusoteuthis_longus",
+   "scientificName": "Tusoteuthis longus",
+   "authority": "Logan, 1898",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Palaeololiginidae",
+    "genus": "Tusoteuthis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4946373,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Patelloctopus_ilgi",
+   "scientificName": "Patelloctopus ilgi",
+   "authority": "Fuchs & Schweigert, 2018",
+   "en": null,
+   "taxonomy": {
+    "order": "Octopoda",
+    "family": "Patelloctopodidae",
+    "genus": "Patelloctopus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10071764,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  }
+ ]
+}
