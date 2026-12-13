@@ -1,0 +1,130 @@
+{
+ "species": 8163,
+ "fossil_species_set_aside": 12806,
+ "families": 214,
+ "genera": 1607,
+ "gbif_only": 1230,
+ "with_wikidata": 6925,
+ "with_english_name": 6693,
+ "with_inaturalist_id": 5723,
+ "with_appearance_data": 5253,
+ "with_looks_note": 5253,
+ "appearance_fields_filled": {
+  "massG": 5253,
+  "lengthCm": 13,
+  "colors": 12,
+  "dietMain": 5248,
+  "diet": 5248
+ },
+ "appearance_from": {
+  "elton": 5251,
+  "wikidata": 25
+ },
+ "languages": 410,
+ "top_languages": [
+  [
+   "en",
+   6693
+  ],
+  [
+   "ko",
+   5825
+  ],
+  [
+   "avk",
+   5381
+  ],
+  [
+   "de",
+   3936
+  ],
+  [
+   "zh",
+   3918
+  ],
+  [
+   "zh-cn",
+   3827
+  ],
+  [
+   "arz",
+   3624
+  ],
+  [
+   "zh-tw",
+   3390
+  ],
+  [
+   "ca",
+   3374
+  ],
+  [
+   "fa",
+   2878
+  ],
+  [
+   "hi",
+   2396
+  ],
+  [
+   "nl",
+   2133
+  ],
+  [
+   "pl",
+   2060
+  ],
+  [
+   "pnb",
+   2059
+  ],
+  [
+   "ar",
+   1981
+  ],
+  [
+   "nv",
+   1933
+  ],
+  [
+   "ja",
+   1860
+  ],
+  [
+   "he",
+   1850
+  ],
+  [
+   "bg",
+   1796
+  ],
+  [
+   "id",
+   1724
+  ]
+ ],
+ "iucn": {
+  "LC": 3403,
+  "none": 2143,
+  "DD": 759,
+  "VU": 570,
+  "EN": 557,
+  "NT": 403,
+  "CR": 235,
+  "EX": 86,
+  "NE": 6,
+  "EW": 1
+ },
+ "largest_families": {
+  "Muridae": 966,
+  "Cricetidae": 922,
+  "Vespertilionidae": 574,
+  "Soricidae": 571,
+  "Sciuridae": 389,
+  "Bovidae": 252,
+  "Phyllostomidae": 240,
+  "Pteropodidae": 215,
+  "Cercopithecidae": 184,
+  "Didelphidae": 164
+ }
+}

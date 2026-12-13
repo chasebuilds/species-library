@@ -1,0 +1,126 @@
+{
+ "species": 1588,
+ "fossil_species_set_aside": 1862,
+ "families": 75,
+ "genera": 268,
+ "gbif_only": 227,
+ "with_wikidata": 1357,
+ "with_english_name": 1247,
+ "with_inaturalist_id": 1215,
+ "with_appearance_data": 3,
+ "with_looks_note": 3,
+ "appearance_fields_filled": {
+  "massG": 2,
+  "lengthCm": 2,
+  "colors": 0
+ },
+ "appearance_from": {
+  "wikidata": 3
+ },
+ "languages": 164,
+ "top_languages": [
+  [
+   "en",
+   1247
+  ],
+  [
+   "zh",
+   885
+  ],
+  [
+   "uk",
+   430
+  ],
+  [
+   "et",
+   428
+  ],
+  [
+   "ru",
+   424
+  ],
+  [
+   "nl",
+   370
+  ],
+  [
+   "zh-cn",
+   361
+  ],
+  [
+   "zh-hans",
+   342
+  ],
+  [
+   "zh-tw",
+   296
+  ],
+  [
+   "ja",
+   285
+  ],
+  [
+   "fa",
+   276
+  ],
+  [
+   "bg",
+   255
+  ],
+  [
+   "de",
+   244
+  ],
+  [
+   "arz",
+   237
+  ],
+  [
+   "hi",
+   201
+  ],
+  [
+   "he",
+   191
+  ],
+  [
+   "sv",
+   172
+  ],
+  [
+   "cs",
+   168
+  ],
+  [
+   "zh-hant",
+   160
+  ],
+  [
+   "vi",
+   156
+  ]
+ ],
+ "iucn": {
+  "LC": 516,
+  "none": 387,
+  "VU": 187,
+  "DD": 147,
+  "NT": 126,
+  "EN": 125,
+  "CR": 98,
+  "NE": 1,
+  "EX": 1
+ },
+ "largest_families": {
+  "Rajidae": 262,
+  "Scyliorhinidae": 178,
+  "Dasyatidae": 120,
+  "Arhynchobatidae": 111,
+  "Squalidae": 80,
+  "Carcharhinidae": 65,
+  "Rhinobatidae": 60,
+  "Etmopteridae": 56,
+  "Myliobatidae": 56,
+  "Triakidae": 51
+ }
+}

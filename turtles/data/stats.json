@@ -1,0 +1,124 @@
+{
+ "species": 474,
+ "fossil_species_set_aside": 660,
+ "families": 14,
+ "genera": 106,
+ "gbif_only": 89,
+ "with_wikidata": 384,
+ "with_english_name": 379,
+ "with_inaturalist_id": 354,
+ "with_appearance_data": 0,
+ "with_looks_note": 0,
+ "appearance_fields_filled": {
+  "massG": 0,
+  "lengthCm": 0,
+  "colors": 0
+ },
+ "appearance_from": {},
+ "languages": 150,
+ "top_languages": [
+  [
+   "en",
+   379
+  ],
+  [
+   "cs",
+   288
+  ],
+  [
+   "zh",
+   285
+  ],
+  [
+   "uk",
+   276
+  ],
+  [
+   "nv",
+   250
+  ],
+  [
+   "ja",
+   248
+  ],
+  [
+   "nl",
+   179
+  ],
+  [
+   "arz",
+   159
+  ],
+  [
+   "pnb",
+   146
+  ],
+  [
+   "hi",
+   133
+  ],
+  [
+   "bg",
+   132
+  ],
+  [
+   "de",
+   131
+  ],
+  [
+   "hu",
+   110
+  ],
+  [
+   "zh-cn",
+   109
+  ],
+  [
+   "ru",
+   102
+  ],
+  [
+   "he",
+   94
+  ],
+  [
+   "ar",
+   90
+  ],
+  [
+   "zh-hans",
+   82
+  ],
+  [
+   "pl",
+   78
+  ],
+  [
+   "zh-tw",
+   76
+  ]
+ ],
+ "iucn": {
+  "none": 181,
+  "CR": 70,
+  "VU": 59,
+  "LC": 57,
+  "EN": 47,
+  "NT": 40,
+  "DD": 10,
+  "EX": 6,
+  "NE": 4
+ },
+ "largest_families": {
+  "Geoemydidae": 91,
+  "Chelidae": 89,
+  "Testudinidae": 86,
+  "Emydidae": 66,
+  "Trionychidae": 39,
+  "Pelomedusidae": 34,
+  "Kinosternidae": 32,
+  "Cheloniidae": 11,
+  "Podocnemididae": 9,
+  "Chelydridae": 8
+ }
+}

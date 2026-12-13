@@ -1,378 +1,377 @@
-id,scientificName,en,family,genus,iucnStatus,gbif,wikidata,inaturalist,nameLanguages
-Haliphron_atlanticus,Haliphron atlanticus,Seven-arm octopus,Alloposidae,Haliphron,LC,2289216,Q603484,253673,24
-Amphitretus_pelagicus,Amphitretus pelagicus,telescope octopus,Amphitretidae,Amphitretus,LC,5189592,Q2419548,328454,7
-Amphitretus_thielei,Amphitretus thielei,,Amphitretidae,Amphitretus,LC,5189595,Q1960482,385473,0
-Bolitaena_massyae,Bolitaena massyae,,Amphitretidae,Bolitaena,,2289234,Q3797823,653415,0
-Bolitaena_pygmaea,Bolitaena pygmaea,Pygmy pelagic octopus,Amphitretidae,Bolitaena,LC,4621769,Q10923825,292209,3
-Bolitaena_sheardi,Bolitaena sheardi,,Amphitretidae,Bolitaena,,11197411,Q2344139,,0
-Japetella_diaphana,Japetella diaphana,Diaphanous pelagic octopod,Amphitretidae,Japetella,LC,2289230,Q1995910,253676,3
-Japetella_heathi,Japetella heathi,,Amphitretidae,Japetella,,2289228,Q2382020,,0
-Japetella_prismatica,Japetella prismatica,,Amphitretidae,Japetella,,2289224,Q63731121,,0
-Vitreledonella_alberti,Vitreledonella alberti,,Amphitretidae,Vitreledonella,,2289291,Q3824994,752281,0
-Vitreledonella_richardi,Vitreledonella richardi,Glass Octopus,Amphitretidae,Vitreledonella,LC,2289293,Q3816073,398692,2
-Argonauta_argo,Argonauta argo,Greater Argonaut,Argonautidae,Argonauta,LC,5189614,Q39514,253674,21
-Argonauta_bottgeri,Argonauta bottgeri,,Argonautidae,Argonauta,,5963134,,,0
-Argonauta_cymbiu,Argonauta cymbiu,,Argonautidae,Argonauta,,10784380,,,0
-Argonauta_geniculata,Argonauta geniculata,,Argonautidae,Argonauta,,11205819,Q106071606,,0
-Argonauta_hians,Argonauta hians,winged argonaut,Argonautidae,Argonauta,LC,5189604,Q2578622,292208,8
-Argonauta_nodosus,Argonauta nodosus,Argonauta nodosa,Argonautidae,Argonauta,LC,8413515,Q2205883,386056,35
-Argonauta_nouryi,Argonauta nouryi,rough-keeled argonaut,Argonautidae,Argonauta,LC,5189601,Q2355653,253675,2
-Argonauta_spec,Argonauta spec,,Argonautidae,Argonauta,,9671230,,,0
-Bathypolypus_arcticus,Bathypolypus arcticus,North Atlantic Octopus,Bathypolypodidae,Bathypolypus,LC,2289309,Q3400334,604017,4
-Bathypolypus_bairdii,Bathypolypus bairdii,spoonarm octopus,Bathypolypodidae,Bathypolypus,LC,4357180,Q2224189,699436,4
-Bathypolypus_ergasticus,Bathypolypus ergasticus,Fischers' Bathyal Octopus,Bathypolypodidae,Bathypolypus,LC,6521656,Q3202700,699673,4
-Bathypolypus_pugniger,Bathypolypus pugniger,Bathypelagic Octopus,Bathypolypodidae,Bathypolypus,LC,4357178,Q13436549,699674,1
-Bathypolypus_rubrostictus,Bathypolypus rubrostictus,,Bathypolypodidae,Bathypolypus,DD,6521657,Q13436551,699675,0
-Bathypolypus_sponsalis,Bathypolypus sponsalis,globose octopus,Bathypolypodidae,Bathypolypus,LC,2289321,Q3199536,652685,4
-Bathypolypus_valdiviae,Bathypolypus valdiviae,Valdivia Bathyal Octopus,Bathypolypodidae,Bathypolypus,LC,2289302,Q2349622,54034,5
-Bathypolypus_validus,Bathypolypus validus,,Bathypolypodidae,Bathypolypus,,6127302,Q11069295,,2
-Cirroctopus_antarcticus,Cirroctopus antarcticus,,Cirroctopodidae,Cirroctopus,LC,6521531,Q3831216,798080,0
-Cirroctopus_glacialis,Cirroctopus glacialis,Icy Finned Octopod,Cirroctopodidae,Cirroctopus,LC,4357121,Q2845571,432404,2
-Cirroctopus_hochbergi,Cirroctopus hochbergi,Four-blotched Umbrella Octopus,Cirroctopodidae,Cirroctopus,EN,4357120,Q2127299,387632,2
-Cirroctopus_mawsoni,Cirroctopus mawsoni,,Cirroctopodidae,Cirroctopus,LC,2289289,Q2589200,432405,1
-Cirroteuthis_muelleri,Cirroteuthis muelleri,cirrate octopus,Cirroteuthidae,Cirroteuthis,LC,4357124,Q2974298,387633,4
-Cirrothauma_magna,Cirrothauma magna,,Cirroteuthidae,Cirrothauma,DD,6521532,Q13468613,432406,1
-Cirrothauma_murrayi,Cirrothauma murrayi,blind cirrate octopus,Cirroteuthidae,Cirrothauma,DD,2289790,Q2974299,432407,3
-Laetmoteuthis_lugubris,Laetmoteuthis lugubris,,Cirroteuthidae,Laetmoteuthis,,7471862,Q61692707,752244,0
-Eledone_caparti,Eledone caparti,Tropical Octopus,Eledonidae,Eledone,DD,2289362,Q3200849,663799,4
-Eledone_cirrhosa,Eledone cirrhosa,curled octopus,Eledonidae,Eledone,LC,2289348,Q3201483,447428,14
-Eledone_gaucha,Eledone gaucha,,Eledonidae,Eledone,DD,2289367,Q3202113,699753,3
-Eledone_leucoderma,Eledone leucoderma,,Eledonidae,Eledone,,6521589,Q107022315,,0
-Eledone_massyae,Eledone massyae,Combed Octopus,Eledonidae,Eledone,LC,2289368,Q3201092,699754,4
-Eledone_moschata,Eledone moschata,musky octopus,Eledonidae,Eledone,LC,2289359,Q2296077,324556,14
-Eledone_palari,Eledone palari,Spongetip Octopus,Eledonidae,Eledone,LC,2289358,Q3201753,699755,4
-Eledone_schultzei,Eledone schultzei,brush-tipped octopus,Eledonidae,Eledone,DD,6521587,Q3202423,663800,5
-Enteroctopus_californicus,Enteroctopus californicus,North Pacific Bigeye Octopus,Enteroctopodidae,Enteroctopus,LC,10670780,Q81850554,,1
-Enteroctopus_conispadiceus,Enteroctopus conispadiceus,Chestnut Octopus,Enteroctopodidae,Enteroctopus,LC,10886107,Q81850564,,1
-Enteroctopus_dofleini,Enteroctopus dofleini,North Pacific giant octopus,Enteroctopodidae,Enteroctopus,LC,2289485,Q912404,48863,29
-Enteroctopus_hongkongensis,Enteroctopus hongkongensis,,Enteroctopodidae,Enteroctopus,DD,10737726,Q81847436,,0
-Enteroctopus_magnificus,Enteroctopus magnificus,giant octopus,Enteroctopodidae,Enteroctopus,LC,6521560,Q2975109,664263,5
-Enteroctopus_megalocyathus,Enteroctopus megalocyathus,Red Octopus,Enteroctopodidae,Enteroctopus,LC,2289497,Q2025686,699757,8
-Enteroctopus_zealandicus,Enteroctopus zealandicus,Yellow Octopus,Enteroctopodidae,Enteroctopus,DD,4621807,Q2513302,388991,5
-Muusoctopus_abruptus,Muusoctopus abruptus,,Enteroctopodidae,Muusoctopus,DD,9434837,Q2141384,699970,3
-Muusoctopus_akambei,Muusoctopus akambei,,Enteroctopodidae,Muusoctopus,,9119034,,,0
-Muusoctopus_berryi,Muusoctopus berryi,Deepwater Octopus,Enteroctopodidae,Muusoctopus,DD,9328249,Q2312781,699694,4
-Muusoctopus_bizikovi,Muusoctopus bizikovi,,Enteroctopodidae,Muusoctopus,LC,6521555,Q13866506,699971,0
-Muusoctopus_canthylus,Muusoctopus canthylus,,Enteroctopodidae,Muusoctopus,DD,6521539,Q1883532,699972,3
-Muusoctopus_clyderoperi,Muusoctopus clyderoperi,,Enteroctopodidae,Muusoctopus,LC,6521547,Q13866516,699703,3
-Muusoctopus_eicomar,Muusoctopus eicomar,,Enteroctopodidae,Muusoctopus,,9086279,Q61699048,699973,0
-Muusoctopus_eureka,Muusoctopus eureka,,Enteroctopodidae,Muusoctopus,LC,6521546,Q3198756,699758,3
-Muusoctopus_fuscus,Muusoctopus fuscus,,Enteroctopodidae,Muusoctopus,,6521557,Q2141826,699974,3
-Muusoctopus_hokkaidensis,Muusoctopus hokkaidensis,,Enteroctopodidae,Muusoctopus,DD,6521540,Q2782182,699975,3
-Muusoctopus_januarii,Muusoctopus januarii,january octopus,Enteroctopodidae,Muusoctopus,LC,6521556,Q13866540,699802,4
-Muusoctopus_johnsonianus,Muusoctopus johnsonianus,,Enteroctopodidae,Muusoctopus,LC,6521548,Q13866545,699977,0
-Muusoctopus_karubar,Muusoctopus karubar,Karubar Octopus,Enteroctopodidae,Muusoctopus,DD,6521541,Q13866550,699978,4
-Muusoctopus_leioderma,Muusoctopus leioderma,Smoothskin octopus,Enteroctopodidae,Muusoctopus,DD,9548232,Q2914224,699979,5
-Muusoctopus_levis,Muusoctopus levis,,Enteroctopodidae,Muusoctopus,LC,8934572,Q3198397,699980,3
-Muusoctopus_longibrachus,Muusoctopus longibrachus,,Enteroctopodidae,Muusoctopus,LC,6521552,Q13866555,699982,0
-Muusoctopus_oregonae,Muusoctopus oregonae,,Enteroctopodidae,Muusoctopus,LC,6521543,Q2277572,699985,3
-Muusoctopus_oregonensis,Muusoctopus oregonensis,,Enteroctopodidae,Muusoctopus,LC,6521549,Q3159424,699986,3
-Muusoctopus_profundorum,Muusoctopus profundorum,January octopus,Enteroctopodidae,Muusoctopus,DD,6521535,Q3199113,699987,4
-Muusoctopus_pseudonymus,Muusoctopus pseudonymus,,Enteroctopodidae,Muusoctopus,DD,9617180,Q2297942,699988,3
-Muusoctopus_rigbyae,Muusoctopus rigbyae,,Enteroctopodidae,Muusoctopus,LC,6521544,Q13866580,699989,3
-Muusoctopus_robustus,Muusoctopus robustus,,Enteroctopodidae,Muusoctopus,LC,6521550,Q2040251,699990,3
-Muusoctopus_sibiricus,Muusoctopus sibiricus,Siberian benthic octopus,Enteroctopodidae,Muusoctopus,DD,6521536,Q2555417,699992,4
-Muusoctopus_tangaroa,Muusoctopus tangaroa,,Enteroctopodidae,Muusoctopus,LC,6521551,Q13866592,699711,3
-Muusoctopus_tegginmathae,Muusoctopus tegginmathae,,Enteroctopodidae,Muusoctopus,LC,6521545,Q13866599,699712,3
-Muusoctopus_thielei,Muusoctopus thielei,,Enteroctopodidae,Muusoctopus,DD,9115050,Q2419811,699993,3
-Muusoctopus_violescens,Muusoctopus violescens,,Enteroctopodidae,Muusoctopus,,9421971,Q61701188,699994,0
-Muusoctopus_yaquinae,Muusoctopus yaquinae,,Enteroctopodidae,Muusoctopus,LC,6521537,Q2292226,699995,3
-Sasakiopus_salebrosus,Sasakiopus salebrosus,Rough Octopus,Enteroctopodidae,Sasakiopus,LC,5856046,Q14313223,699676,4
-Vulcanoctopus_hydrothermalis,Vulcanoctopus hydrothermalis,Hydrothermal Vent Octopus,Enteroctopodidae,Vulcanoctopus,LC,4357200,Q1948648,699976,4
-Idioctopus_gracilipes,Idioctopus gracilipes,,Idioctopodidae,Idioctopus,,2289243,Q2329058,,0
-Adelieledone_adelieana,Adelieledone adelieana,,Megaleledonidae,Adelieledone,LC,4357175,Q1865302,699792,3
-Adelieledone_piatkowski,Adelieledone piatkowski,,Megaleledonidae,Adelieledone,LC,4357174,Q13228971,752282,3
-Adelieledone_polymorpha,Adelieledone polymorpha,Antarctic Knobbed Octopus,Megaleledonidae,Adelieledone,LC,4357173,Q13228973,699770,5
-Bathypurpurata_profunda,Bathypurpurata profunda,Purplish Octopus,Megaleledonidae,Bathypurpurata,DD,4357177,Q13436588,752284,2
-Bentheledone_albida,Bentheledone albida,,Megaleledonidae,Bentheledone,DD,2289445,Q2332482,700013,3
-Bentheledone_rotunda,Bentheledone rotunda,Rounded Octopus,Megaleledonidae,Bentheledone,LC,2289447,Q1972925,699819,4
-Graneledone_antarctica,Graneledone antarctica,Antarctic Papillose Octopus,Megaleledonidae,Graneledone,LC,2289458,Q1825195,699766,4
-Graneledone_boreopacifica,Graneledone boreopacifica,Deep-sea Octopus,Megaleledonidae,Graneledone,LC,2289459,Q748231,569523,5
-Graneledone_challengeri,Graneledone challengeri,,Megaleledonidae,Graneledone,LC,2289456,Q1986609,408056,3
-Graneledone_gonzalezi,Graneledone gonzalezi,,Megaleledonidae,Graneledone,DD,4357145,Q1916364,699767,3
-Graneledone_kubodera,Graneledone kubodera,,Megaleledonidae,Graneledone,,10848964,Q3035713,411606,0
-Graneledone_macrotyla,Graneledone macrotyla,,Megaleledonidae,Graneledone,LC,2289455,Q2717101,699768,3
-Graneledone_pacifica,Graneledone pacifica,,Megaleledonidae,Graneledone,,2289460,Q106071708,,0
-Graneledone_taniwha,Graneledone taniwha,Taniwha Octopus,Megaleledonidae,Graneledone,LC,4357143,Q13646669,389874,4
-Graneledone_verrucosa,Graneledone verrucosa,warty octopus,Megaleledonidae,Graneledone,LC,2289450,Q3821597,699762,4
-Graneledone_yamana,Graneledone yamana,,Megaleledonidae,Graneledone,LC,4357144,Q969715,699769,3
-Megaleledone_setebos,Megaleledone setebos,giant Atlantic octopus,Megaleledonidae,Megaleledone,LC,4357169,Q13825858,699773,5
-Microeledone_mangoldi,Microeledone mangoldi,Sickle-tooth Pygmy Octopus,Megaleledonidae,Microeledone,DD,4621784,Q13852902,752286,1
-Pareledone_aequipapillae,Pareledone aequipapillae,,Megaleledonidae,Pareledone,LC,4357160,Q14037866,699779,3
-Pareledone_albimaculata,Pareledone albimaculata,,Megaleledonidae,Pareledone,LC,4357164,Q14037875,699780,3
-Pareledone_aurata,Pareledone aurata,,Megaleledonidae,Pareledone,LC,4357158,Q14037885,699782,3
-Pareledone_aurorae,Pareledone aurorae,,Megaleledonidae,Pareledone,LC,4357161,Q14037894,752287,0
-Pareledone_charcoti,Pareledone charcoti,Charcot's Octopus,Megaleledonidae,Pareledone,LC,2289480,Q2256066,568140,5
-Pareledone_cornuta,Pareledone cornuta,,Megaleledonidae,Pareledone,LC,4357165,Q14037903,699783,3
-Pareledone_felix,Pareledone felix,,Megaleledonidae,Pareledone,LC,4357159,Q14037915,699784,0
-Pareledone_framensis,Pareledone framensis,,Megaleledonidae,Pareledone,LC,2289469,Q2118391,699785,3
-Pareledone_harrissoni,Pareledone harrissoni,,Megaleledonidae,Pareledone,,2289473,Q3200555,699786,3
-Pareledone_panchroma,Pareledone panchroma,,Megaleledonidae,Pareledone,LC,4357166,Q14037925,699787,3
-Pareledone_prydzensis,Pareledone prydzensis,,Megaleledonidae,Pareledone,LC,2289472,Q1992224,699788,3
-Pareledone_serperastrata,Pareledone serperastrata,,Megaleledonidae,Pareledone,LC,4357162,Q14654344,699789,3
-Pareledone_subtilis,Pareledone subtilis,,Megaleledonidae,Pareledone,LC,4357167,Q14037941,699790,3
-Pareledone_turqueti,Pareledone turqueti,Turquet's Octopus,Megaleledonidae,Pareledone,LC,2289470,Q1886272,699791,4
-Praealtus_paralbida,Praealtus paralbida,White Octopus,Megaleledonidae,Praealtus,LC,4357202,Q14162453,752289,1
-Tetracheledone_spinicirrhus,Tetracheledone spinicirrhus,spiny-horn octopus,Megaleledonidae,Tetracheledone,DD,4357141,Q14471008,699814,1
-Thaumeledone_brevis,Thaumeledone brevis,,Megaleledonidae,Thaumeledone,DD,2289371,Q2599424,699816,0
-Thaumeledone_gunteri,Thaumeledone gunteri,Gunter's Octopus,Megaleledonidae,Thaumeledone,LC,2289373,Q2500847,699817,4
-Thaumeledone_marshalli,Thaumeledone marshalli,,Megaleledonidae,Thaumeledone,LC,4357146,Q2090509,398027,3
-Thaumeledone_peninsulae,Thaumeledone peninsulae,,Megaleledonidae,Thaumeledone,LC,4357149,Q14478862,699818,0
-Thaumeledone_zeiss,Thaumeledone zeiss,,Megaleledonidae,Thaumeledone,LC,4357148,Q4502153,398028,3
-Velodona_togata,Velodona togata,angel octopus,Megaleledonidae,Velodona,DD,2289378,Q3020966,695054,5
-Vosseledone_charrua,Vosseledone charrua,Charrua Octopus,Megaleledonidae,Vosseledone,DD,2289337,Q2291426,752291,1
-Abdopus_abaculus,Abdopus abaculus,Mosaic Drop-arm Octopus,Octopodidae,Abdopus,DD,5856033,Q2586927,469639,4
-Abdopus_aculeatus,Abdopus aculeatus,Algae Octopus,Octopodidae,Abdopus,LC,5856032,Q3166948,532689,7
-Abdopus_capricornicus,Abdopus capricornicus,,Octopodidae,Abdopus,DD,6521662,Q13221075,699531,3
-Abdopus_guangdongensis,Abdopus guangdongensis,,Octopodidae,Abdopus,,6521663,Q2211571,,3
-Abdopus_horridus,Abdopus horridus,Red Sea octopus,Octopodidae,Abdopus,DD,6521664,Q13221076,699439,4
-Abdopus_tenebricus,Abdopus tenebricus,,Octopodidae,Abdopus,DD,8704058,Q3168366,699532,3
-Abdopus_tonganus,Abdopus tonganus,,Octopodidae,Abdopus,DD,6521661,Q13221078,699535,3
-Abdopus_undulatus,Abdopus undulatus,,Octopodidae,Abdopus,,6521665,Q13221079,699536,0
-Ameloctopus_litoralis,Ameloctopus litoralis,Stringarm Octopus,Octopodidae,Ameloctopus,LC,2289730,Q2721328,700006,4
-Amphioctopus_aegina,Amphioctopus aegina,Dollfus's octopus,Octopodidae,Amphioctopus,LC,5856036,Q13366735,543266,7
-Amphioctopus_arenicola,Amphioctopus arenicola,Short-armed Sand Octopus,Octopodidae,Amphioctopus,DD,4357168,Q13366737,699537,4
-Amphioctopus_burryi,Amphioctopus burryi,Brownstripe Octopus,Octopodidae,Amphioctopus,LC,6521576,Q13366739,253677,4
-Amphioctopus_carolinensis,Amphioctopus carolinensis,Carolinian octopus,Octopodidae,Amphioctopus,,6521570,Q1923068,,4
-Amphioctopus_exannulatus,Amphioctopus exannulatus,Plain-spot Octopus,Octopodidae,Amphioctopus,LC,6127306,Q2335323,699538,7
-Amphioctopus_fangsiao,Amphioctopus fangsiao,gold-spot octopus,Octopodidae,Amphioctopus,LC,5856038,Q13429441,699404,11
-Amphioctopus_granulatus,Amphioctopus granulatus,,Octopodidae,Amphioctopus,,6521566,Q106071715,,3
-Amphioctopus_kagoshimensis,Amphioctopus kagoshimensis,Kagoshima Octopus,Octopodidae,Amphioctopus,LC,5856035,Q13366743,699445,5
-Amphioctopus_marginatus,Amphioctopus marginatus,Coconut Octopus,Octopodidae,Amphioctopus,LC,5856039,Q139978,469640,13
-Amphioctopus_membranaceus,Amphioctopus membranaceus,webfoot octopus,Octopodidae,Amphioctopus,DD,6521573,Q61684091,699514,5
-Amphioctopus_mototi,Amphioctopus mototi,Poison Ocellated Octopus,Octopodidae,Amphioctopus,LC,6521571,Q13366745,699539,5
-Amphioctopus_neglectus,Amphioctopus neglectus,Neglected Ocellated Octopus,Octopodidae,Amphioctopus,LC,6521574,Q13366746,699540,4
-Amphioctopus_ovulum,Amphioctopus ovulum,,Octopodidae,Amphioctopus,DD,5856034,Q1898471,699542,5
-Amphioctopus_polyzenia,Amphioctopus polyzenia,Arm-banded Ocellated Octopus,Octopodidae,Amphioctopus,DD,6521569,Q13366748,699543,4
-Amphioctopus_rex,Amphioctopus rex,King Ocellate Octopus,Octopodidae,Amphioctopus,LC,5856037,Q13366751,699544,5
-Amphioctopus_robsoni,Amphioctopus robsoni,,Octopodidae,Amphioctopus,DD,6521577,Q2191603,699545,3
-Amphioctopus_siamensis,Amphioctopus siamensis,Siamese mototi octopus,Octopodidae,Amphioctopus,LC,6521579,Q13366755,469418,5
-Amphioctopus_varunae,Amphioctopus varunae,,Octopodidae,Amphioctopus,DD,6521567,Q13366756,699546,3
-Callistoctopus_alpheus,Callistoctopus alpheus,,Octopodidae,Callistoctopus,LC,6521641,Q3789697,699734,3
-Callistoctopus_aspilosomatis,Callistoctopus aspilosomatis,,Octopodidae,Callistoctopus,LC,5856005,Q2306377,699735,4
-Callistoctopus_bunurong,Callistoctopus bunurong,southern white-spot octopus,Octopodidae,Callistoctopus,LC,6521646,Q2317188,699736,4
-Callistoctopus_dierythraeus,Callistoctopus dierythraeus,,Octopodidae,Callistoctopus,LC,6521648,Q3051930,699737,3
-Callistoctopus_furvus,Callistoctopus furvus,Brazilian eastern octopus,Octopodidae,Callistoctopus,,6521643,,,1
-Callistoctopus_graptus,Callistoctopus graptus,,Octopodidae,Callistoctopus,LC,6521645,Q2754853,699738,3
-Callistoctopus_lechenaultii,Callistoctopus lechenaultii,,Octopodidae,Callistoctopus,DD,6521639,Q3822839,699739,3
-Callistoctopus_luteus,Callistoctopus luteus,,Octopodidae,Callistoctopus,LC,5856007,Q3201018,469641,8
-Callistoctopus_macropus,Callistoctopus macropus,Atlantic White-Spotted Octopus,Octopodidae,Callistoctopus,LC,5856010,Q2235326,473170,6
-Callistoctopus_minor,Callistoctopus minor,,Octopodidae,Callistoctopus,,9916438,,,0
-Callistoctopus_nocturnus,Callistoctopus nocturnus,,Octopodidae,Callistoctopus,LC,6521649,Q2949104,699740,3
-Callistoctopus_ornatus,Callistoctopus ornatus,ornate octopus,Octopodidae,Callistoctopus,LC,5856009,Q13449624,121606,6
-Callistoctopus_rapanui,Callistoctopus rapanui,,Octopodidae,Callistoctopus,DD,6521642,Q13449625,699741,3
-Callistoctopus_tenuipes,Callistoctopus tenuipes,,Octopodidae,Callistoctopus,,12177471,,,0
-Callistoctopus_xiaohongxu,Callistoctopus xiaohongxu,,Octopodidae,Callistoctopus,,11688434,,,0
-Cistopus_chinensis,Cistopus chinensis,White-spotted pouched octopus,Octopodidae,Cistopus,DD,6521582,Q13468694,699745,1
-Cistopus_indicus,Cistopus indicus,old woman octopus,Octopodidae,Cistopus,LC,9583069,Q2681532,657897,7
-Cistopus_platinoidus,Cistopus platinoidus,,Octopodidae,Cistopus,,7422507,Q61696526,699746,0
-Cistopus_taiwanicus,Cistopus taiwanicus,Taiwan pouched octopus,Octopodidae,Cistopus,LC,6127305,Q13468695,699747,5
-Danoctopus_annae,Danoctopus annae,,Octopodidae,Danoctopus,,7860297,Q61692311,,0
-Eledonenta_filholiana,Eledonenta filholiana,,Octopodidae,Callistoctopus,,6521638,,,0
-Euaxoctopus_panamensis,Euaxoctopus panamensis,Crescent Octopus,Octopodidae,Euaxoctopus,DD,2289440,Q2134386,699760,4
-Euaxoctopus_pillsburyae,Euaxoctopus pillsburyae,map octopus,Octopodidae,Euaxoctopus,DD,2289439,Q2377181,124905,4
-Euaxoctopus_scalenus,Euaxoctopus scalenus,,Octopodidae,Euaxoctopus,DD,2289441,Q2733603,699761,3
-Galeoctopus_lateralis,Galeoctopus lateralis,Sharkclub Octopus,Octopodidae,Galeoctopus,LC,4621812,Q13639006,700056,4
-Grimpella_thaumastocheir,Grimpella thaumastocheir,Velvet Octopus,Octopodidae,Grimpella,DD,2289375,Q2098022,700058,4
-Hapalochlaena_fasciata,Hapalochlaena fasciata,Blue-lined octopus,Octopodidae,Hapalochlaena,LC,2289328,Q2120872,520718,12
-Hapalochlaena_lunulata,Hapalochlaena lunulata,Greater blue-ringed octopus,Octopodidae,Hapalochlaena,LC,2289324,Q1123809,199917,15
-Hapalochlaena_maculosa,Hapalochlaena maculosa,Southern blue-ringed octopus,Octopodidae,Hapalochlaena,LC,2289331,Q1850495,372111,21
-Hapalochlaena_nierstraszi,Hapalochlaena nierstraszi,,Octopodidae,Hapalochlaena,DD,2289326,Q1818506,752296,6
-Histoctopus_discus,Histoctopus discus,,Octopodidae,Histoctopus,DD,6521636,Q13232249,700066,0
-Histoctopus_zipkasae,Histoctopus zipkasae,Zippy’s octopus,Octopodidae,Histoctopus,LC,6521635,Q13232250,700063,1
-Lepidoctopus_joaquini,Lepidoctopus joaquini,,Octopodidae,Lepidoctopus,,10548461,Q110914891,,0
-Macrochlaena_winckworthi,Macrochlaena winckworthi,Winckworth's octopus,Octopodidae,Macrochlaena,DD,6521631,Q13804311,700079,4
-Macroctopus_maorum,Macroctopus maorum,New Zealand octopus,Octopodidae,Macroctopus,LC,6521584,Q3198439,491868,5
-Macrotritopus_beatrixi,Macrotritopus beatrixi,,Octopodidae,Macrotritopus,,11156497,,,0
-Macrotritopus_defilippi,Macrotritopus defilippi,Longarm Octopus,Octopodidae,Macrotritopus,LC,6521651,Q13807150,253679,5
-Macrotritopus_equivocus,Macrotritopus equivocus,,Octopodidae,Macrotritopus,,2289610,,,0
-Macrotritopus_scorpio,Macrotritopus scorpio,,Octopodidae,Macrotritopus,DD,6521654,Q106071913,,0
-Octopus_alatus,Octopus alatus,,Octopodidae,Octopus,,2289656,Q2358035,,3
-Octopus_alecto,Octopus alecto,Snakearm Octopus,Octopodidae,Octopus,LC,2289617,Q3200190,253680,4
-Octopus_americanus,Octopus americanus,,Octopodidae,Octopus,,8274427,Q106071856,,0
-Octopus_aranea,Octopus aranea,,Octopodidae,Octopus,,2289577,Q107022300,,0
-Octopus_araneoides,Octopus araneoides,,Octopodidae,Octopus,,2289710,Q3202942,,4
-Octopus_arborescens,Octopus arborescens,,Octopodidae,Octopus,,2289542,Q3199040,,3
-Octopus_argus,Octopus argus,,Octopodidae,Octopus,DD,2289625,Q13908023,699530,0
-Octopus_australis,Octopus australis,Southern Octopus,Octopodidae,Octopus,LC,2289511,Q2699589,699529,4
-Octopus_balboai,Octopus balboai,,Octopodidae,Octopus,DD,2289622,Q2752706,699852,3
-Octopus_berenice,Octopus berenice,,Octopodidae,Octopus,DD,6521616,Q13908028,699854,1
-Octopus_berrima,Octopus berrima,Southern Keeled Octopus,Octopodidae,Octopus,LC,2289693,Q2332701,560935,4
-Octopus_bimaculatus,Octopus bimaculatus,two-spotted octopus,Octopodidae,Octopus,LC,2289658,Q2292787,121162,4
-Octopus_bimaculoides,Octopus bimaculoides,California two-spot octopus,Octopodidae,Octopus,LC,2289644,Q2616929,54509,6
-Octopus_bocki,Octopus bocki,Bock's Pygmy Octopus,Octopodidae,Octopus,DD,2289506,Q2594368,699855,4
-Octopus_briareus,Octopus briareus,Caribbean reef octopus,Octopodidae,Octopus,LC,2289580,Q2109910,253681,7
-Octopus_bulbus,Octopus bulbus,Bulbtip Octopus,Octopodidae,Octopus,DD,4621801,Q13908034,699856,1
-Octopus_californicus,Octopus californicus,orange bigeye octopus,Octopodidae,Octopus,,2289634,Q1842987,699857,5
-Octopus_cephea,Octopus cephea,,Octopodidae,Octopus,,6521597,Q41009507,,0
-Octopus_chierchiae,Octopus chierchiae,lesser Pacific striped octopus,Octopodidae,Octopus,DD,2289548,Q2019921,699859,4
-Octopus_chuni,Octopus chuni,,Octopodidae,Octopus,,6521592,Q106071742,,0
-Octopus_ciliatus,Octopus ciliatus,,Octopodidae,Octopus,,6521593,Q106071743,,0
-Octopus_conispadiceus,Octopus conispadiceus,chestnut octopus,Octopodidae,Octopus,,2289646,Q3187558,699860,8
-Octopus_cyanea,Octopus cyanea,day octopus,Octopodidae,Octopus,LC,2289535,Q3791011,49056,10
-Octopus_diminutus,Octopus diminutus,,Octopodidae,Octopus,,6521596,Q13908041,699861,0
-Octopus_djinda,Octopus djinda,Western Rock Octopus,Octopodidae,Octopus,,11374319,Q109907696,,1
-Octopus_favonius,Octopus favonius,,Octopodidae,Octopus,DD,2289707,Q2676146,699862,3
-Octopus_filamentosus,Octopus filamentosus,,Octopodidae,Octopus,,2289576,Q2245013,,3
-Octopus_fitchi,Octopus fitchi,Lilliput octopus,Octopodidae,Octopus,DD,2289547,Q2658609,253683,4
-Octopus_fujitai,Octopus fujitai,,Octopodidae,Octopus,,2289512,Q2151918,,3
-Octopus_gardineri,Octopus gardineri,,Octopodidae,Octopus,DD,2289587,Q2932474,699863,3
-Octopus_globosus,Octopus globosus,globe octopus,Octopodidae,Octopus,,2289530,Q2034020,,4
-Octopus_gorgonus,Octopus gorgonus,,Octopodidae,Octopus,,6521617,Q13908056,568531,0
-Octopus_guangdongenis,Octopus guangdongenis,,Octopodidae,Octopus,,2289670,Q3793169,,0
-Octopus_harpedon,Octopus harpedon,Spaghetti Octopus,Octopodidae,Octopus,DD,4621806,Q13908061,699864,1
-Octopus_hattai,Octopus hattai,,Octopodidae,Octopus,DD,2289638,Q3202133,699866,3
-Octopus_hawaiiensis,Octopus hawaiiensis,Hawaiian Octopus,Octopodidae,Octopus,,6521612,Q13908067,370810,1
-Octopus_hawiiensis,Octopus hawiiensis,,Octopodidae,Octopus,DD,10870387,Q81850562,,0
-Octopus_hoeki,Octopus hoeki,,Octopodidae,Octopus,,6521628,Q106071866,,0
-Octopus_hongkongensis,Octopus hongkongensis,Amadako Octopus,Octopodidae,Octopus,,2289522,Q2239676,752299,2
-Octopus_hubbsorum,Octopus hubbsorum,Hubbs' Octopus,Octopodidae,Octopus,LC,2289709,Q2742456,253684,4
-Octopus_humilis,Octopus humilis,,Octopodidae,Octopus,,6521599,Q13908075,699867,0
-Octopus_hummelincki,Octopus hummelincki,bumblebee two-spot octopus,Octopodidae,Octopus,DD,2289599,Q1899810,253685,4
-Octopus_hyalinus,Octopus hyalinus,,Octopodidae,Octopus,,2289811,Q107022305,,0
-Octopus_incella,Octopus incella,Large-eared Octopus,Octopodidae,Octopus,,5856025,Q13908098,699868,1
-Octopus_inconspicuus,Octopus inconspicuus,,Octopodidae,Octopus,,6521591,Q107022307,,0
-Octopus_insularis,Octopus insularis,Brazil reef octopus,Octopodidae,Octopus,,6521613,Q10340168,699869,2
-Octopus_jeraldi,Octopus jeraldi,,Octopodidae,Octopus,,10702801,Q107022310,,0
-Octopus_jollyorum,Octopus jollyorum,,Octopodidae,Octopus,,8624047,Q61696992,,0
-Octopus_joubini,Octopus joubini,Atlantic pygmy octopus,Octopodidae,Octopus,LC,2289620,Q2626939,226202,4
-Octopus_kaharoa,Octopus kaharoa,Kaharoa Octopus,Octopodidae,Octopus,NT,4357191,Q1867686,393690,4
-Octopus_kapalae,Octopus kapalae,,Octopodidae,Octopus,,9445111,Q61701280,699870,0
-Octopus_kaurna,Octopus kaurna,southern sand octopus,Octopodidae,Octopus,DD,2289655,Q2633536,533797,4
-Octopus_laqueus,Octopus laqueus,Friendly Octopus,Octopodidae,Octopus,,4357187,Q13908103,699871,1
-Octopus_longispadiceus,Octopus longispadiceus,Pulpo,Octopodidae,Octopus,,2289618,Q2396955,,5
-Octopus_madokai,Octopus madokai,,Octopodidae,Octopus,,2289523,Q106071894,,0
-Octopus_mariles,Octopus mariles,,Octopodidae,Octopus,,6521595,Q13908111,699877,0
-Octopus_maya,Octopus maya,Mexican four-eyed octopus,Octopodidae,Octopus,LC,2289607,Q2170245,253686,4
-Octopus_medoria,Octopus medoria,,Octopodidae,Octopus,,6521630,Q41009541,,0
-Octopus_microphthalmus,Octopus microphthalmus,,Octopodidae,Octopus,DD,2289695,Q2316622,699878,3
-Octopus_micropyrsus,Octopus micropyrsus,California Lilliput Octopus,Octopodidae,Octopus,DD,2289546,Q2267032,699879,4
-Octopus_micros,Octopus micros,Pygmy Keeled Octopus,Octopodidae,Octopus,DD,4621805,Q13908118,699880,1
-Octopus_mimus,Octopus mimus,Northern Octopus,Octopodidae,Octopus,LC,2289665,Q2912962,542836,4
-Octopus_minor,Octopus minor,Whiparm octopus,Octopodidae,Octopus,DD,2289697,Q76565,474817,10
-Octopus_monterosatoi,Octopus monterosatoi,,Octopodidae,Octopus,,6521618,Q106071897,,0
-Octopus_moschites,Octopus moschites,,Octopodidae,Octopus,,6521610,,,0
-Octopus_mutilans,Octopus mutilans,,Octopodidae,Octopus,DD,2289645,Q2249452,699881,3
-Octopus_nanhaiensis,Octopus nanhaiensis,,Octopodidae,Octopus,,2289659,Q2445024,,3
-Octopus_nanus,Octopus nanus,Nanny Octopus,Octopodidae,Octopus,DD,2289669,Q2460427,699882,4
-Octopus_niveus,Octopus niveus,,Octopodidae,Octopus,,2289648,Q1998109,,3
-Octopus_occidentalis,Octopus occidentalis,Ascension Octopus,Octopodidae,Octopus,DD,2289712,Q2389849,328456,4
-Octopus_ochotensis,Octopus ochotensis,Okhotsk octopus,Octopodidae,Octopus,,2289520,Q2258290,,4
-Octopus_oculifer,Octopus oculifer,Galapogos octopus,Octopodidae,Octopus,LC,2289628,Q2004919,63689,4
-Octopus_oliveri,Octopus oliveri,Oliver's Octopus,Octopodidae,Octopus,,2289544,Q3204034,393692,4
-Octopus_olivieri,Octopus olivieri,,Octopodidae,Octopus,DD,10803373,Q81850558,,0
-Octopus_oshimai,Octopus oshimai,,Octopodidae,Octopus,,2289550,Q2078747,,6
-Octopus_pallidus,Octopus pallidus,pale octopus,Octopodidae,Octopus,LC,2289507,Q3204024,699883,4
-Octopus_parvus,Octopus parvus,Japanese pygmy octopus,Octopodidae,Octopus,DD,2289528,Q2254832,699884,4
-Octopus_penicillifer,Octopus penicillifer,,Octopodidae,Octopus,DD,2289552,Q2545049,253688,3
-Octopus_peronii,Octopus peronii,,Octopodidae,Octopus,,4621791,Q106071902,,0
-Octopus_prashadi,Octopus prashadi,,Octopodidae,Octopus,,2289549,Q2669478,,3
-Octopus_pricei,Octopus pricei,,Octopodidae,Octopus,,2289571,Q3814711,,3
-Octopus_pumilus,Octopus pumilus,,Octopodidae,Octopus,DD,2289600,Q1995187,699885,3
-Octopus_pyrum,Octopus pyrum,,Octopodidae,Octopus,DD,4621803,Q2128546,699886,3
-Octopus_rubescens,Octopus rubescens,East Pacific red octopus,Octopodidae,Octopus,LC,2289636,Q2289579,47455,8
-Octopus_salutii,Octopus salutii,Spider octopus,Octopodidae,Octopus,DD,2289518,Q2496043,699887,2
-Octopus_sanctaehelenae,Octopus sanctaehelenae,St. Helena Octopus,Octopodidae,Octopus,DD,2289509,Q2782760,699888,4
-Octopus_saphenia,Octopus saphenia,,Octopodidae,Octopus,,6521602,Q107022344,,0
-Octopus_sasakii,Octopus sasakii,,Octopodidae,Octopus,,2289595,Q1917008,,3
-Octopus_selene,Octopus selene,moon octopus,Octopodidae,Octopus,LC,2289569,Q2067743,699889,1
-Octopus_sinensis,Octopus sinensis,Madako,Octopodidae,Octopus,,6521626,Q61684087,752300,5
-Octopus_spinosus,Octopus spinosus,,Octopodidae,Octopus,,2289666,Q2460731,,3
-Octopus_stictochrus,Octopus stictochrus,,Octopodidae,Octopus,,2289553,Q13908124,752301,0
-Octopus_superciliosus,Octopus superciliosus,Frilled Pygmy Octopus,Octopodidae,Octopus,DD,2289662,Q2497078,699890,4
-Octopus_taganga,Octopus taganga,,Octopodidae,Octopus,,8887284,Q61699361,699891,0
-Octopus_tankahkeei,Octopus tankahkeei,,Octopodidae,Octopus,,11750821,,,0
-Octopus_tayrona,Octopus tayrona,,Octopodidae,Octopus,,8900569,Q61699360,699892,0
-Octopus_tehuelchus,Octopus tehuelchus,Tehuelche Octopus,Octopodidae,Octopus,DD,2289589,Q3198523,568240,4
-Octopus_tenuipulvinus,Octopus tenuipulvinus,,Octopodidae,Octopus,,4357194,Q106071918,,0
-Octopus_tetricus,Octopus tetricus,gloomy octopus,Octopodidae,Octopus,LC,2289640,Q2536380,343444,5
-Octopus_tsugarensis,Octopus tsugarensis,,Octopodidae,Octopus,,2289641,Q2608643,,3
-Octopus_validus,Octopus validus,,Octopodidae,Octopus,,2289593,Q2017645,,3
-Octopus_variabilis,Octopus variabilis,whiparm octopus,Octopodidae,Octopus,,4357189,Q15233987,,4
-Octopus_veligero,Octopus veligero,veiled octopus,Octopodidae,Octopus,DD,2289606,Q3201879,253689,4
-Octopus_ventricosus,Octopus ventricosus,,Octopodidae,Octopus,,6521615,Q106071929,,0
-Octopus_venustus,Octopus venustus,,Octopodidae,Octopus,,6521611,Q106071931,,0
-Octopus_verrucosus,Octopus verrucosus,,Octopodidae,Octopus,DD,2289706,Q2496836,699893,3
-Octopus_vitiensis,Octopus vitiensis,bighead octopus,Octopodidae,Octopus,DD,2289643,Q2330094,699894,4
-Octopus_vulgaris,Octopus vulgaris,common octopus,Octopodidae,Octopus,LC,2289671,Q651361,49315,55
-Octopus_warringa,Octopus warringa,Club Pygmy Octopus,Octopodidae,Octopus,DD,2289517,Q2050190,752302,4
-Octopus_wolfi,Octopus wolfi,Wolf's Pygmy Octopus,Octopodidae,Octopus,LC,2289632,Q1973654,699895,5
-Octopus_yendoi,Octopus yendoi,Spotty octopus,Octopodidae,Octopus,,2289554,Q2209437,,5
-Octopus_zonatus,Octopus zonatus,Atlantic banded octopus,Octopodidae,Octopus,DD,2289660,Q2930110,699896,4
-Paroctopus_araneoides,Paroctopus araneoides,,Octopodidae,Paroctopus,,2289711,Q106071936,,0
-Paroctopus_cthulu,Paroctopus cthulu,,Octopodidae,Paroctopus,,11201216,,,0
-Paroctopus_digueti,Paroctopus digueti,Pacific pygmy octopus,Octopodidae,Paroctopus,LC,5856043,Q2196142,253682,4
-Paroctopus_mercatoris,Paroctopus mercatoris,Caribbean Dwarf Octopus,Octopodidae,Paroctopus,DD,8574323,Q1847541,253687,4
-Pinnoctopus_cordiformis,Pinnoctopus cordiformis,,Octopodidae,Pinnoctopus,,2289605,Q1915129,,3
-Pinnoctopus_kermadecensis,Pinnoctopus kermadecensis,Kermadec Octopus,Octopodidae,Pinnoctopus,DD,4621789,Q105693207,699743,4
-Pteroctopus_eurycephala,Pteroctopus eurycephala,,Octopodidae,Pteroctopus,,2289428,Q2103748,,3
-Pteroctopus_hoylei,Pteroctopus hoylei,Pacific fourhorn octopus,Octopodidae,Pteroctopus,DD,2289430,Q3201846,699795,4
-Pteroctopus_keralensis,Pteroctopus keralensis,,Octopodidae,Pteroctopus,,2289435,Q2376806,,3
-Pteroctopus_schmidti,Pteroctopus schmidti,Dana octopus,Octopodidae,Pteroctopus,DD,2289426,Q2592803,253690,4
-Pteroctopus_tetracirrhus,Pteroctopus tetracirrhus,fourhorn octopus,Octopodidae,Pteroctopus,LC,2289422,Q1882022,253691,4
-Pteroctopus_witjazi,Pteroctopus witjazi,,Octopodidae,Pteroctopus,,2289425,Q3199581,,0
-Robsonella_campbelli,Robsonella campbelli,Campbell's Octopus,Octopodidae,Robsonella,DD,11017537,Q2572380,354949,4
-Robsonella_fontaniana,Robsonella fontaniana,Robsonella fontanianus,Octopodidae,Robsonella,LC,2289503,Q2777827,699796,33
-Robsonella_huttoni,Robsonella huttoni,Midget Octopus,Octopodidae,Robsonella,DD,2289502,Q2164025,1104199,4
-Robsonella_mernoo,Robsonella mernoo,New Zealand Dwarf Octopus,Octopodidae,Robsonella,DD,11027609,Q1868503,393691,4
-Scaergus_patagiatus,Scaergus patagiatus,,Octopodidae,Scaergus,DD,10712083,Q81850556,,0
-Scaergus_unicirrhus,Scaergus unicirrhus,Atlantic warty octopus,Octopodidae,Scaergus,DD,10887643,Q81850559,,1
-Scaerugus_patagiatus,Scaerugus patagiatus,,Octopodidae,Scaerugus,,6127304,Q11057290,,2
-Scaeurgus_jumeau,Scaeurgus jumeau,,Octopodidae,Scaeurgus,,4357205,Q14314197,699797,0
-Scaeurgus_nesisi,Scaeurgus nesisi,,Octopodidae,Scaeurgus,,4357209,Q14314227,699798,0
-Scaeurgus_patagiatus,Scaeurgus patagiatus,,Octopodidae,Scaeurgus,,2289344,Q2262309,752303,3
-Scaeurgus_tuber,Scaeurgus tuber,,Octopodidae,Scaeurgus,,4357208,Q14314228,699799,0
-Scaeurgus_unicirrhus,Scaeurgus unicirrhus,Unicorn Octopus,Octopodidae,Scaeurgus,,9385151,Q2403693,253692,4
-Teretoctopus_alcocki,Teretoctopus alcocki,,Octopodidae,Teretoctopus,DD,2289726,Q2611673,700096,0
-Teretoctopus_indicus,Teretoctopus indicus,,Octopodidae,Teretoctopus,DD,2289727,Q2787457,700099,3
-Thaumoctopus_mimicus,Thaumoctopus mimicus,Mimic octopus,Octopodidae,Thaumoctopus,LC,4357171,Q132999,319764,25
-Wunderpus_photogenicus,Wunderpus photogenicus,Wunderpus,Octopodidae,Wunderpus,LC,4621788,Q140098,126091,5
-Ocythoe_tuberculata,Ocythoe tuberculata,tuberculate pelagic octopus,Ocythoidae,Ocythoe,LC,5189637,Q2467252,253694,5
-Cryptoteuthis_brevibracchiata,Cryptoteuthis brevibracchiata,Short-armed Flapjack Octopod,Opisthoteuthidae,Cryptoteuthis,DD,4357129,Q13503217,432408,1
-Grimpoteuthis_abyssicola,Grimpoteuthis abyssicola,Red Jellyhead,Opisthoteuthidae,Grimpoteuthis,DD,4357136,Q2143765,432435,2
-Grimpoteuthis_angularis,Grimpoteuthis angularis,Angle-shelled Dumbo Octopus,Opisthoteuthidae,Grimpoteuthis,,11530801,Q115274053,,1
-Grimpoteuthis_bathynectes,Grimpoteuthis bathynectes,,Opisthoteuthidae,Grimpoteuthis,LC,2289262,Q2468796,432436,1
-Grimpoteuthis_boylei,Grimpoteuthis boylei,Boyle's Flapjack Octopod,Opisthoteuthidae,Grimpoteuthis,LC,4357133,Q13647896,432437,1
-Grimpoteuthis_challengeri,Grimpoteuthis challengeri,,Opisthoteuthidae,Grimpoteuthis,LC,4357130,Q13647903,432438,1
-Grimpoteuthis_discoveryi,Grimpoteuthis discoveryi,Dumbo octopus,Opisthoteuthidae,Grimpoteuthis,LC,4357134,Q13647906,432439,3
-Grimpoteuthis_greeni,Grimpoteuthis greeni,Green's Dumbo Octopus,Opisthoteuthidae,Grimpoteuthis,,11930049,Q116765585,,1
-Grimpoteuthis_hippocrepium,Grimpoteuthis hippocrepium,,Opisthoteuthidae,Grimpoteuthis,DD,2289270,Q2329570,432440,1
-Grimpoteuthis_imperator,Grimpoteuthis imperator,Emperor dumbo,Opisthoteuthidae,Grimpoteuthis,,11195960,Q106676382,,1
-Grimpoteuthis_innominata,Grimpoteuthis innominata,Small Jellyhead,Opisthoteuthidae,Grimpoteuthis,DD,4621763,Q13647910,408668,2
-Grimpoteuthis_meangensis,Grimpoteuthis meangensis,,Opisthoteuthidae,Grimpoteuthis,DD,2289263,Q1951319,432441,1
-Grimpoteuthis_megaptera,Grimpoteuthis megaptera,,Opisthoteuthidae,Grimpoteuthis,DD,2289280,Q1895085,432442,1
-Grimpoteuthis_pacifica,Grimpoteuthis pacifica,,Opisthoteuthidae,Grimpoteuthis,DD,2289285,Q3828012,432443,1
-Grimpoteuthis_plena,Grimpoteuthis plena,,Opisthoteuthidae,Grimpoteuthis,DD,2289272,Q2634571,432444,1
-Grimpoteuthis_tuftsi,Grimpoteuthis tuftsi,,Opisthoteuthidae,Grimpoteuthis,DD,2289284,Q2148666,432445,1
-Grimpoteuthis_umbellata,Grimpoteuthis umbellata,,Opisthoteuthidae,Grimpoteuthis,DD,2289266,Q2861587,432446,1
-Grimpoteuthis_wuelkeri,Grimpoteuthis wuelkeri,Wülker's Flapjack Octopod,Opisthoteuthidae,Grimpoteuthis,DD,4357131,Q13647913,432447,2
-Grimpoteuthis_wulkeri,Grimpoteuthis wulkeri,,Opisthoteuthidae,Grimpoteuthis,,2289278,Q3829499,,0
-Luteuthis_dentatus,Luteuthis dentatus,Toothed Flapjack Octopod,Opisthoteuthidae,Luteuthis,DD,4357126,Q2194317,432465,2
-Luteuthis_shuishi,Luteuthis shuishi,,Opisthoteuthidae,Luteuthis,DD,4357127,Q11130607,432466,2
-Opisthoteuthis_agassizii,Opisthoteuthis agassizii,,Opisthoteuthidae,Opisthoteuthis,DD,2289253,Q2626476,432506,1
-Opisthoteuthis_albatrossi,Opisthoteuthis albatrossi,North Pacific cirrate octopus,Opisthoteuthidae,Opisthoteuthis,DD,6521528,Q13930543,432507,2
-Opisthoteuthis_borealis,Opisthoteuthis borealis,,Opisthoteuthidae,Opisthoteuthis,DD,4357107,Q13930548,432508,0
-Opisthoteuthis_bruuni,Opisthoteuthis bruuni,,Opisthoteuthidae,Opisthoteuthis,DD,6521529,Q14650449,432509,1
-Opisthoteuthis_californiana,Opisthoteuthis californiana,flapjack octopus,Opisthoteuthidae,Opisthoteuthis,DD,2289248,Q2518119,432510,6
-Opisthoteuthis_calypso,Opisthoteuthis calypso,,Opisthoteuthidae,Opisthoteuthis,VU,4357108,Q13930557,425125,1
-Opisthoteuthis_chathamensis,Opisthoteuthis chathamensis,Roughy Umbrella Octopus,Opisthoteuthidae,Opisthoteuthis,CR,4357112,Q1962701,410310,2
-Opisthoteuthis_depressa,Opisthoteuthis depressa,Japanese pancake devilfishes,Opisthoteuthidae,Opisthoteuthis,DD,2289260,Q2012643,432511,3
-Opisthoteuthis_dongshaensis,Opisthoteuthis dongshaensis,,Opisthoteuthidae,Opisthoteuthis,DD,6521530,Q13930561,432512,0
-Opisthoteuthis_donshaensis,Opisthoteuthis donshaensis,,Opisthoteuthidae,Opisthoteuthis,,6127307,Q11103598,,2
-Opisthoteuthis_extensa,Opisthoteuthis extensa,,Opisthoteuthidae,Opisthoteuthis,DD,2289249,Q2217365,432513,1
-Opisthoteuthis_grimaldii,Opisthoteuthis grimaldii,Grimaldi's Flapjack Octopod,Opisthoteuthidae,Opisthoteuthis,DD,2289255,Q2177900,432514,2
-Opisthoteuthis_hardyi,Opisthoteuthis hardyi,,Opisthoteuthidae,Opisthoteuthis,DD,4357109,Q13930567,432515,1
-Opisthoteuthis_japonica,Opisthoteuthis japonica,,Opisthoteuthidae,Opisthoteuthis,DD,2289250,Q2386864,432516,6
-Opisthoteuthis_massyae,Opisthoteuthis massyae,Massy's Flapjack Octopod,Opisthoteuthidae,Opisthoteuthis,VU,4357110,Q2587777,425142,2
-Opisthoteuthis_medusoides,Opisthoteuthis medusoides,,Opisthoteuthidae,Opisthoteuthis,DD,2289251,Q2396329,432517,1
-Opisthoteuthis_mero,Opisthoteuthis mero,Mero's Umbrella Octopus,Opisthoteuthidae,Opisthoteuthis,EN,4357111,Q2033543,393964,2
-Opisthoteuthis_persephone,Opisthoteuthis persephone,,Opisthoteuthidae,Opisthoteuthis,DD,2289252,Q2145664,432518,1
-Opisthoteuthis_philipii,Opisthoteuthis philipii,,Opisthoteuthidae,Opisthoteuthis,DD,2289254,Q2180819,432519,1
-Opisthoteuthis_pluto,Opisthoteuthis pluto,,Opisthoteuthidae,Opisthoteuthis,DD,2289258,Q2263822,432520,1
-Opisthoteuthis_robsoni,Opisthoteuthis robsoni,Deep-water Umbrella Octopus,Opisthoteuthidae,Opisthoteuthis,DD,4357113,Q4287561,393965,2
-Stauroteuthis_gilchristi,Stauroteuthis gilchristi,,Stauroteuthidae,Stauroteuthis,DD,5855997,Q2500665,432535,1
-Stauroteuthis_syrtensis,Stauroteuthis syrtensis,Glowing Sucker Octopus,Stauroteuthidae,Stauroteuthis,DD,2289736,Q1964816,432536,2
-Tremoctopus_gelatus,Tremoctopus gelatus,Gelatinous Blanket Octopus,Tremoctopodidae,Tremoctopus,LC,2289810,Q658716,432547,2
-Tremoctopus_gracilis,Tremoctopus gracilis,Palmate Octopus,Tremoctopodidae,Tremoctopus,LC,4357214,Q14503627,432548,2
-Tremoctopus_robsonianus,Tremoctopus robsonianus,Robson's Blanket Octopus,Tremoctopodidae,Tremoctopus,LC,4621755,Q2432875,432549,1
-Tremoctopus_violaceus,Tremoctopus violaceus,Common blanket octopus,Tremoctopodidae,Tremoctopus,LC,2289798,Q3201248,253696,14
+id,scientificName,en,family,genus,iucnStatus,gbif,wikidata,inaturalist,nameLanguages,gbifOnly
+Haliphron_atlanticus,Haliphron atlanticus,Seven-arm octopus,Alloposidae,Haliphron,LC,2289216,Q603484,253673,24,
+Amphitretus_pelagicus,Amphitretus pelagicus,telescope octopus,Amphitretidae,Amphitretus,LC,5189592,Q2419548,328454,7,
+Amphitretus_thielei,Amphitretus thielei,,Amphitretidae,Amphitretus,LC,5189595,Q1960482,385473,0,
+Bolitaena_massyae,Bolitaena massyae,,Amphitretidae,Bolitaena,,2289234,Q3797823,653415,0,
+Bolitaena_pygmaea,Bolitaena pygmaea,Pygmy pelagic octopus,Amphitretidae,Bolitaena,LC,4621769,Q10923825,292209,3,
+Bolitaena_sheardi,Bolitaena sheardi,,Amphitretidae,Bolitaena,,11197411,Q2344139,,0,
+Japetella_diaphana,Japetella diaphana,Diaphanous pelagic octopod,Amphitretidae,Japetella,LC,2289230,Q1995910,253676,3,
+Japetella_heathi,Japetella heathi,,Amphitretidae,Japetella,,2289228,Q2382020,,0,
+Japetella_prismatica,Japetella prismatica,,Amphitretidae,Japetella,,2289224,Q63731121,,0,
+Vitreledonella_alberti,Vitreledonella alberti,,Amphitretidae,Vitreledonella,,2289291,Q3824994,752281,0,
+Vitreledonella_richardi,Vitreledonella richardi,Glass Octopus,Amphitretidae,Vitreledonella,LC,2289293,Q3816073,398692,2,
+Argonauta_argo,Argonauta argo,Greater Argonaut,Argonautidae,Argonauta,LC,5189614,Q39514,253674,20,
+Argonauta_bottgeri,Argonauta bottgeri,,Argonautidae,Argonauta,,5963134,,,0,yes
+Argonauta_cymbiu,Argonauta cymbiu,,Argonautidae,Argonauta,,10784380,,,0,yes
+Argonauta_geniculata,Argonauta geniculata,,Argonautidae,Argonauta,,11205819,Q106071606,,0,
+Argonauta_hians,Argonauta hians,winged argonaut,Argonautidae,Argonauta,LC,5189604,Q2578622,292208,5,
+Argonauta_nodosus,Argonauta nodosus,knobby argonaut,Argonautidae,Argonauta,LC,8413515,Q2205883,386056,2,
+Argonauta_nouryi,Argonauta nouryi,rough-keeled argonaut,Argonautidae,Argonauta,LC,5189601,Q2355653,253675,2,
+Bathypolypus_arcticus,Bathypolypus arcticus,North Atlantic Octopus,Bathypolypodidae,Bathypolypus,LC,2289309,Q3400334,604017,4,
+Bathypolypus_bairdii,Bathypolypus bairdii,spoonarm octopus,Bathypolypodidae,Bathypolypus,LC,4357180,Q2224189,699436,4,
+Bathypolypus_ergasticus,Bathypolypus ergasticus,Fischers' Bathyal Octopus,Bathypolypodidae,Bathypolypus,LC,6521656,Q3202700,699673,4,
+Bathypolypus_pugniger,Bathypolypus pugniger,Bathypelagic Octopus,Bathypolypodidae,Bathypolypus,LC,4357178,Q13436549,699674,1,
+Bathypolypus_rubrostictus,Bathypolypus rubrostictus,,Bathypolypodidae,Bathypolypus,DD,6521657,Q13436551,699675,0,
+Bathypolypus_sponsalis,Bathypolypus sponsalis,globose octopus,Bathypolypodidae,Bathypolypus,LC,2289321,Q3199536,652685,4,
+Bathypolypus_valdiviae,Bathypolypus valdiviae,Valdivia Bathyal Octopus,Bathypolypodidae,Bathypolypus,LC,2289302,Q2349622,54034,5,
+Bathypolypus_validus,Bathypolypus validus,,Bathypolypodidae,Bathypolypus,,6127302,Q11069295,,2,
+Cirroctopus_antarcticus,Cirroctopus antarcticus,,Cirroctopodidae,Cirroctopus,LC,6521531,Q3831216,798080,0,
+Cirroctopus_glacialis,Cirroctopus glacialis,Icy Finned Octopod,Cirroctopodidae,Cirroctopus,LC,4357121,Q2845571,432404,2,
+Cirroctopus_hochbergi,Cirroctopus hochbergi,Four-blotched Umbrella Octopus,Cirroctopodidae,Cirroctopus,EN,4357120,Q2127299,387632,2,
+Cirroctopus_mawsoni,Cirroctopus mawsoni,,Cirroctopodidae,Cirroctopus,LC,2289289,Q2589200,432405,1,
+Cirroteuthis_muelleri,Cirroteuthis muelleri,cirrate octopus,Cirroteuthidae,Cirroteuthis,LC,4357124,Q2974298,387633,4,
+Cirrothauma_magna,Cirrothauma magna,,Cirroteuthidae,Cirrothauma,DD,6521532,Q13468613,432406,1,
+Cirrothauma_murrayi,Cirrothauma murrayi,blind cirrate octopus,Cirroteuthidae,Cirrothauma,DD,2289790,Q2974299,432407,3,
+Laetmoteuthis_lugubris,Laetmoteuthis lugubris,,Cirroteuthidae,Laetmoteuthis,,7471862,Q61692707,752244,0,
+Eledone_caparti,Eledone caparti,Tropical Octopus,Eledonidae,Eledone,DD,2289362,Q3200849,663799,4,
+Eledone_cirrhosa,Eledone cirrhosa,curled octopus,Eledonidae,Eledone,LC,2289348,Q3201483,447428,14,
+Eledone_gaucha,Eledone gaucha,,Eledonidae,Eledone,DD,2289367,Q3202113,699753,3,
+Eledone_leucoderma,Eledone leucoderma,,Eledonidae,Eledone,,6521589,Q107022315,,0,
+Eledone_massyae,Eledone massyae,Combed Octopus,Eledonidae,Eledone,LC,2289368,Q3201092,699754,4,
+Eledone_moschata,Eledone moschata,musky octopus,Eledonidae,Eledone,LC,2289359,Q2296077,324556,14,
+Eledone_palari,Eledone palari,Spongetip Octopus,Eledonidae,Eledone,LC,2289358,Q3201753,699755,4,
+Eledone_schultzei,Eledone schultzei,brush-tipped octopus,Eledonidae,Eledone,DD,6521587,Q3202423,663800,5,
+Enteroctopus_californicus,Enteroctopus californicus,North Pacific Bigeye Octopus,Enteroctopodidae,Enteroctopus,LC,10670780,Q81850554,,1,
+Enteroctopus_conispadiceus,Enteroctopus conispadiceus,Chestnut Octopus,Enteroctopodidae,Enteroctopus,LC,10886107,Q81850564,,1,
+Enteroctopus_dofleini,Enteroctopus dofleini,North Pacific giant octopus,Enteroctopodidae,Enteroctopus,LC,2289485,Q912404,48863,29,
+Enteroctopus_hongkongensis,Enteroctopus hongkongensis,,Enteroctopodidae,Enteroctopus,DD,10737726,Q81847436,,0,
+Enteroctopus_magnificus,Enteroctopus magnificus,giant octopus,Enteroctopodidae,Enteroctopus,LC,6521560,Q2975109,664263,5,
+Enteroctopus_megalocyathus,Enteroctopus megalocyathus,Red Octopus,Enteroctopodidae,Enteroctopus,LC,2289497,Q2025686,699757,5,
+Enteroctopus_zealandicus,Enteroctopus zealandicus,Yellow Octopus,Enteroctopodidae,Enteroctopus,DD,4621807,Q2513302,388991,5,
+Muusoctopus_abruptus,Muusoctopus abruptus,,Enteroctopodidae,Muusoctopus,DD,9434837,Q2141384,699970,3,
+Muusoctopus_akambei,Muusoctopus akambei,,Enteroctopodidae,Muusoctopus,,9119034,,,0,yes
+Muusoctopus_berryi,Muusoctopus berryi,Deepwater Octopus,Enteroctopodidae,Muusoctopus,DD,9328249,Q2312781,699694,4,
+Muusoctopus_bizikovi,Muusoctopus bizikovi,,Enteroctopodidae,Muusoctopus,LC,6521555,Q13866506,699971,0,
+Muusoctopus_canthylus,Muusoctopus canthylus,,Enteroctopodidae,Muusoctopus,DD,6521539,Q1883532,699972,3,
+Muusoctopus_clyderoperi,Muusoctopus clyderoperi,,Enteroctopodidae,Muusoctopus,LC,6521547,Q13866516,699703,3,
+Muusoctopus_eicomar,Muusoctopus eicomar,,Enteroctopodidae,Muusoctopus,,9086279,Q61699048,699973,0,
+Muusoctopus_eureka,Muusoctopus eureka,,Enteroctopodidae,Muusoctopus,LC,6521546,Q3198756,699758,3,
+Muusoctopus_fuscus,Muusoctopus fuscus,,Enteroctopodidae,Muusoctopus,,6521557,Q2141826,699974,3,
+Muusoctopus_hokkaidensis,Muusoctopus hokkaidensis,,Enteroctopodidae,Muusoctopus,DD,6521540,Q2782182,699975,3,
+Muusoctopus_januarii,Muusoctopus januarii,january octopus,Enteroctopodidae,Muusoctopus,LC,6521556,Q13866540,699802,4,
+Muusoctopus_johnsonianus,Muusoctopus johnsonianus,,Enteroctopodidae,Muusoctopus,LC,6521548,Q13866545,699977,0,
+Muusoctopus_karubar,Muusoctopus karubar,Karubar Octopus,Enteroctopodidae,Muusoctopus,DD,6521541,Q13866550,699978,4,
+Muusoctopus_leioderma,Muusoctopus leioderma,Smoothskin octopus,Enteroctopodidae,Muusoctopus,DD,9548232,Q2914224,699979,5,
+Muusoctopus_levis,Muusoctopus levis,,Enteroctopodidae,Muusoctopus,LC,8934572,Q3198397,699980,3,
+Muusoctopus_longibrachus,Muusoctopus longibrachus,,Enteroctopodidae,Muusoctopus,LC,6521552,Q13866555,699982,0,
+Muusoctopus_oregonae,Muusoctopus oregonae,,Enteroctopodidae,Muusoctopus,LC,6521543,Q2277572,699985,3,
+Muusoctopus_oregonensis,Muusoctopus oregonensis,,Enteroctopodidae,Muusoctopus,LC,6521549,Q3159424,699986,3,
+Muusoctopus_profundorum,Muusoctopus profundorum,January octopus,Enteroctopodidae,Muusoctopus,DD,6521535,Q3199113,699987,4,
+Muusoctopus_pseudonymus,Muusoctopus pseudonymus,,Enteroctopodidae,Muusoctopus,DD,9617180,Q2297942,699988,3,
+Muusoctopus_rigbyae,Muusoctopus rigbyae,,Enteroctopodidae,Muusoctopus,LC,6521544,Q13866580,699989,3,
+Muusoctopus_robustus,Muusoctopus robustus,,Enteroctopodidae,Muusoctopus,LC,6521550,Q2040251,699990,3,
+Muusoctopus_sibiricus,Muusoctopus sibiricus,Siberian benthic octopus,Enteroctopodidae,Muusoctopus,DD,6521536,Q2555417,699992,4,
+Muusoctopus_tangaroa,Muusoctopus tangaroa,,Enteroctopodidae,Muusoctopus,LC,6521551,Q13866592,699711,3,
+Muusoctopus_tegginmathae,Muusoctopus tegginmathae,,Enteroctopodidae,Muusoctopus,LC,6521545,Q13866599,699712,3,
+Muusoctopus_thielei,Muusoctopus thielei,,Enteroctopodidae,Muusoctopus,DD,9115050,Q2419811,699993,3,
+Muusoctopus_violescens,Muusoctopus violescens,,Enteroctopodidae,Muusoctopus,,9421971,Q61701188,699994,0,
+Muusoctopus_yaquinae,Muusoctopus yaquinae,,Enteroctopodidae,Muusoctopus,LC,6521537,Q2292226,699995,3,
+Sasakiopus_salebrosus,Sasakiopus salebrosus,Rough Octopus,Enteroctopodidae,Sasakiopus,LC,5856046,Q14313223,699676,4,
+Vulcanoctopus_hydrothermalis,Vulcanoctopus hydrothermalis,Hydrothermal Vent Octopus,Enteroctopodidae,Vulcanoctopus,LC,4357200,Q1948648,699976,4,
+Idioctopus_gracilipes,Idioctopus gracilipes,,Idioctopodidae,Idioctopus,,2289243,Q2329058,,0,
+Adelieledone_adelieana,Adelieledone adelieana,,Megaleledonidae,Adelieledone,LC,4357175,Q1865302,699792,3,
+Adelieledone_piatkowski,Adelieledone piatkowski,,Megaleledonidae,Adelieledone,LC,4357174,Q13228971,752282,3,
+Adelieledone_polymorpha,Adelieledone polymorpha,Antarctic Knobbed Octopus,Megaleledonidae,Adelieledone,LC,4357173,Q13228973,699770,5,
+Bathypurpurata_profunda,Bathypurpurata profunda,Purplish Octopus,Megaleledonidae,Bathypurpurata,DD,4357177,Q13436588,752284,2,
+Bentheledone_albida,Bentheledone albida,,Megaleledonidae,Bentheledone,DD,2289445,Q2332482,700013,3,
+Bentheledone_rotunda,Bentheledone rotunda,Rounded Octopus,Megaleledonidae,Bentheledone,LC,2289447,Q1972925,699819,4,
+Graneledone_antarctica,Graneledone antarctica,Antarctic Papillose Octopus,Megaleledonidae,Graneledone,LC,2289458,Q1825195,699766,4,
+Graneledone_boreopacifica,Graneledone boreopacifica,Deep-sea Octopus,Megaleledonidae,Graneledone,LC,2289459,Q748231,569523,5,
+Graneledone_challengeri,Graneledone challengeri,,Megaleledonidae,Graneledone,LC,2289456,Q1986609,408056,3,
+Graneledone_gonzalezi,Graneledone gonzalezi,,Megaleledonidae,Graneledone,DD,4357145,Q1916364,699767,3,
+Graneledone_kubodera,Graneledone kubodera,,Megaleledonidae,Graneledone,,10848964,Q3035713,411606,0,
+Graneledone_macrotyla,Graneledone macrotyla,,Megaleledonidae,Graneledone,LC,2289455,Q2717101,699768,3,
+Graneledone_pacifica,Graneledone pacifica,,Megaleledonidae,Graneledone,,2289460,Q106071708,,0,
+Graneledone_taniwha,Graneledone taniwha,Taniwha Octopus,Megaleledonidae,Graneledone,LC,4357143,Q13646669,389874,4,
+Graneledone_verrucosa,Graneledone verrucosa,warty octopus,Megaleledonidae,Graneledone,LC,2289450,Q3821597,699762,4,
+Graneledone_yamana,Graneledone yamana,,Megaleledonidae,Graneledone,LC,4357144,Q969715,699769,3,
+Megaleledone_setebos,Megaleledone setebos,giant Atlantic octopus,Megaleledonidae,Megaleledone,LC,4357169,Q13825858,699773,5,
+Microeledone_mangoldi,Microeledone mangoldi,Sickle-tooth Pygmy Octopus,Megaleledonidae,Microeledone,DD,4621784,Q13852902,752286,1,
+Pareledone_aequipapillae,Pareledone aequipapillae,,Megaleledonidae,Pareledone,LC,4357160,Q14037866,699779,3,
+Pareledone_albimaculata,Pareledone albimaculata,,Megaleledonidae,Pareledone,LC,4357164,Q14037875,699780,3,
+Pareledone_aurata,Pareledone aurata,,Megaleledonidae,Pareledone,LC,4357158,Q14037885,699782,3,
+Pareledone_aurorae,Pareledone aurorae,,Megaleledonidae,Pareledone,LC,4357161,Q14037894,752287,0,
+Pareledone_charcoti,Pareledone charcoti,Charcot's Octopus,Megaleledonidae,Pareledone,LC,2289480,Q2256066,568140,5,
+Pareledone_cornuta,Pareledone cornuta,,Megaleledonidae,Pareledone,LC,4357165,Q14037903,699783,3,
+Pareledone_felix,Pareledone felix,,Megaleledonidae,Pareledone,LC,4357159,Q14037915,699784,0,
+Pareledone_framensis,Pareledone framensis,,Megaleledonidae,Pareledone,LC,2289469,Q2118391,699785,3,
+Pareledone_harrissoni,Pareledone harrissoni,,Megaleledonidae,Pareledone,,2289473,Q3200555,699786,3,
+Pareledone_panchroma,Pareledone panchroma,,Megaleledonidae,Pareledone,LC,4357166,Q14037925,699787,3,
+Pareledone_prydzensis,Pareledone prydzensis,,Megaleledonidae,Pareledone,LC,2289472,Q1992224,699788,3,
+Pareledone_serperastrata,Pareledone serperastrata,,Megaleledonidae,Pareledone,LC,4357162,Q14654344,699789,3,
+Pareledone_subtilis,Pareledone subtilis,,Megaleledonidae,Pareledone,LC,4357167,Q14037941,699790,3,
+Pareledone_turqueti,Pareledone turqueti,Turquet's Octopus,Megaleledonidae,Pareledone,LC,2289470,Q1886272,699791,4,
+Praealtus_paralbida,Praealtus paralbida,White Octopus,Megaleledonidae,Praealtus,LC,4357202,Q14162453,752289,1,
+Tetracheledone_spinicirrhus,Tetracheledone spinicirrhus,spiny-horn octopus,Megaleledonidae,Tetracheledone,DD,4357141,Q14471008,699814,1,
+Thaumeledone_brevis,Thaumeledone brevis,,Megaleledonidae,Thaumeledone,DD,2289371,Q2599424,699816,0,
+Thaumeledone_gunteri,Thaumeledone gunteri,Gunter's Octopus,Megaleledonidae,Thaumeledone,LC,2289373,Q2500847,699817,4,
+Thaumeledone_marshalli,Thaumeledone marshalli,,Megaleledonidae,Thaumeledone,LC,4357146,Q2090509,398027,3,
+Thaumeledone_peninsulae,Thaumeledone peninsulae,,Megaleledonidae,Thaumeledone,LC,4357149,Q14478862,699818,0,
+Thaumeledone_zeiss,Thaumeledone zeiss,,Megaleledonidae,Thaumeledone,LC,4357148,Q4502153,398028,3,
+Velodona_togata,Velodona togata,angel octopus,Megaleledonidae,Velodona,DD,2289378,Q3020966,695054,5,
+Vosseledone_charrua,Vosseledone charrua,Charrua Octopus,Megaleledonidae,Vosseledone,DD,2289337,Q2291426,752291,1,
+Abdopus_abaculus,Abdopus abaculus,Mosaic Drop-arm Octopus,Octopodidae,Abdopus,DD,5856033,Q2586927,469639,4,
+Abdopus_aculeatus,Abdopus aculeatus,Algae Octopus,Octopodidae,Abdopus,LC,5856032,Q3166948,532689,7,
+Abdopus_capricornicus,Abdopus capricornicus,,Octopodidae,Abdopus,DD,6521662,Q13221075,699531,3,
+Abdopus_guangdongensis,Abdopus guangdongensis,,Octopodidae,Abdopus,,6521663,Q2211571,,3,
+Abdopus_horridus,Abdopus horridus,Red Sea octopus,Octopodidae,Abdopus,DD,6521664,Q13221076,699439,4,
+Abdopus_tenebricus,Abdopus tenebricus,,Octopodidae,Abdopus,DD,8704058,Q3168366,699532,3,
+Abdopus_tonganus,Abdopus tonganus,,Octopodidae,Abdopus,DD,6521661,Q13221078,699535,3,
+Abdopus_undulatus,Abdopus undulatus,,Octopodidae,Abdopus,,6521665,Q13221079,699536,0,
+Ameloctopus_litoralis,Ameloctopus litoralis,Stringarm Octopus,Octopodidae,Ameloctopus,LC,2289730,Q2721328,700006,4,
+Amphioctopus_aegina,Amphioctopus aegina,Dollfus's octopus,Octopodidae,Amphioctopus,LC,5856036,Q13366735,543266,7,
+Amphioctopus_arenicola,Amphioctopus arenicola,Short-armed Sand Octopus,Octopodidae,Amphioctopus,DD,4357168,Q13366737,699537,4,
+Amphioctopus_burryi,Amphioctopus burryi,Brownstripe Octopus,Octopodidae,Amphioctopus,LC,6521576,Q13366739,253677,4,
+Amphioctopus_carolinensis,Amphioctopus carolinensis,Carolinian octopus,Octopodidae,Amphioctopus,,6521570,Q1923068,,4,
+Amphioctopus_exannulatus,Amphioctopus exannulatus,Plain-spot Octopus,Octopodidae,Amphioctopus,LC,6127306,Q2335323,699538,7,
+Amphioctopus_fangsiao,Amphioctopus fangsiao,gold-spot octopus,Octopodidae,Amphioctopus,LC,5856038,Q13429441,699404,11,
+Amphioctopus_granulatus,Amphioctopus granulatus,,Octopodidae,Amphioctopus,,6521566,Q106071715,,3,
+Amphioctopus_kagoshimensis,Amphioctopus kagoshimensis,Kagoshima Octopus,Octopodidae,Amphioctopus,LC,5856035,Q13366743,699445,5,
+Amphioctopus_marginatus,Amphioctopus marginatus,Coconut Octopus,Octopodidae,Amphioctopus,LC,5856039,Q139978,469640,13,
+Amphioctopus_membranaceus,Amphioctopus membranaceus,webfoot octopus,Octopodidae,Amphioctopus,DD,6521573,Q61684091,699514,5,
+Amphioctopus_mototi,Amphioctopus mototi,Poison Ocellated Octopus,Octopodidae,Amphioctopus,LC,6521571,Q13366745,699539,5,
+Amphioctopus_neglectus,Amphioctopus neglectus,Neglected Ocellated Octopus,Octopodidae,Amphioctopus,LC,6521574,Q13366746,699540,4,
+Amphioctopus_ovulum,Amphioctopus ovulum,,Octopodidae,Amphioctopus,DD,5856034,Q1898471,699542,5,
+Amphioctopus_polyzenia,Amphioctopus polyzenia,Arm-banded Ocellated Octopus,Octopodidae,Amphioctopus,DD,6521569,Q13366748,699543,4,
+Amphioctopus_rex,Amphioctopus rex,King Ocellate Octopus,Octopodidae,Amphioctopus,LC,5856037,Q13366751,699544,5,
+Amphioctopus_robsoni,Amphioctopus robsoni,,Octopodidae,Amphioctopus,DD,6521577,Q2191603,699545,3,
+Amphioctopus_siamensis,Amphioctopus siamensis,Siamese mototi octopus,Octopodidae,Amphioctopus,LC,6521579,Q13366755,469418,5,
+Amphioctopus_varunae,Amphioctopus varunae,,Octopodidae,Amphioctopus,DD,6521567,Q13366756,699546,3,
+Callistoctopus_alpheus,Callistoctopus alpheus,,Octopodidae,Callistoctopus,LC,6521641,Q3789697,699734,3,
+Callistoctopus_aspilosomatis,Callistoctopus aspilosomatis,,Octopodidae,Callistoctopus,LC,5856005,Q2306377,699735,4,
+Callistoctopus_bunurong,Callistoctopus bunurong,southern white-spot octopus,Octopodidae,Callistoctopus,LC,6521646,Q2317188,699736,4,
+Callistoctopus_dierythraeus,Callistoctopus dierythraeus,,Octopodidae,Callistoctopus,LC,6521648,Q3051930,699737,3,
+Callistoctopus_furvus,Callistoctopus furvus,Brazilian eastern octopus,Octopodidae,Callistoctopus,,6521643,,,1,yes
+Callistoctopus_graptus,Callistoctopus graptus,,Octopodidae,Callistoctopus,LC,6521645,Q2754853,699738,3,
+Callistoctopus_lechenaultii,Callistoctopus lechenaultii,,Octopodidae,Callistoctopus,DD,6521639,Q3822839,699739,3,
+Callistoctopus_luteus,Callistoctopus luteus,,Octopodidae,Callistoctopus,LC,5856007,Q3201018,469641,8,
+Callistoctopus_macropus,Callistoctopus macropus,Atlantic White-Spotted Octopus,Octopodidae,Callistoctopus,LC,5856010,Q2235326,473170,6,
+Callistoctopus_minor,Callistoctopus minor,,Octopodidae,Callistoctopus,,9916438,,,0,yes
+Callistoctopus_nocturnus,Callistoctopus nocturnus,,Octopodidae,Callistoctopus,LC,6521649,Q2949104,699740,3,
+Callistoctopus_ornatus,Callistoctopus ornatus,ornate octopus,Octopodidae,Callistoctopus,LC,5856009,Q13449624,121606,6,
+Callistoctopus_rapanui,Callistoctopus rapanui,,Octopodidae,Callistoctopus,DD,6521642,Q13449625,699741,3,
+Callistoctopus_tenuipes,Callistoctopus tenuipes,,Octopodidae,Callistoctopus,,12177471,,,0,yes
+Callistoctopus_xiaohongxu,Callistoctopus xiaohongxu,,Octopodidae,Callistoctopus,,11688434,,,0,yes
+Cistopus_chinensis,Cistopus chinensis,White-spotted pouched octopus,Octopodidae,Cistopus,DD,6521582,Q13468694,699745,1,
+Cistopus_indicus,Cistopus indicus,old woman octopus,Octopodidae,Cistopus,LC,9583069,Q2681532,657897,7,
+Cistopus_platinoidus,Cistopus platinoidus,,Octopodidae,Cistopus,,7422507,Q61696526,699746,0,
+Cistopus_taiwanicus,Cistopus taiwanicus,Taiwan pouched octopus,Octopodidae,Cistopus,LC,6127305,Q13468695,699747,5,
+Danoctopus_annae,Danoctopus annae,,Octopodidae,Danoctopus,,7860297,Q61692311,,0,
+Eledonenta_filholiana,Eledonenta filholiana,,Octopodidae,Callistoctopus,,6521638,,,0,yes
+Euaxoctopus_panamensis,Euaxoctopus panamensis,Crescent Octopus,Octopodidae,Euaxoctopus,DD,2289440,Q2134386,699760,4,
+Euaxoctopus_pillsburyae,Euaxoctopus pillsburyae,map octopus,Octopodidae,Euaxoctopus,DD,2289439,Q2377181,124905,4,
+Euaxoctopus_scalenus,Euaxoctopus scalenus,,Octopodidae,Euaxoctopus,DD,2289441,Q2733603,699761,3,
+Galeoctopus_lateralis,Galeoctopus lateralis,Sharkclub Octopus,Octopodidae,Galeoctopus,LC,4621812,Q13639006,700056,4,
+Grimpella_thaumastocheir,Grimpella thaumastocheir,Velvet Octopus,Octopodidae,Grimpella,DD,2289375,Q2098022,700058,4,
+Hapalochlaena_fasciata,Hapalochlaena fasciata,Blue-lined octopus,Octopodidae,Hapalochlaena,LC,2289328,Q2120872,520718,11,
+Hapalochlaena_lunulata,Hapalochlaena lunulata,Greater blue-ringed octopus,Octopodidae,Hapalochlaena,LC,2289324,Q1123809,199917,15,
+Hapalochlaena_maculosa,Hapalochlaena maculosa,Southern blue-ringed octopus,Octopodidae,Hapalochlaena,LC,2289331,Q1850495,372111,19,
+Hapalochlaena_nierstraszi,Hapalochlaena nierstraszi,,Octopodidae,Hapalochlaena,DD,2289326,Q1818506,752296,6,
+Histoctopus_discus,Histoctopus discus,,Octopodidae,Histoctopus,DD,6521636,Q13232249,700066,0,
+Histoctopus_zipkasae,Histoctopus zipkasae,Zippy’s octopus,Octopodidae,Histoctopus,LC,6521635,Q13232250,700063,1,
+Lepidoctopus_joaquini,Lepidoctopus joaquini,,Octopodidae,Lepidoctopus,,10548461,Q110914891,,0,
+Macrochlaena_winckworthi,Macrochlaena winckworthi,Winckworth's octopus,Octopodidae,Macrochlaena,DD,6521631,Q13804311,700079,4,
+Macroctopus_maorum,Macroctopus maorum,New Zealand octopus,Octopodidae,Macroctopus,LC,6521584,Q3198439,491868,5,
+Macrotritopus_beatrixi,Macrotritopus beatrixi,,Octopodidae,Macrotritopus,,11156497,,,0,yes
+Macrotritopus_defilippi,Macrotritopus defilippi,lilliput longarm octopus,Octopodidae,Macrotritopus,LC,6521651,Q13807150,253679,5,
+Macrotritopus_equivocus,Macrotritopus equivocus,,Octopodidae,Macrotritopus,,2289610,,,0,yes
+Macrotritopus_scorpio,Macrotritopus scorpio,,Octopodidae,Macrotritopus,DD,6521654,Q106071913,,0,
+Octopus_alatus,Octopus alatus,,Octopodidae,Octopus,,2289656,Q2358035,,3,
+Octopus_alecto,Octopus alecto,Snakearm Octopus,Octopodidae,Octopus,LC,2289617,Q3200190,253680,4,
+Octopus_americanus,Octopus americanus,,Octopodidae,Octopus,,8274427,Q106071856,,0,
+Octopus_aranea,Octopus aranea,,Octopodidae,Octopus,,2289577,Q107022300,,0,
+Octopus_araneoides,Octopus araneoides,,Octopodidae,Octopus,,2289710,Q3202942,,4,
+Octopus_arborescens,Octopus arborescens,,Octopodidae,Octopus,,2289542,Q3199040,,3,
+Octopus_argus,Octopus argus,,Octopodidae,Octopus,DD,2289625,Q13908023,699530,0,
+Octopus_australis,Octopus australis,Southern Octopus,Octopodidae,Octopus,LC,2289511,Q2699589,699529,4,
+Octopus_balboai,Octopus balboai,,Octopodidae,Octopus,DD,2289622,Q2752706,699852,3,
+Octopus_berenice,Octopus berenice,,Octopodidae,Octopus,DD,6521616,Q13908028,699854,1,
+Octopus_berrima,Octopus berrima,Southern Keeled Octopus,Octopodidae,Octopus,LC,2289693,Q2332701,560935,4,
+Octopus_bimaculatus,Octopus bimaculatus,California two-spot octopus,Octopodidae,Octopus,LC,2289658,Q2292787,121162,4,
+Octopus_bimaculoides,Octopus bimaculoides,California two-spot octopus,Octopodidae,Octopus,LC,2289644,Q2616929,54509,6,
+Octopus_bocki,Octopus bocki,Bock's Pygmy Octopus,Octopodidae,Octopus,DD,2289506,Q2594368,699855,4,
+Octopus_briareus,Octopus briareus,Caribbean reef octopus,Octopodidae,Octopus,LC,2289580,Q2109910,253681,7,
+Octopus_bulbus,Octopus bulbus,Bulbtip Octopus,Octopodidae,Octopus,DD,4621801,Q13908034,699856,1,
+Octopus_californicus,Octopus californicus,orange bigeye octopus,Octopodidae,Octopus,,2289634,Q1842987,699857,5,
+Octopus_cephea,Octopus cephea,,Octopodidae,Octopus,,6521597,Q41009507,,0,
+Octopus_chierchiae,Octopus chierchiae,lesser Pacific striped octopus,Octopodidae,Octopus,DD,2289548,Q2019921,699859,4,
+Octopus_chuni,Octopus chuni,,Octopodidae,Octopus,,6521592,Q106071742,,0,
+Octopus_ciliatus,Octopus ciliatus,,Octopodidae,Octopus,,6521593,Q106071743,,0,
+Octopus_conispadiceus,Octopus conispadiceus,chestnut octopus,Octopodidae,Octopus,,2289646,Q3187558,699860,8,
+Octopus_cyanea,Octopus cyanea,day octopus,Octopodidae,Octopus,LC,2289535,Q3791011,49056,10,
+Octopus_diminutus,Octopus diminutus,,Octopodidae,Octopus,,6521596,Q13908041,699861,0,
+Octopus_djinda,Octopus djinda,Western Rock Octopus,Octopodidae,Octopus,,11374319,Q109907696,,1,
+Octopus_favonius,Octopus favonius,,Octopodidae,Octopus,DD,2289707,Q2676146,699862,3,
+Octopus_filamentosus,Octopus filamentosus,,Octopodidae,Octopus,,2289576,Q2245013,,3,
+Octopus_fitchi,Octopus fitchi,Lilliput octopus,Octopodidae,Octopus,DD,2289547,Q2658609,253683,4,
+Octopus_fujitai,Octopus fujitai,,Octopodidae,Octopus,,2289512,Q2151918,,3,
+Octopus_gardineri,Octopus gardineri,,Octopodidae,Octopus,DD,2289587,Q2932474,699863,3,
+Octopus_globosus,Octopus globosus,globe octopus,Octopodidae,Octopus,,2289530,Q2034020,,4,
+Octopus_gorgonus,Octopus gorgonus,,Octopodidae,Octopus,,6521617,Q13908056,568531,0,
+Octopus_guangdongenis,Octopus guangdongenis,,Octopodidae,Octopus,,2289670,Q3793169,,0,
+Octopus_harpedon,Octopus harpedon,Spaghetti Octopus,Octopodidae,Octopus,DD,4621806,Q13908061,699864,1,
+Octopus_hattai,Octopus hattai,,Octopodidae,Octopus,DD,2289638,Q3202133,699866,3,
+Octopus_hawaiiensis,Octopus hawaiiensis,Hawaiian Octopus,Octopodidae,Octopus,,6521612,Q13908067,370810,1,
+Octopus_hawiiensis,Octopus hawiiensis,,Octopodidae,Octopus,DD,10870387,Q81850562,,0,
+Octopus_hoeki,Octopus hoeki,,Octopodidae,Octopus,,6521628,Q106071866,,0,
+Octopus_hongkongensis,Octopus hongkongensis,Amadako Octopus,Octopodidae,Octopus,,2289522,Q2239676,752299,2,
+Octopus_hubbsorum,Octopus hubbsorum,Hubbs' Octopus,Octopodidae,Octopus,LC,2289709,Q2742456,253684,4,
+Octopus_humilis,Octopus humilis,,Octopodidae,Octopus,,6521599,Q13908075,699867,0,
+Octopus_hummelincki,Octopus hummelincki,Caribbean two-spot octopus,Octopodidae,Octopus,DD,2289599,Q1899810,253685,4,
+Octopus_hyalinus,Octopus hyalinus,,Octopodidae,Octopus,,2289811,Q107022305,,0,
+Octopus_incella,Octopus incella,Large-eared Octopus,Octopodidae,Octopus,,5856025,Q13908098,699868,1,
+Octopus_inconspicuus,Octopus inconspicuus,,Octopodidae,Octopus,,6521591,Q107022307,,0,
+Octopus_insularis,Octopus insularis,Brazil reef octopus,Octopodidae,Octopus,,6521613,Q10340168,699869,2,
+Octopus_jeraldi,Octopus jeraldi,,Octopodidae,Octopus,,10702801,Q107022310,,0,
+Octopus_jollyorum,Octopus jollyorum,,Octopodidae,Octopus,,8624047,Q61696992,,0,
+Octopus_joubini,Octopus joubini,Atlantic pygmy octopus,Octopodidae,Octopus,LC,2289620,Q2626939,226202,4,
+Octopus_kaharoa,Octopus kaharoa,Kaharoa Octopus,Octopodidae,Octopus,NT,4357191,Q1867686,393690,4,
+Octopus_kapalae,Octopus kapalae,,Octopodidae,Octopus,,9445111,Q61701280,699870,0,
+Octopus_kaurna,Octopus kaurna,southern sand octopus,Octopodidae,Octopus,DD,2289655,Q2633536,533797,4,
+Octopus_laqueus,Octopus laqueus,Friendly Octopus,Octopodidae,Octopus,,4357187,Q13908103,699871,1,
+Octopus_longispadiceus,Octopus longispadiceus,Pulpo,Octopodidae,Octopus,,2289618,Q2396955,,5,
+Octopus_madokai,Octopus madokai,,Octopodidae,Octopus,,2289523,Q106071894,,0,
+Octopus_mariles,Octopus mariles,,Octopodidae,Octopus,,6521595,Q13908111,699877,0,
+Octopus_maya,Octopus maya,Mexican four-eyed octopus,Octopodidae,Octopus,LC,2289607,Q2170245,253686,4,
+Octopus_medoria,Octopus medoria,,Octopodidae,Octopus,,6521630,Q41009541,,0,
+Octopus_microphthalmus,Octopus microphthalmus,,Octopodidae,Octopus,DD,2289695,Q2316622,699878,3,
+Octopus_micropyrsus,Octopus micropyrsus,California Lilliput Octopus,Octopodidae,Octopus,DD,2289546,Q2267032,699879,4,
+Octopus_micros,Octopus micros,Pygmy Keeled Octopus,Octopodidae,Octopus,DD,4621805,Q13908118,699880,1,
+Octopus_mimus,Octopus mimus,Northern Octopus,Octopodidae,Octopus,LC,2289665,Q2912962,542836,4,
+Octopus_minor,Octopus minor,Whiparm octopus,Octopodidae,Octopus,DD,2289697,Q76565,474817,10,
+Octopus_monterosatoi,Octopus monterosatoi,,Octopodidae,Octopus,,6521618,Q106071897,,0,
+Octopus_moschites,Octopus moschites,,Octopodidae,Octopus,,6521610,,,0,yes
+Octopus_mutilans,Octopus mutilans,,Octopodidae,Octopus,DD,2289645,Q2249452,699881,3,
+Octopus_nanhaiensis,Octopus nanhaiensis,,Octopodidae,Octopus,,2289659,Q2445024,,3,
+Octopus_nanus,Octopus nanus,Nanny Octopus,Octopodidae,Octopus,DD,2289669,Q2460427,699882,4,
+Octopus_niveus,Octopus niveus,,Octopodidae,Octopus,,2289648,Q1998109,,3,
+Octopus_occidentalis,Octopus occidentalis,Ascension Octopus,Octopodidae,Octopus,DD,2289712,Q2389849,328456,4,
+Octopus_ochotensis,Octopus ochotensis,Okhotsk octopus,Octopodidae,Octopus,,2289520,Q2258290,,4,
+Octopus_oculifer,Octopus oculifer,reef octopus,Octopodidae,Octopus,LC,2289628,Q2004919,63689,4,
+Octopus_oliveri,Octopus oliveri,Oliver's Octopus,Octopodidae,Octopus,,2289544,Q3204034,393692,4,
+Octopus_olivieri,Octopus olivieri,,Octopodidae,Octopus,DD,10803373,Q81850558,,0,
+Octopus_oshimai,Octopus oshimai,,Octopodidae,Octopus,,2289550,Q2078747,,6,
+Octopus_pallidus,Octopus pallidus,pale octopus,Octopodidae,Octopus,LC,2289507,Q3204024,699883,4,
+Octopus_parvus,Octopus parvus,Japanese pygmy octopus,Octopodidae,Octopus,DD,2289528,Q2254832,699884,4,
+Octopus_penicillifer,Octopus penicillifer,,Octopodidae,Octopus,DD,2289552,Q2545049,253688,3,
+Octopus_peronii,Octopus peronii,,Octopodidae,Octopus,,4621791,Q106071902,,0,
+Octopus_prashadi,Octopus prashadi,,Octopodidae,Octopus,,2289549,Q2669478,,3,
+Octopus_pricei,Octopus pricei,,Octopodidae,Octopus,,2289571,Q3814711,,3,
+Octopus_pumilus,Octopus pumilus,,Octopodidae,Octopus,DD,2289600,Q1995187,699885,3,
+Octopus_pyrum,Octopus pyrum,,Octopodidae,Octopus,DD,4621803,Q2128546,699886,3,
+Octopus_rubescens,Octopus rubescens,East Pacific red octopus,Octopodidae,Octopus,LC,2289636,Q2289579,47455,8,
+Octopus_salutii,Octopus salutii,Spider octopus,Octopodidae,Octopus,DD,2289518,Q2496043,699887,2,
+Octopus_sanctaehelenae,Octopus sanctaehelenae,St. Helena Octopus,Octopodidae,Octopus,DD,2289509,Q2782760,699888,4,
+Octopus_saphenia,Octopus saphenia,,Octopodidae,Octopus,,6521602,Q107022344,,0,
+Octopus_sasakii,Octopus sasakii,,Octopodidae,Octopus,,2289595,Q1917008,,3,
+Octopus_selene,Octopus selene,moon octopus,Octopodidae,Octopus,LC,2289569,Q2067743,699889,1,
+Octopus_sinensis,Octopus sinensis,Madako,Octopodidae,Octopus,,6521626,Q61684087,752300,5,
+Octopus_spinosus,Octopus spinosus,,Octopodidae,Octopus,,2289666,Q2460731,,3,
+Octopus_stictochrus,Octopus stictochrus,,Octopodidae,Octopus,,2289553,Q13908124,752301,0,
+Octopus_superciliosus,Octopus superciliosus,Frilled Pygmy Octopus,Octopodidae,Octopus,DD,2289662,Q2497078,699890,4,
+Octopus_taganga,Octopus taganga,,Octopodidae,Octopus,,8887284,Q61699361,699891,0,
+Octopus_tankahkeei,Octopus tankahkeei,,Octopodidae,Octopus,,11750821,,,0,yes
+Octopus_tayrona,Octopus tayrona,,Octopodidae,Octopus,,8900569,Q61699360,699892,0,
+Octopus_tehuelchus,Octopus tehuelchus,Tehuelche Octopus,Octopodidae,Octopus,DD,2289589,Q3198523,568240,4,
+Octopus_tenuipulvinus,Octopus tenuipulvinus,,Octopodidae,Octopus,,4357194,Q106071918,,0,
+Octopus_tetricus,Octopus tetricus,gloomy octopus,Octopodidae,Octopus,LC,2289640,Q2536380,343444,5,
+Octopus_tsugarensis,Octopus tsugarensis,,Octopodidae,Octopus,,2289641,Q2608643,,3,
+Octopus_validus,Octopus validus,,Octopodidae,Octopus,,2289593,Q2017645,,3,
+Octopus_variabilis,Octopus variabilis,whiparm octopus,Octopodidae,Octopus,,4357189,Q15233987,,4,
+Octopus_veligero,Octopus veligero,veiled octopus,Octopodidae,Octopus,DD,2289606,Q3201879,253689,4,
+Octopus_ventricosus,Octopus ventricosus,,Octopodidae,Octopus,,6521615,Q106071929,,0,
+Octopus_venustus,Octopus venustus,,Octopodidae,Octopus,,6521611,Q106071931,,0,
+Octopus_verrucosus,Octopus verrucosus,,Octopodidae,Octopus,DD,2289706,Q2496836,699893,3,
+Octopus_vitiensis,Octopus vitiensis,bighead octopus,Octopodidae,Octopus,DD,2289643,Q2330094,699894,4,
+Octopus_vulgaris,Octopus vulgaris,common octopus,Octopodidae,Octopus,LC,2289671,Q651361,49315,55,
+Octopus_warringa,Octopus warringa,Club Pygmy Octopus,Octopodidae,Octopus,DD,2289517,Q2050190,752302,4,
+Octopus_wolfi,Octopus wolfi,Wolf's Pygmy Octopus,Octopodidae,Octopus,LC,2289632,Q1973654,699895,5,
+Octopus_yendoi,Octopus yendoi,Spotty octopus,Octopodidae,Octopus,,2289554,Q2209437,,5,
+Octopus_zonatus,Octopus zonatus,Atlantic banded octopus,Octopodidae,Octopus,DD,2289660,Q2930110,699896,4,
+Paroctopus_araneoides,Paroctopus araneoides,,Octopodidae,Paroctopus,,2289711,Q106071936,,0,
+Paroctopus_cthulu,Paroctopus cthulu,,Octopodidae,Paroctopus,,11201216,,,0,yes
+Paroctopus_digueti,Paroctopus digueti,Pacific pygmy octopus,Octopodidae,Paroctopus,LC,5856043,Q2196142,253682,4,
+Paroctopus_mercatoris,Paroctopus mercatoris,Caribbean Dwarf Octopus,Octopodidae,Paroctopus,DD,8574323,Q1847541,253687,4,
+Pinnoctopus_cordiformis,Pinnoctopus cordiformis,,Octopodidae,Pinnoctopus,,2289605,Q1915129,,3,
+Pinnoctopus_kermadecensis,Pinnoctopus kermadecensis,Kermadec Octopus,Octopodidae,Pinnoctopus,DD,4621789,Q105693207,699743,4,
+Pteroctopus_eurycephala,Pteroctopus eurycephala,,Octopodidae,Pteroctopus,,2289428,Q2103748,,3,
+Pteroctopus_hoylei,Pteroctopus hoylei,Pacific fourhorn octopus,Octopodidae,Pteroctopus,DD,2289430,Q3201846,699795,4,
+Pteroctopus_keralensis,Pteroctopus keralensis,,Octopodidae,Pteroctopus,,2289435,Q2376806,,3,
+Pteroctopus_schmidti,Pteroctopus schmidti,Dana octopus,Octopodidae,Pteroctopus,DD,2289426,Q2592803,253690,4,
+Pteroctopus_tetracirrhus,Pteroctopus tetracirrhus,fourhorn octopus,Octopodidae,Pteroctopus,LC,2289422,Q1882022,253691,4,
+Pteroctopus_witjazi,Pteroctopus witjazi,,Octopodidae,Pteroctopus,,2289425,Q3199581,,0,
+Robsonella_campbelli,Robsonella campbelli,Campbell's Octopus,Octopodidae,Robsonella,DD,11017537,Q2572380,354949,4,
+Robsonella_fontaniana,Robsonella fontaniana,,Octopodidae,Robsonella,LC,2289503,Q2777827,699796,0,
+Robsonella_huttoni,Robsonella huttoni,Midget Octopus,Octopodidae,Robsonella,DD,2289502,Q2164025,1104199,4,
+Robsonella_mernoo,Robsonella mernoo,New Zealand Dwarf Octopus,Octopodidae,Robsonella,DD,11027609,Q1868503,393691,4,
+Scaergus_patagiatus,Scaergus patagiatus,,Octopodidae,Scaergus,DD,10712083,Q81850556,,0,
+Scaergus_unicirrhus,Scaergus unicirrhus,Atlantic warty octopus,Octopodidae,Scaergus,DD,10887643,Q81850559,,1,
+Scaerugus_patagiatus,Scaerugus patagiatus,,Octopodidae,Scaerugus,,6127304,Q11057290,,2,
+Scaeurgus_jumeau,Scaeurgus jumeau,,Octopodidae,Scaeurgus,,4357205,Q14314197,699797,0,
+Scaeurgus_nesisi,Scaeurgus nesisi,,Octopodidae,Scaeurgus,,4357209,Q14314227,699798,0,
+Scaeurgus_patagiatus,Scaeurgus patagiatus,,Octopodidae,Scaeurgus,,2289344,Q2262309,752303,3,
+Scaeurgus_tuber,Scaeurgus tuber,,Octopodidae,Scaeurgus,,4357208,Q14314228,699799,0,
+Scaeurgus_unicirrhus,Scaeurgus unicirrhus,Unicorn Octopus,Octopodidae,Scaeurgus,,9385151,Q2403693,253692,4,
+Teretoctopus_alcocki,Teretoctopus alcocki,,Octopodidae,Teretoctopus,DD,2289726,Q2611673,700096,0,
+Teretoctopus_indicus,Teretoctopus indicus,,Octopodidae,Teretoctopus,DD,2289727,Q2787457,700099,3,
+Thaumoctopus_mimicus,Thaumoctopus mimicus,Mimic octopus,Octopodidae,Thaumoctopus,LC,4357171,Q132999,319764,25,
+Wunderpus_photogenicus,Wunderpus photogenicus,Wunderpus,Octopodidae,Wunderpus,LC,4621788,Q140098,126091,5,
+Ocythoe_tuberculata,Ocythoe tuberculata,Football octopus,Ocythoidae,Ocythoe,LC,5189637,Q2467252,253694,5,
+Cryptoteuthis_brevibracchiata,Cryptoteuthis brevibracchiata,Short-armed Flapjack Octopod,Opisthoteuthidae,Cryptoteuthis,DD,4357129,Q13503217,432408,1,
+Grimpoteuthis_abyssicola,Grimpoteuthis abyssicola,Red Jellyhead,Opisthoteuthidae,Grimpoteuthis,DD,4357136,Q2143765,432435,2,
+Grimpoteuthis_angularis,Grimpoteuthis angularis,Angle-shelled Dumbo Octopus,Opisthoteuthidae,Grimpoteuthis,,11530801,Q115274053,,1,
+Grimpoteuthis_bathynectes,Grimpoteuthis bathynectes,,Opisthoteuthidae,Grimpoteuthis,LC,2289262,Q2468796,432436,1,
+Grimpoteuthis_boylei,Grimpoteuthis boylei,Boyle's Flapjack Octopod,Opisthoteuthidae,Grimpoteuthis,LC,4357133,Q13647896,432437,1,
+Grimpoteuthis_challengeri,Grimpoteuthis challengeri,,Opisthoteuthidae,Grimpoteuthis,LC,4357130,Q13647903,432438,1,
+Grimpoteuthis_discoveryi,Grimpoteuthis discoveryi,Dumbo octopus,Opisthoteuthidae,Grimpoteuthis,LC,4357134,Q13647906,432439,3,
+Grimpoteuthis_greeni,Grimpoteuthis greeni,Green's Dumbo Octopus,Opisthoteuthidae,Grimpoteuthis,,11930049,Q116765585,,1,
+Grimpoteuthis_hippocrepium,Grimpoteuthis hippocrepium,,Opisthoteuthidae,Grimpoteuthis,DD,2289270,Q2329570,432440,1,
+Grimpoteuthis_imperator,Grimpoteuthis imperator,Emperor dumbo,Opisthoteuthidae,Grimpoteuthis,,11195960,Q106676382,,1,
+Grimpoteuthis_innominata,Grimpoteuthis innominata,Small Jellyhead,Opisthoteuthidae,Grimpoteuthis,DD,4621763,Q13647910,408668,2,
+Grimpoteuthis_meangensis,Grimpoteuthis meangensis,,Opisthoteuthidae,Grimpoteuthis,DD,2289263,Q1951319,432441,1,
+Grimpoteuthis_megaptera,Grimpoteuthis megaptera,,Opisthoteuthidae,Grimpoteuthis,DD,2289280,Q1895085,432442,1,
+Grimpoteuthis_pacifica,Grimpoteuthis pacifica,,Opisthoteuthidae,Grimpoteuthis,DD,2289285,Q3828012,432443,1,
+Grimpoteuthis_plena,Grimpoteuthis plena,,Opisthoteuthidae,Grimpoteuthis,DD,2289272,Q2634571,432444,1,
+Grimpoteuthis_tuftsi,Grimpoteuthis tuftsi,,Opisthoteuthidae,Grimpoteuthis,DD,2289284,Q2148666,432445,1,
+Grimpoteuthis_umbellata,Grimpoteuthis umbellata,,Opisthoteuthidae,Grimpoteuthis,DD,2289266,Q2861587,432446,1,
+Grimpoteuthis_wuelkeri,Grimpoteuthis wuelkeri,Wülker's Flapjack Octopod,Opisthoteuthidae,Grimpoteuthis,DD,4357131,Q13647913,432447,2,
+Grimpoteuthis_wulkeri,Grimpoteuthis wulkeri,,Opisthoteuthidae,Grimpoteuthis,,2289278,Q3829499,,0,
+Luteuthis_dentatus,Luteuthis dentatus,Toothed Flapjack Octopod,Opisthoteuthidae,Luteuthis,DD,4357126,Q2194317,432465,2,
+Luteuthis_shuishi,Luteuthis shuishi,,Opisthoteuthidae,Luteuthis,DD,4357127,Q11130607,432466,2,
+Opisthoteuthis_agassizii,Opisthoteuthis agassizii,,Opisthoteuthidae,Opisthoteuthis,DD,2289253,Q2626476,432506,1,
+Opisthoteuthis_albatrossi,Opisthoteuthis albatrossi,North Pacific cirrate octopus,Opisthoteuthidae,Opisthoteuthis,DD,6521528,Q13930543,432507,2,
+Opisthoteuthis_borealis,Opisthoteuthis borealis,,Opisthoteuthidae,Opisthoteuthis,DD,4357107,Q13930548,432508,0,
+Opisthoteuthis_bruuni,Opisthoteuthis bruuni,,Opisthoteuthidae,Opisthoteuthis,DD,6521529,Q14650449,432509,1,
+Opisthoteuthis_californiana,Opisthoteuthis californiana,flapjack octopus,Opisthoteuthidae,Opisthoteuthis,DD,2289248,Q2518119,432510,6,
+Opisthoteuthis_calypso,Opisthoteuthis calypso,,Opisthoteuthidae,Opisthoteuthis,VU,4357108,Q13930557,425125,1,
+Opisthoteuthis_chathamensis,Opisthoteuthis chathamensis,Roughy Umbrella Octopus,Opisthoteuthidae,Opisthoteuthis,CR,4357112,Q1962701,410310,2,
+Opisthoteuthis_depressa,Opisthoteuthis depressa,Japanese pancake devilfishes,Opisthoteuthidae,Opisthoteuthis,DD,2289260,Q2012643,432511,3,
+Opisthoteuthis_dongshaensis,Opisthoteuthis dongshaensis,,Opisthoteuthidae,Opisthoteuthis,DD,6521530,Q13930561,432512,0,
+Opisthoteuthis_donshaensis,Opisthoteuthis donshaensis,,Opisthoteuthidae,Opisthoteuthis,,6127307,Q11103598,,2,
+Opisthoteuthis_extensa,Opisthoteuthis extensa,,Opisthoteuthidae,Opisthoteuthis,DD,2289249,Q2217365,432513,1,
+Opisthoteuthis_grimaldii,Opisthoteuthis grimaldii,Grimaldi's Flapjack Octopod,Opisthoteuthidae,Opisthoteuthis,DD,2289255,Q2177900,432514,2,
+Opisthoteuthis_hardyi,Opisthoteuthis hardyi,,Opisthoteuthidae,Opisthoteuthis,DD,4357109,Q13930567,432515,1,
+Opisthoteuthis_japonica,Opisthoteuthis japonica,,Opisthoteuthidae,Opisthoteuthis,DD,2289250,Q2386864,432516,6,
+Opisthoteuthis_massyae,Opisthoteuthis massyae,Massy's Flapjack Octopod,Opisthoteuthidae,Opisthoteuthis,VU,4357110,Q2587777,425142,2,
+Opisthoteuthis_medusoides,Opisthoteuthis medusoides,,Opisthoteuthidae,Opisthoteuthis,DD,2289251,Q2396329,432517,1,
+Opisthoteuthis_mero,Opisthoteuthis mero,Mero's Umbrella Octopus,Opisthoteuthidae,Opisthoteuthis,EN,4357111,Q2033543,393964,2,
+Opisthoteuthis_persephone,Opisthoteuthis persephone,,Opisthoteuthidae,Opisthoteuthis,DD,2289252,Q2145664,432518,1,
+Opisthoteuthis_philipii,Opisthoteuthis philipii,,Opisthoteuthidae,Opisthoteuthis,DD,2289254,Q2180819,432519,1,
+Opisthoteuthis_pluto,Opisthoteuthis pluto,,Opisthoteuthidae,Opisthoteuthis,DD,2289258,Q2263822,432520,1,
+Opisthoteuthis_robsoni,Opisthoteuthis robsoni,Deep-water Umbrella Octopus,Opisthoteuthidae,Opisthoteuthis,DD,4357113,Q4287561,393965,2,
+Stauroteuthis_gilchristi,Stauroteuthis gilchristi,,Stauroteuthidae,Stauroteuthis,DD,5855997,Q2500665,432535,1,
+Stauroteuthis_syrtensis,Stauroteuthis syrtensis,Glowing Sucker Octopus,Stauroteuthidae,Stauroteuthis,DD,2289736,Q1964816,432536,2,
+Tremoctopus_gelatus,Tremoctopus gelatus,Gelatinous Blanket Octopus,Tremoctopodidae,Tremoctopus,LC,2289810,Q658716,432547,2,
+Tremoctopus_gracilis,Tremoctopus gracilis,Palmate Octopus,Tremoctopodidae,Tremoctopus,LC,4357214,Q14503627,432548,2,
+Tremoctopus_robsonianus,Tremoctopus robsonianus,Robson's Blanket Octopus,Tremoctopodidae,Tremoctopus,LC,4621755,Q2432875,432549,1,
+Tremoctopus_violaceus,Tremoctopus violaceus,Common blanket octopus,Tremoctopodidae,Tremoctopus,LC,2289798,Q3201248,253696,14,

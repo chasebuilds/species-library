@@ -1,0 +1,7122 @@
+{
+ "animal": "crocodilians",
+ "title": "Crocodiles, alligators and gharials (Crocodylia)",
+ "built": "2026-12-13",
+ "sources": {
+  "checklist": "GBIF Backbone Taxonomy, taxon 11493978 (https://www.gbif.org/species/11493978)",
+  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
+  "appearance": {
+   "wikidata": {
+    "name": "Wikidata (properties P2067 mass, P2043 length, P462 colour)",
+    "license": "CC0 1.0",
+    "url": "https://www.wikidata.org/"
+   }
+  }
+ },
+ "count": 201,
+ "species": [
+  {
+   "id": "Acresuchus_pachytemporalis",
+   "scientificName": "Acresuchus pachytemporalis",
+   "authority": "Souza-Filho et al., 2019",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Acresuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11205421,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Akanthosuchus_langstoni",
+   "scientificName": "Akanthosuchus langstoni",
+   "authority": "O'Neill et al., 1981",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Akanthosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967619,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_darwini",
+   "scientificName": "Alligator darwini",
+   "authority": "Ludwig, 1877",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8464983,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus ebertsi",
+    "Diplocynodon ebertsi"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_gaudryi",
+   "scientificName": "Alligator gaudryi",
+   "authority": "de Stefano, 1905",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8588884,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_hailensis",
+   "scientificName": "Alligator hailensis",
+   "authority": "Stout, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10869615,
+    "wikidata": "Q101207816",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "59249875"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "he": "אליגטור היילנסיס"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_hantoniensis",
+   "scientificName": "Alligator hantoniensis",
+   "authority": "Wood, 1846",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8578078,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_heterodon",
+   "scientificName": "Alligator heterodon",
+   "authority": "(Cope, 1873)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8671884,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus heterodon"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_luicus",
+   "scientificName": "Alligator luicus",
+   "authority": "Li & Wang, 1987",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8455118,
+    "wikidata": "Q21353608",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_mcgrewi",
+   "scientificName": "Alligator mcgrewi",
+   "authority": "Schmidt, 1941",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8620138,
+    "wikidata": "Q101208453",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446603"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_mefferdi",
+   "scientificName": "Alligator mefferdi",
+   "authority": "Mook, 1946",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967708,
+    "wikidata": "Q104830573",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446623"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_olseni",
+   "scientificName": "Alligator olseni",
+   "authority": "White, 1942",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967706,
+    "wikidata": "Q24884739",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446602"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Alligator_thomsoni",
+   "scientificName": "Alligator thomsoni",
+   "authority": "Mook, 1923",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967707,
+    "wikidata": "Q101208712",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446622"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Allognathosuchus_mooki",
+   "scientificName": "Allognathosuchus mooki",
+   "authority": "(Simpson, 1930)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Navajosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967661,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Navajosuchus mooki",
+    "Navajosuchus novomexicanus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Baryphracta_deponiae",
+   "scientificName": "Baryphracta deponiae",
+   "authority": "(Frey et al., 1987)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9330394,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Diplocynodon deponiae"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Caiman_brevirostris",
+   "scientificName": "Caiman brevirostris",
+   "authority": "Souza Filho, 1987",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8499762,
+    "wikidata": "Q104830572",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335131"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Caiman brevirostres"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Caiman_gasparinae",
+   "scientificName": "Caiman gasparinae",
+   "authority": "Bona & Carabajal, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8627542,
+    "wikidata": "Q135179842",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Caiman_wannlangstoni",
+   "scientificName": "Caiman wannlangstoni",
+   "authority": "Salas-Gismondi et al., 2015",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8652634,
+    "wikidata": "Q20080405",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47043981"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Caimanosuchus_brevirostris",
+   "scientificName": "Caimanosuchus brevirostris",
+   "authority": "Kuhn, 1938",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caimanosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11128979,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ceratosuchus_burdoshi",
+   "scientificName": "Ceratosuchus burdoshi",
+   "authority": "Schmidt, 1938",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Ceratosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967703,
+    "wikidata": "Q124605397",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chinatichampsus_wilsonorum",
+   "scientificName": "Chinatichampsus wilsonorum",
+   "authority": "Stocker, Brochu & Kirk, 2021",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Chinatichampsus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11171989,
+    "wikidata": "Q108073337",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61146793"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_australis",
+   "scientificName": "Crocodilus australis",
+   "authority": "(Bravard, 1858)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9378975,
+    "wikidata": "Q113012884",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Caiman australis",
+    "Proalligator australis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_buetikonensis",
+   "scientificName": "Crocodilus buetikonensis",
+   "authority": "(von Meyer, 1855)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9320009,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Diplocynodon buetikonensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_paranensis",
+   "scientificName": "Crocodilus paranensis",
+   "authority": "(Scalabrini, 1887)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9543678,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Alligator ameghinoi",
+    "Alligator lutescens",
+    "Caiman paranensis",
+    "Proalligator paranensis",
+    "Xenosuchus lutescens",
+    "Xenosuchus paranensis",
+    "Xenosuchus paranensis ameghinoi"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_plenidens",
+   "scientificName": "Crocodilus plenidens",
+   "authority": "(Meyer, 1838)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8618439,
+    "wikidata": "Q41164396",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Diplocynodon plenidens",
+    "Plerodon crocodiloides"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_prenasalis",
+   "scientificName": "Crocodilus prenasalis",
+   "authority": "(Loomis, 1904)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Alligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9253412,
+    "wikidata": "Q4732670",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446604"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Alligator prenasalis",
+    "Alligator riggsi",
+    "Alligator vischeri",
+    "Allognathosuchus riggsi",
+    "Caimanoidea prenasalis",
+    "Caimanoidea visheri"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Dinosuchus_neivensis",
+   "scientificName": "Dinosuchus neivensis",
+   "authority": "(Mook, 1941)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Purussaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8763872,
+    "wikidata": "Q135322422",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335148"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Caiman neivensis",
+    "Purussaurus neivensis"
+   ],
+   "names": {
+    "zh": "内华尔普鲁斯鳄",
+    "zh-cn": "内华尔普鲁斯鳄",
+    "zh-hans": "内华尔普鲁斯鳄",
+    "zh-tw": "内華爾普魯斯鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_darwini",
+   "scientificName": "Diplocynodon darwini",
+   "authority": "(Ludwig, 1877)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5816332,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_elavericus",
+   "scientificName": "Diplocynodon elavericus",
+   "authority": "Martin, 2010",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8533173,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_hantoniensis",
+   "scientificName": "Diplocynodon hantoniensis",
+   "authority": "(Wood, 1846)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8696961,
+    "wikidata": "Q41164387",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47447144"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodilus hastingsiae"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_kochi",
+   "scientificName": "Diplocynodon kochi",
+   "authority": "Venczel & Codrea, 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11751904,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_ratelii",
+   "scientificName": "Diplocynodon ratelii",
+   "authority": "Pomel, 1847",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8585218,
+    "wikidata": "Q41164378",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47447143"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Asiatosuchus monsvialensis",
+    "Diplocynodon gracile",
+    "Diplocynodon gracilis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_remensis",
+   "scientificName": "Diplocynodon remensis",
+   "authority": "Martin et al., 2014",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8563036,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Diplocynodon_tormis",
+   "scientificName": "Diplocynodon tormis",
+   "authority": "Buscalioni et al., 1992",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8507232,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Enneodon_ungeri",
+   "scientificName": "Enneodon ungeri",
+   "authority": "(Prangner, 1845)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9259722,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodilus steineri",
+    "Crocodilus styriacus",
+    "Crocodylus ungeri",
+    "Diplocynodon styriacus",
+    "Diplocynodon ungeri"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eocaiman_cavernensis",
+   "scientificName": "Eocaiman cavernensis",
+   "authority": "Simpson, 1933",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Eocaiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967704,
+    "wikidata": "Q20717923",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61146841"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eocaiman_itaboraiensis",
+   "scientificName": "Eocaiman itaboraiensis",
+   "authority": "Pinheiro et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Eocaiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8476253,
+    "wikidata": "Q112538344",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335144"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eocaiman_palaeocenicus",
+   "scientificName": "Eocaiman palaeocenicus",
+   "authority": "Bona, 2007",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Eocaiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8596245,
+    "wikidata": "Q112538096",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335143"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eocenosuchus_weigelti",
+   "scientificName": "Eocenosuchus weigelti",
+   "authority": "Kuhn, 1938",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Eocenosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11213277,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gnatusuchus_pebasensis",
+   "scientificName": "Gnatusuchus pebasensis",
+   "authority": "Salas-Gismondi et al., 2015",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Gnatusuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8459150,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Hispanochampsa_muelleri",
+   "scientificName": "Hispanochampsa muelleri",
+   "authority": "(Kalin, 1936)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Diplocynodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9603888,
+    "wikidata": "Q41164391",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47447146"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Diplocynodon guerini",
+    "Diplocynodon marini",
+    "Diplocynodon muelleri"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Jacaretinga_praecursor",
+   "scientificName": "Jacaretinga praecursor",
+   "authority": "(Rusconi, 1933)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Caiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9343578,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Caiman praecursor"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kuttanacaiman_iquitosensis",
+   "scientificName": "Kuttanacaiman iquitosensis",
+   "authority": "Salas-Gismondi et al., 2015",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Kuttanacaiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8471532,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Leidyosuchus_multidentatus",
+   "scientificName": "Leidyosuchus multidentatus",
+   "authority": "(Mook, 1930)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Listrognathosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9434517,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Diplocynodon multidentatus",
+    "Listrognathosuchus multidentatus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Lianghusuchus_hengyangensis",
+   "scientificName": "Lianghusuchus hengyangensis",
+   "authority": "Young, 1948",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Lianghusuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8528929,
+    "wikidata": "Q20718630",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335357"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Melanosuchus_fisheri",
+   "scientificName": "Melanosuchus fisheri",
+   "authority": "Medina, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Melanosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8547265,
+    "wikidata": "Q127043345",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Melanosuchus fischeri"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Melanosuchus_latrubessei",
+   "scientificName": "Melanosuchus latrubessei",
+   "authority": "Souza-Filho, Guilherme, Toledo, Carvalho, Negri, Maciente, Cidade, Lacerda & Souza, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Melanosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10727736,
+    "wikidata": "Q127043350",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "66644650"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Orthogenysuchus_olseni",
+   "scientificName": "Orthogenysuchus olseni",
+   "authority": "Mook, 1924",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Orthogenysuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967686,
+    "wikidata": "Q65126494",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "4472751"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Protocaiman_peligrensis",
+   "scientificName": "Protocaiman peligrensis",
+   "authority": "Bona et al., 2018",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Protocaiman"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11124069,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Purussaurus_brasiliensis",
+   "scientificName": "Purussaurus brasiliensis",
+   "authority": "(Barbosa-Rodrigues, 1892)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Purussaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8565800,
+    "wikidata": "Q1241636",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335146"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Caiman brasiliensis"
+   ],
+   "names": {
+    "zh": "巴西普鲁斯鳄",
+    "zh-cn": "巴西普鲁斯鳄",
+    "zh-hans": "巴西普鲁斯鳄"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Purussaurus_mirandai",
+   "scientificName": "Purussaurus mirandai",
+   "authority": "Aguilera et al., 2006",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Purussaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8632836,
+    "wikidata": "Q48789986",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335147"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "米兰达普鲁斯鳄",
+    "zh-cn": "米兰达普鲁斯鳄",
+    "zh-hans": "米兰达普鲁斯鳄"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Stangerochampsa_mccabei",
+   "scientificName": "Stangerochampsa mccabei",
+   "authority": "Wu et al., 1996",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Stangerochampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8460954,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Wannaganosuchus_brachymanus",
+   "scientificName": "Wannaganosuchus brachymanus",
+   "authority": "(Erickson, 1982)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Alligatoridae",
+    "genus": "Wannaganosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8438144,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Allognathosuchus brachymanus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Aigialosuchus_villandensis",
+   "scientificName": "Aigialosuchus villandensis",
+   "authority": "Persson, 1960",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Aigialosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8623000,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Aldabrachampsus_dilophus",
+   "scientificName": "Aldabrachampsus dilophus",
+   "authority": "Brochu, 2006",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Aldabrachampsus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8491462,
+    "wikidata": "Q15041820",
+    "inaturalist": "631787",
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335060"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Allognathosuchus_wartheni",
+   "scientificName": "Allognathosuchus wartheni",
+   "authority": "Case, 1925",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Allognathosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967660,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Allognathosuchus_woutersi",
+   "scientificName": "Allognathosuchus woutersi",
+   "authority": "Buffetaut, 1985",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Allognathosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8465620,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Baru_darrowi",
+   "scientificName": "Baru darrowi",
+   "authority": "Willis et al., 1990",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Baru"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4822209,
+    "wikidata": "Q20717129",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "24157163"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "达氏巴鲁鳄",
+    "zh-cn": "达氏巴鲁鳄",
+    "zh-tw": "逹氏巴魯鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": 450.0,
+    "colors": null,
+    "fieldSources": {
+     "lengthCm": "wikidata"
+    }
+   },
+   "sources": [
+    "wikidata"
+   ],
+   "looksNote": "Reported length 4.5 m.",
+   "noteSource": "templated from the numeric traits in `appearance` (no text copied from any source)",
+   "sticker": null
+  },
+  {
+   "id": "Baru_huberi",
+   "scientificName": "Baru huberi",
+   "authority": "Willis, 1997",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Baru"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8557014,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Baru_wickeni",
+   "scientificName": "Baru wickeni",
+   "authority": "Willis, 1997",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Baru"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8513094,
+    "wikidata": "Q125475410",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "威氏巴鲁鳄",
+    "zh-cn": "威氏巴鲁鳄",
+    "zh-tw": "威氏巴魯鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Bottosaurus_fustidens",
+   "scientificName": "Bottosaurus fustidens",
+   "authority": "Cossette, 2021",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Bottosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11150644,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Bottosaurus_perrugosus",
+   "scientificName": "Bottosaurus perrugosus",
+   "authority": "Cope, 1875",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Bottosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10467475,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Brachychampsa_montana",
+   "scientificName": "Brachychampsa montana",
+   "authority": "Gilmore, 1911",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Brachychampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967654,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Brachychampsa_sealeyi",
+   "scientificName": "Brachychampsa sealeyi",
+   "authority": "Williamson, 1996",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Brachychampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8535477,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Brachyuranochampsa_eversolei",
+   "scientificName": "Brachyuranochampsa eversolei",
+   "authority": "Zangerl, 1944",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Brachyuranochampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8665296,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Brochuchus_parvidens",
+   "scientificName": "Brochuchus parvidens",
+   "authority": "Cossette, Adams, Drumheller, Nestler, Benefit, McCrossin, Manthi, Juma & Brochu, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Brochuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11192264,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Centenariosuchus_gilmorei",
+   "scientificName": "Centenariosuchus gilmorei",
+   "authority": "Hastings et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Centenariosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8667125,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Charactosuchus_fieldsi",
+   "scientificName": "Charactosuchus fieldsi",
+   "authority": "Langston, 1965",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Charactosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8527284,
+    "wikidata": "Q20717539",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335048"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Charactosuchus_kugleri",
+   "scientificName": "Charactosuchus kugleri",
+   "authority": "von Berg, 1969",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Charactosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8674445,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Charactosuchus_sansoai",
+   "scientificName": "Charactosuchus sansoai",
+   "authority": "Souza Filho, 1991",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Charactosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8467171,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chrysochampsa_mlynarskii",
+   "scientificName": "Chrysochampsa mlynarskii",
+   "authority": "(Estes, 1988)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Allognathosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8953848,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Allognathosuchus mlynarskii"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_antiqua",
+   "scientificName": "Crocodilus antiqua",
+   "authority": "(Leidy, 1852)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thecachampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9240882,
+    "wikidata": "Q112844980",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "57241636"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodylus antiquus",
+    "Crocodylus contusor",
+    "Thecachampsa antiqua",
+    "Thecachampsa antiquus",
+    "Thecachampsa contusor"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_antiquus",
+   "scientificName": "Crocodilus antiquus",
+   "authority": "Leidy, 1852",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8549960,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_aptus",
+   "scientificName": "Crocodilus aptus",
+   "authority": "(Leidy, 1869)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8742372,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus aptus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_chamensis",
+   "scientificName": "Crocodilus chamensis",
+   "authority": "(Cope, 1874)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8502364,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus chamensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_elliottii",
+   "scientificName": "Crocodilus elliottii",
+   "authority": "(Leidy, 1871)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8682171,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus elliotti"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_grypus",
+   "scientificName": "Crocodilus grypus",
+   "authority": "(Cope, 1875)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8556663,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus grypus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_harlani",
+   "scientificName": "Crocodilus harlani",
+   "authority": "(Meyer, 1832)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Bottosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9463696,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Bottosaurus harlani",
+    "Crocodilus macrorhynchus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_heterodon",
+   "scientificName": "Crocodilus heterodon",
+   "authority": "(Cope, 1873)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Allognathosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9055173,
+    "wikidata": "Q41163928",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Allognathosuchus heterodon"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_isorhynchus",
+   "scientificName": "Crocodilus isorhynchus",
+   "authority": "(Pomel, 1847)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9557174,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Thoracosaurus isorhynchus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_lloydi",
+   "scientificName": "Crocodilus lloydi",
+   "authority": "(Fourtau, 1918)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Rimasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935952,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus lloidi",
+    "Rimasuchus lloydi"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_macrorhynchus",
+   "scientificName": "Crocodilus macrorhynchus",
+   "authority": "(de Blainville, 1855)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10220101,
+    "wikidata": "Q41168408",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335284"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Gavialis macrorhynchus",
+    "Thoracosaurus macrorhynchus",
+    "Thoracosaurus scanicus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_megarhinus",
+   "scientificName": "Crocodilus megarhinus",
+   "authority": "(Andrews, 1905)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935946,
+    "wikidata": "Q5187413",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334967"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodilus articeps",
+    "Crocodylus megarhinus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_parvus",
+   "scientificName": "Crocodilus parvus",
+   "authority": "(Osborn et al., 1878)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8513426,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus parvus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_polyodon",
+   "scientificName": "Crocodilus polyodon",
+   "authority": "(Cope, 1873)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Allognathosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9227196,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Allognathosuchus polyodon",
+    "Crocodylus polyodon",
+    "Diplocynodus polyodon"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_spenceri",
+   "scientificName": "Crocodilus spenceri",
+   "authority": "(Buckland, 1836)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Kentisuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9519242,
+    "wikidata": "Q41163947",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodilus champsoides",
+    "Crocodilus toliapicus",
+    "Kentisuchus champsoides",
+    "Kentisuchus spenceri",
+    "Kentisuchus toliapicus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_subulatus",
+   "scientificName": "Crocodilus subulatus",
+   "authority": "(Cope, 1872)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8473726,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus subulatus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_sulciferus",
+   "scientificName": "Crocodilus sulciferus",
+   "authority": "(Cope, 1872)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8526952,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus sulciferus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_wheelerii",
+   "scientificName": "Crocodilus wheelerii",
+   "authority": "(Cope, 1875)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8674814,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodylus wheelerii"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodilus_ziphodon",
+   "scientificName": "Crocodilus ziphodon",
+   "authority": "Marsh, 1871",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8480384,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_anthropophagus",
+   "scientificName": "Crocodylus anthropophagus",
+   "authority": "Brochu, Njau, Blumenschine & Densmore, 2010",
+   "en": "Lacustrine Crocodile",
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8618059,
+    "wikidata": "Q1932167",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "13868434"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "el": "Κροκόδειλος ο ανθρωπόφαγος",
+    "en": "Lacustrine Crocodile",
+    "he": "תנין אנתרופופאגוס",
+    "zh": "噬人鳄"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_checchiai",
+   "scientificName": "Crocodylus checchiai",
+   "authority": "Maccagno, 1947",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8689919,
+    "wikidata": "Q5187412",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334985"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "he": "תנין צ'קצ'אי"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_crassidens",
+   "scientificName": "Crocodylus crassidens",
+   "authority": "Cautley & Falconer, 1840",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11143206,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_falconensis",
+   "scientificName": "Crocodylus falconensis",
+   "authority": "Scheyer, Aguilera, Delfino, Fortier, Carlini, Sánchez, Carrillo-Briceño, Quiroz & Sánchez-Villagra, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8491147,
+    "wikidata": "Q13365851",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334994"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_gangeticus",
+   "scientificName": "Crocodylus gangeticus",
+   "authority": "Cautley & Falconer, 1840",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11215797,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_gariepensis",
+   "scientificName": "Crocodylus gariepensis",
+   "authority": "Pickford, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8580065,
+    "wikidata": "Q13618369",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334992"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_gaudense",
+   "scientificName": "Crocodylus gaudense",
+   "authority": "(Hulke, 1871)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8446150,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_greenwoodi",
+   "scientificName": "Crocodylus greenwoodi",
+   "authority": "Suneja et al., 1977",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8630342,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_nkondoensis",
+   "scientificName": "Crocodylus nkondoensis",
+   "authority": "(Pickford, 1994)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Mecistops"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8642513,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Mecistops nkondoensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_palaeindicus",
+   "scientificName": "Crocodylus palaeindicus",
+   "authority": "Falconer, 1859",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8538196,
+    "wikidata": "Q5187414",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334984"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodilus sivalensis",
+    "Crocodylus sivalensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_pigotti",
+   "scientificName": "Crocodylus pigotti",
+   "authority": "(Tchernov & Van Couvering, 1978)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Brochuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9526972,
+    "wikidata": "Q19253462",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335062"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Brochuchus pigotti"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_robustus",
+   "scientificName": "Crocodylus robustus",
+   "authority": "(Grandidier & Vaillant, 1872)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Voay"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9569666,
+    "wikidata": "Q1284680",
+    "inaturalist": "631795",
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": "2793280",
+    "eol": "42335044"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Voay robustus"
+   ],
+   "names": {
+    "he": "וואיי",
+    "ja": "ヴォアイ",
+    "mul": "V. robustus"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_solaris",
+   "scientificName": "Crocodylus solaris",
+   "authority": "Marsh, 1877",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9148198,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodilus solaris"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_thorbjarnarsoni",
+   "scientificName": "Crocodylus thorbjarnarsoni",
+   "authority": "Brochu & Storrs, 2012",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Crocodylus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8520024,
+    "wikidata": "Q1647824",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "38750084"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "he": "תנין תורביארנרסון",
+    "zh": "瑟布贾纳森鳄"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Culebrasuchus_mesoamericanus",
+   "scientificName": "Culebrasuchus mesoamericanus",
+   "authority": "Hastings et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Culebrasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8535798,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Deinosuchus_hatcheri",
+   "scientificName": "Deinosuchus hatcheri",
+   "authority": "(Holland, 1909)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Deinosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8632082,
+    "wikidata": "Q19078819",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "59148511"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Phobosuchus hatcheri"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Deinosuchus_riograndensis",
+   "scientificName": "Deinosuchus riograndensis",
+   "authority": "(Colbert & Bird, 1954)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Deinosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8551604,
+    "wikidata": "Q133855094",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "4472735"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Deinosuchus_schwimmeri",
+   "scientificName": "Deinosuchus schwimmeri",
+   "authority": "Cossette & Brochu, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Deinosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11205800,
+    "wikidata": "Q133855077",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61146813"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "he": "דיינוסוכוס שווימרי"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Dollosuchoides_densmorei",
+   "scientificName": "Dollosuchoides densmorei",
+   "authority": "Brochu, 2007",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Dollosuchoides"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8654420,
+    "wikidata": "Q112828214",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446936"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Dzungarisuchus_manacensis",
+   "scientificName": "Dzungarisuchus manacensis",
+   "authority": "Dong, 1974",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Dzungarisuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11163574,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eoalligator_chunyii",
+   "scientificName": "Eoalligator chunyii",
+   "authority": "Young, 1964",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Eoalligator"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8704809,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Euthecodon_arambourgi",
+   "scientificName": "Euthecodon arambourgi",
+   "authority": "Ginsburg & Buffetaut, 1978",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Euthecodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8629982,
+    "wikidata": "Q112779461",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334997"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Euthecodon_brumpti",
+   "scientificName": "Euthecodon brumpti",
+   "authority": "(Joleaud, 1920)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Euthecodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8502053,
+    "wikidata": "Q112779583",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334998"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Euthecodon_nitriae",
+   "scientificName": "Euthecodon nitriae",
+   "authority": "Fortau, 1920",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Euthecodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8568530,
+    "wikidata": "Q112779353",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42334999"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialis_neocesariensis",
+   "scientificName": "Gavialis neocesariensis",
+   "authority": "(De Kay, 1842)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9292919,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Crocodilus clavirostris",
+    "Crocodilus dekayi",
+    "Gavialis fraterculus",
+    "Holopsisuchus brevispinus",
+    "Hyposaurus fraterculus",
+    "Sphenosaurus clavirostris",
+    "Thoracosaurus meirsanus",
+    "Thoracosaurus mullicensis",
+    "Thoracosaurus neocesariensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialosuchus_carolinensis",
+   "scientificName": "Gavialosuchus carolinensis",
+   "authority": "(Erickson & Sawyer, 1996)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thecachampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9366961,
+    "wikidata": "Q112845091",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47043970"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Thecachampsa carolinensis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Globidentosuchus_brachyrostris",
+   "scientificName": "Globidentosuchus brachyrostris",
+   "authority": "Scheyer, Aguilera, Delfino, Fortier, Carlini, Sánchez, Carrillo-Briceño, Quiroz & Sánchez-Villagra, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Globidentosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8582488,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Hassiacosuchus_haupti",
+   "scientificName": "Hassiacosuchus haupti",
+   "authority": "(Weitzel, 1935)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Hassiacosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967664,
+    "wikidata": "Q15032134",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "4472704"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Allognathosuchus haupti"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Hassiacosuchus_kayi",
+   "scientificName": "Hassiacosuchus kayi",
+   "authority": "(Mook, 1941)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Procaimanoidea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9621777,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Procaimanoidea kayi"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Holops_cordatus",
+   "scientificName": "Holops cordatus",
+   "authority": "Cope, 1869",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9528452,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Holops_pneumaticus",
+   "scientificName": "Holops pneumaticus",
+   "authority": "Cope, 1872",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8120969,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kentisuchus_astrei",
+   "scientificName": "Kentisuchus astrei",
+   "authority": "Jouve, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Kentisuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8490452,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kinyang_mabokoensis",
+   "scientificName": "Kinyang mabokoensis",
+   "authority": "Brochu et al., 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Kinyang"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11702094,
+    "wikidata": "Q112299966",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kinyang_tchernovi",
+   "scientificName": "Kinyang tchernovi",
+   "authority": "Brochu et al., 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Kinyang"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11765000,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Krabisuchus_siamogallicus",
+   "scientificName": "Krabisuchus siamogallicus",
+   "authority": "Martin & Lauprasert, 2010",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Krabisuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8639592,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Leidyosuchus_canadensis",
+   "scientificName": "Leidyosuchus canadensis",
+   "authority": "Lambe, 1907",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Leidyosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967682,
+    "wikidata": "Q3829998",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "4472708"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Leidyosuchus gilmorei"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Leptorramphus_entrerrianus",
+   "scientificName": "Leptorramphus entrerrianus",
+   "authority": "Ambrosetti, 1890",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Leptorramphus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8452935,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Mourasuchus_amazonensis",
+   "scientificName": "Mourasuchus amazonensis",
+   "authority": "Price, 1964",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Mourasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8552299,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Mourasuchus_arendsi",
+   "scientificName": "Mourasuchus arendsi",
+   "authority": "Bocquentin Villanueva, 1984",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Mourasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8647177,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Carandaisuchus nativus",
+    "Mourasuchus nativus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Mourasuchus_pattersoni",
+   "scientificName": "Mourasuchus pattersoni",
+   "authority": "Cidade et al., 2017",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Mourasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9334447,
+    "wikidata": "Q56377293",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47446618"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Necrosuchus_ionensis",
+   "scientificName": "Necrosuchus ionensis",
+   "authority": "Simpson, 1937",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Necrosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8522671,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Nettosuchus_atopus",
+   "scientificName": "Nettosuchus atopus",
+   "authority": "(Langston, 1965)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Mourasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9263709,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Mourasuchus atopus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Penghusuchus_pani",
+   "scientificName": "Penghusuchus pani",
+   "authority": "Shan et al., 2009",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Penghusuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8572607,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Phobosuchus_riograndensis",
+   "scientificName": "Phobosuchus riograndensis",
+   "authority": "Colbert & Bird, 1954",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Deinosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8647952,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Planocrania_datangensis",
+   "scientificName": "Planocrania datangensis",
+   "authority": "Li, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Planocrania"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8566830,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Planocrania_hengdongensis",
+   "scientificName": "Planocrania hengdongensis",
+   "authority": "Li, 1984",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Planocrania"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8631751,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Procaimanoidea_utahensis",
+   "scientificName": "Procaimanoidea utahensis",
+   "authority": "Gilmore, 1946",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Procaimanoidea"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967656,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Quinkana_babarra",
+   "scientificName": "Quinkana babarra",
+   "authority": "Willis & Mackness, 1996",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Quinkana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8637839,
+    "wikidata": "Q112758362",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335012"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Quinkana_fortirostrum",
+   "scientificName": "Quinkana fortirostrum",
+   "authority": "Molnar, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Quinkana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4822172,
+    "wikidata": "Q112758227",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61147003"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Quinkana_meboldi",
+   "scientificName": "Quinkana meboldi",
+   "authority": "Willis, 1997",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Quinkana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8439650,
+    "wikidata": "Q112758481",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335013"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Quinkana_timara",
+   "scientificName": "Quinkana timara",
+   "authority": "Megirian, 1994",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Quinkana"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4822171,
+    "wikidata": "Q112758291",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "24157140"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Sarcosuchus_hartti",
+   "scientificName": "Sarcosuchus hartti",
+   "authority": "(Marsh, 1869) Hartti",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Sarcosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8552629,
+    "wikidata": "Q9074622",
+    "inaturalist": "543789",
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodilus hartti",
+    "Goniopholis hartti",
+    "Sarcosuchus hartii"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Sarcosuchus_imperator",
+   "scientificName": "Sarcosuchus imperator",
+   "authority": "de Broin & Taquet, 1966",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Sarcosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967722,
+    "wikidata": "Q21711003",
+    "inaturalist": "543790",
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "帝王肌鳄",
+    "zh-cn": "帝王肌鳄",
+    "zh-hans": "帝王肌鳄",
+    "zh-tw": "帝王肌鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tadzhikosuchus_macrodentis",
+   "scientificName": "Tadzhikosuchus macrodentis",
+   "authority": "Efimov, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tadzhikosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8452621,
+    "wikidata": "Q20719396",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335007"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Tadzhikosuchus kizylkumensis",
+    "Tadzhikosuchus neutralis"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Thecachampsa_marylandica",
+   "scientificName": "Thecachampsa marylandica",
+   "authority": "Clark, 1895",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thecachampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8554306,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Thecachampsa_minor",
+   "scientificName": "Thecachampsa minor",
+   "authority": "(Marsh, 1870)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thecachampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8687340,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Thecachampsa_sericodon",
+   "scientificName": "Thecachampsa sericodon",
+   "authority": "(Cope, 1867)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thecachampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8469706,
+    "wikidata": "Q112845050",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61146847"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodylus sericodon",
+    "Crocodylus sicariaus",
+    "Crocodylus sicarius",
+    "Gavialosuchus americanus",
+    "Megalodelphis magnidens",
+    "Thecachampsa sicaria",
+    "Tomistoma americana"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Thoracosaurus_borissiaki",
+   "scientificName": "Thoracosaurus borissiaki",
+   "authority": "Efimov, 1988",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8454167,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Thoracosaurus_brevispinus",
+   "scientificName": "Thoracosaurus brevispinus",
+   "authority": "(Cope, 1867)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Thoracosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8577015,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Holops brevispinis",
+    "Holops brevispinus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tienosuchus_hsiangi",
+   "scientificName": "Tienosuchus hsiangi",
+   "authority": "Young, 1948",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tienosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8679250,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_borisovi",
+   "scientificName": "Tomistoma borisovi",
+   "authority": "Efimov, 1988",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8516045,
+    "wikidata": "Q124594326",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_brumpti",
+   "scientificName": "Tomistoma brumpti",
+   "authority": "Joleaud, 1920",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8660585,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_calaritanus",
+   "scientificName": "Tomistoma calaritanus",
+   "authority": "(Capellini, 1890)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8506248,
+    "wikidata": "Q109377982",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_champsoides",
+   "scientificName": "Tomistoma champsoides",
+   "authority": "(Owen, 1850)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8645406,
+    "wikidata": "Q124594321",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "? champsoides"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_coppensi",
+   "scientificName": "Tomistoma coppensi",
+   "authority": "Pickford, 1994",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8594567,
+    "wikidata": "Q124594316",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_dowsoni",
+   "scientificName": "Tomistoma dowsoni",
+   "authority": "Fourtau, 1918",
+   "en": "Sutekhsuchus",
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967610,
+    "wikidata": "Q41168422",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "4472533"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "de": "Sutekhsuchus",
+    "en": "Sutekhsuchus",
+    "fr": "Sutekhsuchus",
+    "nl": "Sutekhsuchus",
+    "tr": "Sutekhsuchus"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_gaudense",
+   "scientificName": "Tomistoma gaudense",
+   "authority": "(Hulke, 1871)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8553967,
+    "wikidata": "Q124594311",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_kerunense",
+   "scientificName": "Tomistoma kerunense",
+   "authority": "Andrews, 1905",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967609,
+    "wikidata": "Q124594306",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_lusitanicum",
+   "scientificName": "Tomistoma lusitanicum",
+   "authority": "Antunes, 1961",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8564103,
+    "wikidata": "Q124594302",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_taiwanicus",
+   "scientificName": "Tomistoma taiwanicus",
+   "authority": "Shikama, 1972",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8477783,
+    "wikidata": "Q85883732",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335079"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "台湾长吻鳄",
+    "zh-cn": "台湾长吻鳄",
+    "zh-hant": "臺灣長吻鱷",
+    "zh-tw": "臺灣長吻鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_tandoni",
+   "scientificName": "Tomistoma tandoni",
+   "authority": "Sahni & Mishra, 1975",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8487343,
+    "wikidata": "Q108885176",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335072"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Trilophosuchus_rackhami",
+   "scientificName": "Trilophosuchus rackhami",
+   "authority": "Willis, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Trilophosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8591363,
+    "wikidata": "Q20719490",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tsoabichi_greenriverensis",
+   "scientificName": "Tsoabichi greenriverensis",
+   "authority": "Brochu, 2010",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Tsoabichi"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8699952,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Volia_athollandersoni",
+   "scientificName": "Volia athollandersoni",
+   "authority": "Molnar et al., 2002",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Volia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8642141,
+    "wikidata": "Q4016131",
+    "inaturalist": "631790",
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Zhyrasuchus_angustifrons",
+   "scientificName": "Zhyrasuchus angustifrons",
+   "authority": "Nesov et al., 1989",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Crocodylidae",
+    "genus": "Zhyrasuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8450464,
+    "wikidata": "Q20719607",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335058"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Aktiogavialis_caribesi",
+   "scientificName": "Aktiogavialis caribesi",
+   "authority": "Salas-Gismondi, Moreno-Bernal, Scheyer, Sánchez-Villagra & Jaramillo, 2018",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Aktiogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 10088914,
+    "wikidata": "Q64831015",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "60776727"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Aktiogavialis_puertoricensis",
+   "scientificName": "Aktiogavialis puertoricensis",
+   "authority": "Vélez-Juarbe et al., 2007",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Aktiogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8528607,
+    "wikidata": "Q4701881",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47447306"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "ja": "アクティオガビアリス",
+    "zh": "海濱鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Argochampsa_krebsi",
+   "scientificName": "Argochampsa krebsi",
+   "authority": "Hua & Jouve, 2004",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Argochampsa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967717,
+    "wikidata": "Q20717071",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "24157347"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Crocodylus_arduini",
+   "scientificName": "Crocodylus arduini",
+   "authority": "(De Zigno, 1880)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Megadontosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9257307,
+    "wikidata": "Q124605080",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Crocodilus arduini",
+    "Megadontosuchus arduini"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Dadagavialis_gunai",
+   "scientificName": "Dadagavialis gunai",
+   "authority": "Salas-Gismondi, Moreno-Bernal, Scheyer, Sánchez-Villagra & Jaramillo, 2018",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Dadagavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9972794,
+    "wikidata": "Q64825136",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61147081"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eogavialis_andrewsi",
+   "scientificName": "Eogavialis andrewsi",
+   "authority": "Storrs, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Eogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8521664,
+    "wikidata": "Q112922573",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335272"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ferganosuchus_planus",
+   "scientificName": "Ferganosuchus planus",
+   "authority": "Efimov, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Ferganosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8460649,
+    "wikidata": "Q20718030",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47447320"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialinum_rhodani",
+   "scientificName": "Gavialinum rhodani",
+   "authority": "Jourdan, 1892",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialinum"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11165841,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialis_bengawanicus",
+   "scientificName": "Gavialis bengawanicus",
+   "authority": "Dubois, 1908",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8704427,
+    "wikidata": "Q55612376",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335263"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialis_browni",
+   "scientificName": "Gavialis browni",
+   "authority": "Mook, 1932",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967600,
+    "wikidata": "Q5528062",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "4472553"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "布氏长吻鳄",
+    "zh-cn": "布氏长吻鳄",
+    "zh-tw": "布氏長吻鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialis_colombianus",
+   "scientificName": "Gavialis colombianus",
+   "authority": "(Langston, 1965)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gryposuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9048287,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Gryposuchus colombianus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialis_curvirostris",
+   "scientificName": "Gavialis curvirostris",
+   "authority": null,
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967602,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialis_lewisi",
+   "scientificName": "Gavialis lewisi",
+   "authority": "Lull, 1944",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967601,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialosuchus_antiquus",
+   "scientificName": "Gavialosuchus antiquus",
+   "authority": "Leidy, 1852",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11113353,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gavialosuchus_eggenburgensis",
+   "scientificName": "Gavialosuchus eggenburgensis",
+   "authority": "Toula & Kail, 1885",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gavialosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8470010,
+    "wikidata": "Q20718148",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335082"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Gavialosuchus eggenbergensis",
+    "Gavialosuchus eggenburgense"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gryposuchus_croizati",
+   "scientificName": "Gryposuchus croizati",
+   "authority": "Riff & Aguilera, 2008",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gryposuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8691750,
+    "wikidata": "Q129572333",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gryposuchus_jessei",
+   "scientificName": "Gryposuchus jessei",
+   "authority": "Gurich, 1912",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gryposuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967608,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gryposuchus_pachakamue",
+   "scientificName": "Gryposuchus pachakamue",
+   "authority": "Salas-Gismondi, Flynn, Baby, Tejada-Lara, Claude & Antoine, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gryposuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8589973,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Gunggamarandu_maunala",
+   "scientificName": "Gunggamarandu maunala",
+   "authority": "Ristevski, Price, Weisbecker & Salisbury, 2021",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gunggamarandu"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11221053,
+    "wikidata": "Q112828639",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61147103"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Hanyusuchus_sinensis",
+   "scientificName": "Hanyusuchus sinensis",
+   "authority": "Iijima et al., 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Hanyusuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11835606,
+    "wikidata": "Q130406307",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "61147109"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "中华韩愈鳄属",
+    "zh-cn": "中华韩愈鳄属",
+    "zh-tw": "中華韓愈鱷屬"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Hesperogavialis_cruxenti",
+   "scientificName": "Hesperogavialis cruxenti",
+   "authority": "Bocquentin Villanueva & Buffetaut, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Hesperogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967607,
+    "wikidata": "Q129496170",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ikanogavialis_gameroi",
+   "scientificName": "Ikanogavialis gameroi",
+   "authority": "Sill, 1970",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Ikanogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967606,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Maomingosuchus_acutirostris",
+   "scientificName": "Maomingosuchus acutirostris",
+   "authority": "Massonne, Augustin, Matzke, Weber & Böhme, 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Maomingosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11516433,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Melitosaurus_champsoides",
+   "scientificName": "Melitosaurus champsoides",
+   "authority": "Owen, 1850",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Melitosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8442443,
+    "wikidata": "Q41165947",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42419175"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Paratomistoma_courti",
+   "scientificName": "Paratomistoma courti",
+   "authority": "Brochu & Gingerich, 2000",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Paratomistoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8622645,
+    "wikidata": "Q112844795",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335093"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Piscogavialis_jugaliperforatus",
+   "scientificName": "Piscogavialis jugaliperforatus",
+   "authority": "Kraus, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Piscogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4967595,
+    "wikidata": "Q112845633",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "24157252"
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ramphostoma_neogaeus",
+   "scientificName": "Ramphostoma neogaeus",
+   "authority": "(Rusconi, 1933)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Gryposuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9632757,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Gryposuchus neogaeus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Rhamphostomopsis_neogaeus",
+   "scientificName": "Rhamphostomopsis neogaeus",
+   "authority": "Rusconi, 1933",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Rhamphostomopsis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8609259,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Rhamphostoma neogaea",
+    "Rhamphostomopsis intermedius"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Rhamphosuchus_crassidens",
+   "scientificName": "Rhamphosuchus crassidens",
+   "authority": "(Cautley & Falconer, 1840)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Rhamphosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8559771,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Sacacosuchus_cordovai",
+   "scientificName": "Sacacosuchus cordovai",
+   "authority": "Salas-Gismondi et al., 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Sacacosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11689578,
+    "wikidata": "Q111972860",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Sakhibaghoon_khizari",
+   "scientificName": "Sakhibaghoon khizari",
+   "authority": "Malkani et al., 2022",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Sakhibaghoon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11877974,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Siquisiquesuchus_venezuelensis",
+   "scientificName": "Siquisiquesuchus venezuelensis",
+   "authority": "Brochu & Rincón, 2004",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Siquisiquesuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8672986,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_africanum",
+   "scientificName": "Tomistoma africanum",
+   "authority": "(Andrews, 1901)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Eogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9276352,
+    "wikidata": "Q40444878",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "42335271"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Eogavialis africanum"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_gavialoides",
+   "scientificName": "Tomistoma gavialoides",
+   "authority": "(Andrews, 1905)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Eogavialis"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9375044,
+    "wikidata": "Q40444932",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "24157254"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Eogavialis gavialoides"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_machikanense",
+   "scientificName": "Tomistoma machikanense",
+   "authority": "(Kobatake et al., 1965)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Toyotamaphimeia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9427855,
+    "wikidata": "Q15041708",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": "47447314"
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Toyotamaphimeia machikanensis"
+   ],
+   "names": {
+    "ja": "マチカネワニ",
+    "zh": "待兼山豐玉姬鱷",
+    "zh-cn": "待兼山丰玉姬鳄",
+    "zh-hant": "待兼山豐玉姬鱷"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tomistoma_petrolica",
+   "scientificName": "Tomistoma petrolica",
+   "authority": "(Yeh, 1958)",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Maomingosuchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8634589,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Maomingosuchus petrolica"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Toyotamaphimeia_machikanense",
+   "scientificName": "Toyotamaphimeia machikanense",
+   "authority": "Kobatake et al., 1965",
+   "en": null,
+   "taxonomy": {
+    "order": null,
+    "family": "Gavialidae",
+    "genus": "Toyotamaphimeia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8677813,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  }
+ ]
+}

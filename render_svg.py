@@ -18,7 +18,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).parent
-GROUPS = ["frogs", "birds", "mammals", "sharks", "turtles", "octopuses"]
+GROUPS = ["frogs", "salamanders", "caecilians", "lizards-snakes", "turtles", "crocodilians", "birds", "mammals",
+          "sharks", "octopuses"]
 MAX_BYTES = 4096
 
 COLOR_WORDS = {
@@ -31,6 +32,17 @@ SHARKS_RAYS = {"Myliobatiformes", "Rajiformes", "Torpediniformes", "Rhinopristif
 MARINE_TURTLES = {"Cheloniidae", "Dermochelyidae"}
 FLAT_TURTLES = {"Trionychidae", "Carettochelyidae"}
 DOME_TURTLES = {"Testudinidae"}
+# Snakes, worm lizards and the limbless lizard families: drawn as a coil, everything else with four legs.
+LEGLESS_FAMILIES = {
+    "Acrochordidae", "Aniliidae", "Anomalepididae", "Anomochilidae", "Atractaspididae", "Boidae", "Bolyeriidae",
+    "Calabariidae", "Candoiidae", "Charinidae", "Colubridae", "Cyclocoridae", "Cylindrophiidae", "Dipsadidae",
+    "Elapidae", "Erycidae", "Gerrhopilidae", "Homalopsidae", "Lamprophiidae", "Leptotyphlopidae", "Loxocemidae",
+    "Natricidae", "Pareidae", "Prosymnidae", "Psammophiidae", "Pseudaspididae", "Pseudoxenodontidae",
+    "Pseudoxyrhophiidae", "Pythonidae", "Sanziniidae", "Tropidophiidae", "Typhlopidae", "Ungaliophiidae",
+    "Uropeltidae", "Viperidae", "Xenodermidae", "Xenopeltidae", "Xenophidiidae", "Xenotyphlopidae",
+    "Amphisbaenidae", "Bipedidae", "Blanidae", "Cadeidae", "Rhineuridae", "Trogonophidae",
+    "Anniellidae", "Dibamidae", "Pygopodidae",
+}
 
 
 def _f(v):
@@ -253,8 +265,69 @@ def draw_octopus(rec):
     return _wrap(rec, body, ["mantle and arms"], _bg(rec, "octopuses"))
 
 
+# ---- lizards and snakes ------------------------------------------------------------------------
+def _legless(rec):
+    fam = rec["taxonomy"]["family"]
+    return fam in LEGLESS_FAMILIES or rec["taxonomy"].get("order") == "Serpentes"
+
+
+def draw_squamate(rec):
+    main, light, dark, accent, _ = palette(rec)
+    if _legless(rec):
+        curve = "M16 72Q30 44 48 62T80 56Q92 50 98 42"
+        body = (f'<path d="{curve}" fill="none" stroke="{main}" stroke-width="7.5" stroke-linecap="round"/>'
+                f'<path d="{curve}" fill="none" stroke="{light}" stroke-width="2" stroke-linecap="round" opacity=".7" transform="translate(0 2.2)"/>'
+                f'<path d="M104 36l6 -4m-6 4l7 0" stroke="{accent}" stroke-width="1" stroke-linecap="round"/>'
+                f'<ellipse cx="100" cy="39" rx="6.5" ry="4.6" fill="{main}" transform="rotate(-35 100 39)"/>'
+                f'<circle cx="101.5" cy="37.5" r="1.3" fill="#1d1d1d"/>')
+        return _wrap(rec, body, ["body shape (legless form)"], _bg(rec, "lizards-snakes"))
+    legs = "".join(f'<path d="M{x} 62L{x + dx} 73h{dx}" stroke="{dark}" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+                   for x, dx in ((50, -5), (74, 5)))
+    body = (f'<path d="M44 55Q20 52 8 72Q26 61 44 63Z" fill="{dark}"/>{legs}'
+            f'<ellipse cx="62" cy="58" rx="22" ry="8" fill="{main}"/><ellipse cx="64" cy="61.5" rx="15" ry="3.6" fill="{light}"/>'
+            f'<ellipse cx="89" cy="54" rx="9.5" ry="6" fill="{main}"/><circle cx="92" cy="52" r="1.5" fill="#1d1d1d"/>'
+            f'<path d="M48 52l4 -4 4 4 4 -4 4 4 4 -4 4 4" stroke="{accent}" stroke-width="1.1" fill="none" stroke-linejoin="round"/>')
+    return _wrap(rec, body, ["body shape (four-legged form)"], _bg(rec, "lizards-snakes"))
+
+
+# ---- crocodilians ------------------------------------------------------------------------------
+def draw_crocodilian(rec):
+    main, light, dark, _, _ = palette(rec)
+    snout_h = 3.6 if rec["taxonomy"]["family"] == "Gavialidae" else 6.4  # gharials: thin snout
+    scutes = "".join(f'<path d="M{x} 53l3 -4.5 3 4.5Z" fill="{dark}"/>' for x in range(34, 76, 7))
+    legs = "".join(f'<rect x="{x}" y="62" width="9" height="9" rx="3" fill="{dark}"/>' for x in (38, 66))
+    body = (f'<path d="M32 54L4 64L32 67Z" fill="{dark}"/>{legs}{scutes}'
+            f'<ellipse cx="56" cy="60" rx="28" ry="8" fill="{main}"/><ellipse cx="58" cy="64" rx="20" ry="3.4" fill="{light}"/>'
+            f'<rect x="80" y="{_f(61 - snout_h)}" width="33" height="{_f(snout_h)}" rx="{_f(snout_h / 2)}" fill="{main}"/>'
+            f'<ellipse cx="82" cy="57" rx="9" ry="7" fill="{main}"/><circle cx="84" cy="52.5" r="2.6" fill="{main}"/>'
+            f'<circle cx="84.4" cy="52.3" r="1.2" fill="#1d1d1d"/>')
+    return _wrap(rec, body, ["body shape"], _bg(rec, "crocodilians"))
+
+
+# ---- salamanders and caecilians ----------------------------------------------------------------
+def draw_salamander(rec):
+    main, light, dark, accent, _ = palette(rec)
+    legs = "".join(f'<path d="M{x} 61L{x + dx} 71h{dx}" stroke="{dark}" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+                   for x, dx in ((48, -4), (74, 4)))
+    spots = "".join(f'<circle cx="{x}" cy="{y}" r="1.7" fill="{accent}"/>' for x, y in ((50, 55), (58, 53), (66, 55), (74, 53)))
+    body = (f'<path d="M44 53Q22 50 8 64Q24 66 44 64Z" fill="{main}"/>{legs}'
+            f'<ellipse cx="62" cy="58" rx="22" ry="7.5" fill="{main}"/><ellipse cx="62" cy="61.5" rx="15" ry="3.2" fill="{light}"/>'
+            f'<ellipse cx="90" cy="56" rx="10" ry="7.5" fill="{main}"/><circle cx="94" cy="53" r="1.9" fill="#1d1d1d"/>{spots}')
+    return _wrap(rec, body, ["body shape"], _bg(rec, "salamanders"))
+
+
+def draw_caecilian(rec):
+    main, light, dark, _, _ = palette(rec)
+    curve = "M14 62Q30 82 48 62T82 60Q94 52 102 56"
+    body = (f'<path d="{curve}" fill="none" stroke="{main}" stroke-width="9" stroke-linecap="round"/>'
+            f'<path d="{curve}" fill="none" stroke="{dark}" stroke-width="9" stroke-dasharray="1 4.5" opacity=".4"/>'
+            f'<circle cx="101" cy="54.5" r="1" fill="#1d1d1d"/>')
+    return _wrap(rec, body, ["body shape"], _bg(rec, "caecilians"))
+
+
 RENDER = {"birds": draw_bird, "frogs": draw_frog, "sharks": draw_shark, "turtles": draw_turtle,
-          "mammals": draw_mammal, "octopuses": draw_octopus}
+          "mammals": draw_mammal, "octopuses": draw_octopus, "lizards-snakes": draw_squamate,
+          "crocodilians": draw_crocodilian, "salamanders": draw_salamander, "caecilians": draw_caecilian}
 
 
 def render(group, rec):
@@ -277,13 +350,18 @@ def render_group(group):
     out = ROOT / group / "svg"
     out.mkdir(exist_ok=True)
     total, biggest, n = 0, 0, 0
+    written = set()
     for rec in load_species(group):
         svg = render(group, rec)
         size = len(svg.encode("utf-8"))
         assert size < MAX_BYTES, (rec["id"], size)
         (out / f"{rec['id']}.svg").write_text(svg, encoding="utf-8", newline="\n")
+        written.add(f"{rec['id']}.svg")
         total, biggest, n = total + size, max(biggest, size), n + 1
-    print(f"{group}: {n} svg, {total / 1e6:.1f} MB total, largest {biggest} bytes")
+    stale = [f for f in out.glob("*.svg") if f.name not in written]  # species dropped since the last render
+    for f in stale:
+        f.unlink()
+    print(f"{group}: {n} svg, {total / 1e6:.1f} MB total, largest {biggest} bytes, {len(stale)} stale removed")
 
 
 # ---- gallery -----------------------------------------------------------------------------------

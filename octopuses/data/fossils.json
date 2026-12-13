@@ -1,7 +1,7 @@
 {
  "animal": "octopuses",
  "title": "Octopuses (order Octopoda)",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "sources": {
   "checklist": "GBIF Backbone Taxonomy, taxon 459 (https://www.gbif.org/species/459)",
   "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
@@ -36,6 +36,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -69,6 +70,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -102,6 +104,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "緒爾托斯船蛸"
@@ -137,6 +140,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -170,6 +174,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -203,6 +208,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "德永氏船蛸"
@@ -238,6 +244,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -271,6 +278,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "id": "Kapal (genus)"
@@ -306,6 +314,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -339,6 +348,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Listroteuthis conica"
    ],
@@ -374,6 +384,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -407,6 +418,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -440,6 +452,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -473,6 +486,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Acanthoteuthis scutellaris",
     "Celaeno scutellaris",
@@ -513,6 +527,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -546,6 +561,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -579,6 +595,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -612,6 +629,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -645,6 +663,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "cs": "Styletoctopus",
@@ -682,6 +701,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Beloteuthis libanotica",
     "Palaeoctopus newboldi",
@@ -719,6 +739,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -752,6 +773,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -785,6 +807,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -818,6 +841,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Kansasteuthis lindneri",
     "Niobrarateuthis walkeri"
@@ -854,6 +878,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -887,6 +912,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Enchoteuthis tonii"
    ],
@@ -922,6 +948,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -955,6 +982,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -988,6 +1016,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Marekites vinarensis"
    ],
@@ -1023,6 +1052,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Enchoteuthis cobbani"
    ],
@@ -1058,6 +1088,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -1091,6 +1122,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {

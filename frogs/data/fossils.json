@@ -1,10 +1,22 @@
 {
  "animal": "frogs",
  "title": "Frogs and toads (order Anura)",
- "built": "2026-11-30",
+ "built": "2026-12-13",
  "sources": {
   "checklist": "GBIF Backbone Taxonomy, taxon 952 (https://www.gbif.org/species/952)",
-  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included"
+  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
+  "appearance": {
+   "amphibio": {
+    "name": "AmphiBIO v1 (Oliveira et al. 2017, Scientific Data)",
+    "license": "CC BY 4.0",
+    "url": "https://doi.org/10.6084/m9.figshare.4644424.v5"
+   },
+   "wikidata": {
+    "name": "Wikidata (properties P2067 mass, P2043 length, P462 colour)",
+    "license": "CC0 1.0",
+    "url": "https://www.wikidata.org/"
+   }
+  }
  },
  "count": 130,
  "species": [
@@ -29,8 +41,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -54,8 +75,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -79,8 +109,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -104,10 +143,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cordicephalus longicostatus"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -131,8 +179,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -156,8 +213,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -181,8 +247,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -206,8 +281,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -231,8 +315,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -256,8 +349,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -281,6 +383,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Callobatrachus sanyanensis"
    ],
@@ -290,6 +393,14 @@
     "zh-hans": "葛氏辽蟾",
     "zh-tw": "葛氏遼蟾"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -313,8 +424,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -338,6 +458,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Dalianbatrachus mengi",
     "Liaobatrachus beipiaoensis"
@@ -346,6 +467,14 @@
     "zh": "北票中蟾",
     "zh-tw": "北票中蟾"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -369,8 +498,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -394,8 +532,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -419,6 +566,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ast": "Prosalirus",
@@ -432,6 +580,14 @@
     "zh-cn": "原螈",
     "zh-hans": "原螈"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -455,8 +611,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -480,8 +645,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -505,8 +679,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -530,8 +713,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -555,8 +747,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -580,8 +781,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -605,8 +815,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -630,8 +849,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -655,6 +883,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ast": "Enneabatrachus",
@@ -671,6 +900,14 @@
     "sv": "Enneabatrachus",
     "vec": "Enneabatrachus"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -694,8 +931,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -719,8 +965,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -744,8 +999,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -769,8 +1033,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -794,8 +1067,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -819,6 +1101,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Latonia feifari",
     "Rana batthyanyi",
@@ -828,6 +1111,14 @@
    "names": {
     "ja": "ラトニア・ギガンテア"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -851,10 +1142,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ja": "ラトニア・ラゲイ"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -878,8 +1178,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -903,8 +1212,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -928,8 +1246,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -953,8 +1280,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -978,10 +1314,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Latonia vertaizoni"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1005,8 +1350,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1030,8 +1384,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1055,8 +1418,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1080,8 +1452,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1105,8 +1486,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1130,6 +1520,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ca": "Baurubatrachus",
@@ -1139,6 +1530,14 @@
     "pl": "Baurubatrachus",
     "sv": "Baurubatrachus"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1162,8 +1561,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1187,8 +1595,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1212,8 +1629,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1237,6 +1663,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ceb": "Wawelia",
@@ -1244,6 +1671,14 @@
     "sv": "Wawelia",
     "war": "Wawelia"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1267,8 +1702,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1292,10 +1736,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Gobiates leptocolaptus"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1319,10 +1772,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Gobiates sosedkoi"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1346,8 +1808,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1371,8 +1842,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1396,8 +1876,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1421,8 +1910,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1446,8 +1944,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1471,10 +1978,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Gobiates kermeentsavi"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1498,8 +2014,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1523,8 +2048,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1548,8 +2082,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1573,8 +2116,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1598,8 +2150,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1623,8 +2184,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1648,8 +2218,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1673,8 +2252,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1698,8 +2286,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1723,8 +2320,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1748,12 +2354,21 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "极光滑跖蟾",
     "zh-cn": "极光滑跖蟾",
     "zh-hans": "极光滑跖蟾"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1777,6 +2392,7 @@
     "ncbi": "2282414",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en-ca": "Markham's frog",
@@ -1785,6 +2401,14 @@
     "zh-cn": "马氏滑跖蟾",
     "zh-hans": "马氏滑跖蟾"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1808,8 +2432,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1833,8 +2466,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1858,6 +2500,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ff": "Vieraella",
@@ -1865,10 +2508,16 @@
     "he": "ויאראלה",
     "nl": "Vieraella",
     "pl": "Vieraella",
-    "pt": "Vieraella herbsti",
-    "ru": "Vieraella herbsti",
     "vi": "Vieraella"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1892,8 +2541,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1917,8 +2575,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1942,10 +2609,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Estesius boliviensis"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1969,8 +2645,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -1994,8 +2679,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2019,8 +2713,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2044,8 +2747,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2069,8 +2781,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2094,8 +2815,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2119,8 +2849,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2144,8 +2883,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2169,8 +2917,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2194,8 +2951,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2219,8 +2985,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2244,8 +3019,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2269,8 +3053,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2294,8 +3087,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2319,10 +3121,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Palaeobatrachus grandipes"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2346,8 +3157,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2371,10 +3191,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Palaeobatrachus diluvianus"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2398,8 +3227,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2423,8 +3261,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2448,8 +3295,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2473,8 +3329,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2498,10 +3363,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Eopelobates hiuschei"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2525,8 +3399,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2550,8 +3433,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2575,8 +3467,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2600,10 +3501,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Eopelobates wagneri"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2627,8 +3537,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2652,8 +3571,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2677,8 +3605,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2702,8 +3639,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2727,6 +3673,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ast": "Eoxenopoides",
@@ -2744,6 +3691,14 @@
     "sv": "Eoxenopoides",
     "vec": "Eoxenopoides"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2767,8 +3722,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2792,8 +3756,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2817,10 +3790,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Pachycentrata taqueti"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2844,8 +3826,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2869,6 +3860,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ast": "Shomronella",
@@ -2877,6 +3869,14 @@
     "it": "Shomronella",
     "vec": "Shomronella"
    },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2900,8 +3900,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2925,8 +3934,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2950,8 +3968,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -2975,8 +4002,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3000,8 +4036,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3025,8 +4070,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3050,11 +4104,20 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Indobatrachus pusillus",
     "Oxyglossus pusillus"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3078,8 +4141,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3103,8 +4175,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3128,8 +4209,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3153,8 +4243,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3178,8 +4277,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3203,8 +4311,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3228,10 +4345,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Spea alexanderi"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3255,12 +4381,21 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Neoscaphiopus noblei",
     "Scaphiopus noblei",
     "Spea diversus"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3284,10 +4419,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Spea neuter"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3311,11 +4455,20 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Scaphiopus antiquus",
     "Spea pliobatrachus"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3339,10 +4492,19 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Spea studeri"
    ],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3366,8 +4528,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   },
   {
@@ -3391,8 +4562,17 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
    "sticker": null
   }
  ]

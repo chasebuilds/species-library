@@ -1,0 +1,37 @@
+id,scientificName,en,family,genus,iucnStatus,gbif,wikidata,inaturalist,nameLanguages,gbifOnly
+Alligator_missisipensis,Alligator missisipensis,,Alligatoridae,Alligator,,8290210,,,0,yes
+Alligator_mississippiensis,Alligator mississippiensis,American alligator,Alligatoridae,Alligator,LC,2441370,Q193327,26159,61,
+Alligator_sinensis,Alligator sinensis,Chinese alligator,Alligatoridae,Alligator,CR,2441368,Q194422,26156,64,
+Caiman_crocodilus,Caiman crocodilus,Spectacled Caiman,Alligatoridae,Caiman,LC,8953936,Q272582,116517,48,
+Caiman_latirostris,Caiman latirostris,Broad-snouted caiman,Alligatoridae,Caiman,LC,5846511,Q644453,116518,34,
+Caiman_yacare,Caiman yacare,Yacare caiman,Alligatoridae,Caiman,LC,5220210,Q756678,116570,39,
+Melanosuchus_niger,Melanosuchus niger,black caiman,Alligatoridae,Melanosuchus,LC,2441409,Q504483,116532,46,
+Paleosuchus_palpebrosus,Paleosuchus palpebrosus,Cuvier's dwarf caiman,Alligatoridae,Paleosuchus,LC,2441396,Q757363,116538,41,
+Paleosuchus_trigonatus,Paleosuchus trigonatus,Smooth-fronted caiman,Alligatoridae,Paleosuchus,LC,2441394,Q473521,116539,34,
+Crocodilus_stavelianus,Crocodilus stavelianus,,Crocodylidae,Crocodylus,,5935953,,,0,yes
+Crocodylus_acutus,Crocodylus acutus,American crocodile,Crocodylidae,Crocodylus,VU,2441329,Q207836,26085,57,
+Crocodylus_americanus,Crocodylus americanus,American crocodile,Crocodylidae,Crocodylus,,8606055,,,1,yes
+Crocodylus_halli,Crocodylus halli,Hall’s New Guinea Crocodile,Crocodylidae,Crocodylus,,10671642,Q68594258,1367403,3,
+Crocodylus_intermedius,Crocodylus intermedius,Orinoco crocodile,Crocodylidae,Crocodylus,CR,2441344,Q272395,26081,50,
+Crocodylus_johnsoni,Crocodylus johnsoni,freshwater crocodile,Crocodylidae,Crocodylus,LC,2441355,Q319535,26079,47,
+Crocodylus_lowingae,Crocodylus lowingae,,Crocodylidae,Crocodylus,,12236970,,,0,yes
+Crocodylus_lucius,Crocodylus lucius,,Crocodylidae,Crocodylus,,8759254,Q125226062,,0,
+Crocodylus_mindorensis,Crocodylus mindorensis,Philippine crocodile,Crocodylidae,Crocodylus,CR,2441327,Q272402,26076,49,
+Crocodylus_moreletii,Crocodylus moreletii,Morelet's crocodile,Crocodylidae,Crocodylus,LC,2441352,Q723708,26074,42,
+Crocodylus_niloticus,Crocodylus niloticus,Nile crocodile,Crocodylidae,Crocodylus,LC,2441341,Q168745,341972,83,
+Crocodylus_novaeguineae,Crocodylus novaeguineae,New Guinea Crocodile,Crocodylidae,Crocodylus,LC,2441326,Q504839,26070,41,
+Crocodylus_palustris,Crocodylus palustris,Indus Crocodile,Crocodylidae,Crocodylus,VU,2441350,Q81207,26063,61,
+Crocodylus_porosus,Crocodylus porosus,saltwater crocodile,Crocodylidae,Crocodylus,LC,2441333,Q182599,26068,87,
+Crocodylus_raninus,Crocodylus raninus,,Crocodylidae,Crocodylus,,11186376,Q2631168,,3,
+Crocodylus_rhombifer,Crocodylus rhombifer,Cuban crocodile,Crocodylidae,Crocodylus,CR,2441322,Q242102,26061,50,
+Crocodylus_selaslophensis,Crocodylus selaslophensis,,Crocodylidae,Crocodylus,,11117363,,,0,yes
+Crocodylus_shireenae,Crocodylus shireenae,,Crocodylidae,Crocodylus,,12177894,,,0,yes
+Crocodylus_siamensis,Crocodylus siamensis,Siamese crocodile,Crocodylidae,Crocodylus,CR,2441348,Q208277,26044,52,
+Crocodylus_suchus,Crocodylus suchus,West African crocodile,Crocodylidae,Crocodylus,,7852834,Q551529,341973,25,
+Mecistops_cataphractus,Mecistops cataphractus,African Slender-snouted Crocodile,Crocodylidae,Mecistops,CR,2441403,Q268501,964788,38,
+Mecistops_leptorhynchus,Mecistops leptorhynchus,Central African slender-snouted crocodile,Crocodylidae,Mecistops,,9950263,Q57783121,964787,7,
+Osteolaemus_osborni,Osteolaemus osborni,Osborn's dwarf crocodile,Crocodylidae,Osteolaemus,,11173057,Q110053325,1304742,5,
+Osteolaemus_tetraspis,Osteolaemus tetraspis,Dwarf crocodile,Crocodylidae,Osteolaemus,VU,2441385,Q244349,26138,46,
+Tomistoma_schlegelii,Tomistoma schlegelii,false gharial,Crocodylidae,Tomistoma,EN,2441378,Q242464,116563,43,
+Crocodilus_priscus,Crocodilus priscus,,Gavialidae,Gavialis,,9290540,Q122847714,,0,
+Gavialis_gangeticus,Gavialis gangeticus,Gharial,Gavialidae,Gavialis,CR,2441360,Q17134,116523,79,

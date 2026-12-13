@@ -1,10 +1,11 @@
 {
- "species": 377,
+ "species": 376,
  "fossil_species_set_aside": 32,
  "families": 15,
  "genera": 62,
+ "gbif_only": 13,
  "with_wikidata": 363,
- "with_english_name": 184,
+ "with_english_name": 183,
  "with_inaturalist_id": 292,
  "with_appearance_data": 2,
  "with_looks_note": 2,
@@ -16,7 +17,7 @@
  "appearance_from": {
   "wikidata": 2
  },
- "languages": 85,
+ "languages": 80,
  "top_languages": [
   [
    "zh",
@@ -32,7 +33,7 @@
   ],
   [
    "en",
-   184
+   183
   ],
   [
    "zh-tw",
@@ -71,38 +72,38 @@
    12
   ],
   [
-   "de",
-   11
-  ],
-  [
-   "vi",
-   11
-  ],
-  [
    "hi",
    9
   ],
   [
-   "bg",
+   "vi",
    9
   ],
   [
-   "ca",
-   8
-  ],
-  [
-   "eu",
-   8
+   "de",
+   9
   ],
   [
    "tr",
    8
+  ],
+  [
+   "cs",
+   8
+  ],
+  [
+   "bg",
+   7
+  ],
+  [
+   "ca",
+   6
   ]
  ],
  "iucn": {
   "LC": 137,
   "DD": 125,
-  "none": 109,
+  "none": 108,
   "EN": 2,
   "VU": 2,
   "NT": 1,
@@ -114,9 +115,9 @@
   "Megaleledonidae": 41,
   "Enteroctopodidae": 37,
   "Amphitretidae": 10,
-  "Argonautidae": 8,
   "Bathypolypodidae": 8,
   "Eledonidae": 8,
+  "Argonautidae": 7,
   "Cirroctopodidae": 4,
   "Cirroteuthidae": 4
  }

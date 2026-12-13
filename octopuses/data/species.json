@@ -1,7 +1,7 @@
 {
  "animal": "octopuses",
  "title": "Octopuses (order Octopoda)",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "sources": {
   "checklist": "GBIF Backbone Taxonomy, taxon 459 (https://www.gbif.org/species/459)",
   "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
@@ -13,7 +13,7 @@
    }
   }
  },
- "count": 377,
+ "count": 376,
  "species": [
   {
    "id": "Haliphron_atlanticus",
@@ -36,6 +36,7 @@
     "ncbi": "168648",
     "eol": "586157"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Alloposus hardyi",
     "Alloposus mollis",
@@ -101,6 +102,7 @@
     "ncbi": "168639",
     "eol": "590950"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "bg": "телескопичен октопод",
@@ -142,6 +144,7 @@
     "ncbi": null,
     "eol": "1262509"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -175,6 +178,7 @@
     "ncbi": null,
     "eol": "486390"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledonella massyae"
    ],
@@ -210,6 +214,7 @@
     "ncbi": "61709",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Bolitaena microcotyla",
     "Bolitaena microtyla",
@@ -252,6 +257,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledonella sheardi"
    ],
@@ -287,6 +293,7 @@
     "ncbi": "61718",
     "eol": "492775"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledonella diaphana"
    ],
@@ -326,6 +333,7 @@
     "ncbi": "168649",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledonella heathi"
    ],
@@ -361,6 +369,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -394,6 +403,7 @@
     "ncbi": null,
     "eol": "474739"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledonella alberti"
    ],
@@ -429,6 +439,7 @@
     "ncbi": "61754",
     "eol": "492734"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Vitreledonella ingeborgae",
     "Vitreledonella translucida"
@@ -468,6 +479,7 @@
     "ncbi": "294695",
     "eol": "492812"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Argonauta argo agglutinans",
     "Argonauta argo americana",
@@ -513,7 +525,6 @@
     "nb": "Papirbåt",
     "pl": "Żeglarek argo",
     "pt": "Argonauta",
-    "sr": "Argonaut argo",
     "tr": "Argonot",
     "zh": "扁船蛸",
     "zh-tw": "船蛸"
@@ -549,6 +560,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -582,6 +594,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -615,6 +628,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -648,6 +662,7 @@
     "ncbi": "2052491",
     "eol": "401012"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Argonauta boettgeri",
     "Argonauta crassicosta",
@@ -664,12 +679,9 @@
     "Ocythoe cranchii"
    ],
    "names": {
-    "ceb": "Argonauta böttgeri",
     "en": "winged argonaut",
     "ja": "タコブネ",
     "ko": "집낙지",
-    "sv": "Argonauta böttgeri",
-    "war": "Argonauta böttgeri",
     "zh": "闊船蛸",
     "zh-tw": "闊船蛸"
    },
@@ -687,7 +699,7 @@
    "id": "Argonauta_nodosus",
    "scientificName": "Argonauta nodosus",
    "authority": "(Lightfoot) , 1786",
-   "en": "Argonauta nodosa",
+   "en": "knobby argonaut",
    "taxonomy": {
     "order": "Octopoda",
     "family": "Argonautidae",
@@ -704,6 +716,7 @@
     "ncbi": "61687",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Argonauta bibula",
     "Argonauta gondola",
@@ -720,41 +733,8 @@
     "Ocythoe raricyathus"
    ],
    "names": {
-    "an": "Argonauta nodosa",
     "ar": "عنقريط ذو عقد",
-    "ast": "Argonauta nodosa",
-    "bg": "Argonauta nodosa",
-    "ca": "Argonauta nodosa",
-    "ceb": "Argonauta nodosa",
-    "de": "Argonauta nodosa",
-    "en": "Argonauta nodosa",
-    "eo": "Argonauta nodosa",
-    "es": "Argonauta nodosa",
-    "eu": "Argonauta nodosa",
-    "ext": "Argonauta nodosa",
-    "fi": "Argonauta nodosa",
-    "fr": "Argonauta nodosa",
-    "ga": "Argonauta nodosa",
-    "gl": "Argonauta nodosa",
-    "ia": "Argonauta nodosa",
-    "ie": "Argonauta nodosa",
-    "io": "Argonauta nodosa",
-    "it": "Argonauta nodosa",
-    "la": "Argonauta nodosa",
-    "mul": "Argonauta nodosa",
-    "nl": "Argonauta nodosa",
-    "oc": "Argonauta nodosa",
-    "pl": "Argonauta nodosa",
-    "pt": "Argonauta nodosa",
-    "pt-br": "Argonauta nodosa",
-    "ro": "Argonauta nodosa",
-    "ru": "Argonauta nodosa",
-    "sq": "Argonauta nodosa",
-    "sv": "Argonauta nodosa",
-    "uk": "Argonauta nodosa",
-    "vi": "Argonauta nodosa",
-    "vo": "Argonauta nodosa",
-    "war": "Argonauta nodosa"
+    "en": "knobby argonaut"
    },
    "appearance": {
     "massG": null,
@@ -787,6 +767,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Argonauta conradi",
     "Argonauta cornutus",
@@ -797,39 +778,6 @@
     "en": "rough-keeled argonaut",
     "zh": "諾氏船蛸"
    },
-   "appearance": {
-    "massG": null,
-    "lengthCm": null,
-    "colors": null
-   },
-   "sources": [],
-   "looksNote": null,
-   "noteSource": null,
-   "sticker": null
-  },
-  {
-   "id": "Argonauta_spec",
-   "scientificName": "Argonauta spec",
-   "authority": "Linnæus, 1758",
-   "en": null,
-   "taxonomy": {
-    "order": "Octopoda",
-    "family": "Argonautidae",
-    "genus": "Argonauta"
-   },
-   "iucnStatus": null,
-   "extinctionStatus": null,
-   "ids": {
-    "gbif": 9671230,
-    "wikidata": null,
-    "inaturalist": null,
-    "iucn": null,
-    "amphibiaweb": null,
-    "ncbi": null,
-    "eol": null
-   },
-   "synonyms": [],
-   "names": {},
    "appearance": {
     "massG": null,
     "lengthCm": null,
@@ -861,6 +809,7 @@
     "ncbi": "85595",
     "eol": "492845"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Bathypolypus faeroensis",
     "Bathypolypus groenlandicus",
@@ -911,6 +860,7 @@
     "ncbi": "638792",
     "eol": "492279"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Bathypolypus lentus",
     "Bathypolypus proschi",
@@ -956,6 +906,7 @@
     "ncbi": "2883979",
     "eol": "486892"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus ergasticus",
     "Benthoctopus lothei",
@@ -1000,6 +951,7 @@
     "ncbi": "638793",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Bathypelagic Octopus"
@@ -1035,6 +987,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -1068,6 +1021,7 @@
     "ncbi": "102865",
     "eol": "595478"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus sponsalis"
    ],
@@ -1108,6 +1062,7 @@
     "ncbi": "168640",
     "eol": "591156"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Bathypolypus grimpei",
     "Octopus valdiviae",
@@ -1151,6 +1106,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "強壯深海章魚",
@@ -1187,6 +1143,7 @@
     "ncbi": null,
     "eol": "491498"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Grimpoteuthis antarctica"
    ],
@@ -1222,6 +1179,7 @@
     "ncbi": "202433",
     "eol": "3020665"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis glacialis",
     "Grimpoteuthis glacialis"
@@ -1261,6 +1219,7 @@
     "ncbi": "167153",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Four-blotched Umbrella Octopus",
@@ -1297,6 +1256,7 @@
     "ncbi": "2750022",
     "eol": "398161"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Grimpoteuthis mawsoni",
     "Stauroteuthis mawsoni"
@@ -1335,6 +1295,7 @@
     "ncbi": "202430",
     "eol": "492784"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis mulleri",
     "Sciadephorus muelleri"
@@ -1376,6 +1337,7 @@
     "ncbi": "2932262",
     "eol": "591147"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis magna"
    ],
@@ -1413,6 +1375,7 @@
     "ncbi": "61702",
     "eol": "591430"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "bg": "сляп октопод",
@@ -1450,6 +1413,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -1483,6 +1447,7 @@
     "ncbi": null,
     "eol": "491917"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Tropical Octopus",
@@ -1521,6 +1486,7 @@
     "ncbi": "102876",
     "eol": "492409"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledon genei",
     "Eledona aldrovandi",
@@ -1584,6 +1550,7 @@
     "ncbi": null,
     "eol": "591396"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "拙爱尔斗蛸",
@@ -1621,6 +1588,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus leucoderma"
    ],
@@ -1656,6 +1624,7 @@
     "ncbi": "102877",
     "eol": "488375"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Combed Octopus",
@@ -1694,6 +1663,7 @@
     "ncbi": "6641",
     "eol": "491494"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledona moschata",
     "Eledone microsicya",
@@ -1747,6 +1717,7 @@
     "ncbi": "102878",
     "eol": "491495"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Spongetip Octopus",
@@ -1785,6 +1756,7 @@
     "ncbi": "158835",
     "eol": "488376"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Aphrodoctopus carlgreni",
     "Aphrodoctopus nigra",
@@ -1834,6 +1806,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "North Pacific Bigeye Octopus"
@@ -1869,6 +1842,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Chestnut Octopus"
@@ -1904,6 +1878,7 @@
     "ncbi": "267067",
     "eol": "486386"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Enteroctopus dofleini apollyon",
     "Enteroctopus dofleini dofleini",
@@ -1983,6 +1958,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus madokai",
     "Polypus tenuicurris"
@@ -2019,6 +1995,7 @@
     "ncbi": "102870",
     "eol": "488447"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus magnificus"
    ],
@@ -2060,6 +2037,7 @@
     "ncbi": "653772",
     "eol": "591405"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Enteroctopus juttingi",
     "Octopus megalocyathus",
@@ -2067,11 +2045,8 @@
     "Polypus brucei"
    ],
    "names": {
-    "ceb": "Enteroctopus membranaceus",
     "en": "Red Octopus",
     "fa": "هشتپای سرخ جنوبی",
-    "sv": "Enteroctopus membranaceus",
-    "war": "Enteroctopus membranaceus",
     "zh": "红色肠腕蛸",
     "zh-cn": "红色肠腕蛸",
     "zh-hans": "红色肠腕蛸"
@@ -2107,6 +2082,7 @@
     "ncbi": "2718169",
     "eol": "4776192"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Paroctopus zealandicus"
    ],
@@ -2148,6 +2124,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus abruptus",
     "Polypus abruptus"
@@ -2188,6 +2165,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -2221,6 +2199,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus berryi"
    ],
@@ -2261,6 +2240,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -2294,6 +2274,7 @@
     "ncbi": null,
     "eol": "488437"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus canthylus"
    ],
@@ -2333,6 +2314,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus clyderoperi"
    ],
@@ -2372,6 +2354,7 @@
     "ncbi": "1580132",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus eicomar"
    ],
@@ -2407,6 +2390,7 @@
     "ncbi": "408742",
     "eol": "591279"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus eureka",
     "Benthoctopus magellanicus",
@@ -2448,6 +2432,7 @@
     "ncbi": null,
     "eol": "591159"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus fuscus"
    ],
@@ -2487,6 +2472,7 @@
     "ncbi": null,
     "eol": "489669"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus hokkaidensis",
     "Polypus glaber",
@@ -2528,6 +2514,7 @@
     "ncbi": "2883983",
     "eol": "492278"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus januarii",
     "Benthoctopus normani",
@@ -2572,6 +2559,7 @@
     "ncbi": "408749",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus johnsonianus"
    ],
@@ -2607,6 +2595,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus karubar"
    ],
@@ -2647,6 +2636,7 @@
     "ncbi": "2201794",
     "eol": "46986186"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus leioderma",
     "Octopus leioderma",
@@ -2690,6 +2680,7 @@
     "ncbi": "408752",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus levis",
     "Octopus levis",
@@ -2731,6 +2722,7 @@
     "ncbi": "1353015",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus longibrachus"
    ],
@@ -2766,6 +2758,7 @@
     "ncbi": null,
     "eol": "590637"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus oregonae"
    ],
@@ -2805,6 +2798,7 @@
     "ncbi": "647929",
     "eol": "488440"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus oregonensis"
    ],
@@ -2844,6 +2838,7 @@
     "ncbi": null,
     "eol": "581015"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus profundorum"
    ],
@@ -2884,6 +2879,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Atlantoctopus pseudonymus",
     "Benthoctopus pseudonymus"
@@ -2924,6 +2920,7 @@
     "ncbi": "632851",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus rigbyae"
    ],
@@ -2963,6 +2960,7 @@
     "ncbi": null,
     "eol": "488442"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus robustus"
    ],
@@ -3002,6 +3000,7 @@
     "ncbi": null,
     "eol": "591356"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus sibiricus"
    ],
@@ -3042,6 +3041,7 @@
     "ncbi": "2718170",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus tangaroa"
    ],
@@ -3081,6 +3081,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus tegginmathae"
    ],
@@ -3120,6 +3121,7 @@
     "ncbi": "632852",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus thielei"
    ],
@@ -3159,6 +3161,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus violescens"
    ],
@@ -3194,6 +3197,7 @@
     "ncbi": "211837",
     "eol": "592777"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Benthoctopus macrophallus",
     "Benthoctopus yaquinae",
@@ -3235,6 +3239,7 @@
     "ncbi": "654507",
     "eol": "399178"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Bathypolypus salebrosus",
     "Octopus salebrosus",
@@ -3277,6 +3282,7 @@
     "ncbi": "647931",
     "eol": "3100246"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Muusoctopus hydrothermalis"
    ],
@@ -3317,6 +3323,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -3350,6 +3357,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Moschites adelieana",
     "Pareledone adelieana",
@@ -3391,6 +3399,7 @@
     "ncbi": "478566",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "皮尔氏艾爱尔斗蛸",
@@ -3428,6 +3437,7 @@
     "ncbi": "428835",
     "eol": "581012"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Graneledone polymorpha",
     "Graneledone polymorpha affinis",
@@ -3472,6 +3482,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Purplish Octopus",
@@ -3508,6 +3519,7 @@
     "ncbi": null,
     "eol": "591465"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Moschites albida"
    ],
@@ -3547,6 +3559,7 @@
     "ncbi": "478569",
     "eol": "399245"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Moschites rotunda",
     "Thaumeledone rotunda"
@@ -3588,6 +3601,7 @@
     "ncbi": "164542",
     "eol": "488348"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Antarctic Papillose Octopus",
@@ -3626,6 +3640,7 @@
     "ncbi": "168643",
     "eol": "581018"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Deep-sea Octopus",
@@ -3665,6 +3680,7 @@
     "ncbi": "2563743",
     "eol": "491812"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Moschites challengeri"
    ],
@@ -3704,6 +3720,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "冈氏谷蛸",
@@ -3741,6 +3758,7 @@
     "ncbi": "2718172",
     "eol": "13831056"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Graneledone taniwha kubodera"
    ],
@@ -3776,6 +3794,7 @@
     "ncbi": null,
     "eol": "488346"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "大谷蛸",
@@ -3813,6 +3832,7 @@
     "ncbi": "211846",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -3846,6 +3866,7 @@
     "ncbi": "158842",
     "eol": "13831055"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Graneledone taniwha taniwha"
    ],
@@ -3886,6 +3907,7 @@
     "ncbi": "61714",
     "eol": "492407"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledone verrucosa",
     "Graneledone verrucosa media",
@@ -3931,6 +3953,7 @@
     "ncbi": null,
     "eol": "3099977"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "火地岛谷蛸",
@@ -3968,6 +3991,7 @@
     "ncbi": "428836",
     "eol": "594184"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Graneledone setebos",
     "Megaleledone senoi",
@@ -4011,6 +4035,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Sickle-tooth Pygmy Octopus"
@@ -4046,6 +4071,7 @@
     "ncbi": "428838",
     "eol": "3088871"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "等突近爱尔斗蛸",
@@ -4083,6 +4109,7 @@
     "ncbi": "428839",
     "eol": "3088872"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "白斑近爱尔斗蛸",
@@ -4120,6 +4147,7 @@
     "ncbi": "428837",
     "eol": "3088873"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "曙光近爱尔斗蛸",
@@ -4157,6 +4185,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Moschites aurorae"
    ],
@@ -4192,6 +4221,7 @@
     "ncbi": "158844",
     "eol": "591636"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledone charcoti"
    ],
@@ -4233,6 +4263,7 @@
     "ncbi": "428842",
     "eol": "3088875"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "角突近爱尔斗蛸",
@@ -4270,6 +4301,7 @@
     "ncbi": "428840",
     "eol": "3088882"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -4303,6 +4335,7 @@
     "ncbi": null,
     "eol": "491496"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "法马近爱尔斗蛸",
@@ -4340,6 +4373,7 @@
     "ncbi": null,
     "eol": "591466"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Moschites antarcticus",
     "Moschites harrissoni",
@@ -4381,6 +4415,7 @@
     "ncbi": "428844",
     "eol": "3088878"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "全色近爱尔斗蛸",
@@ -4418,6 +4453,7 @@
     "ncbi": "672933",
     "eol": "591353"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "帕氏近爱尔斗蛸",
@@ -4455,6 +4491,7 @@
     "ncbi": "428843",
     "eol": "3088880"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "塞帕近爱尔斗蛸",
@@ -4492,6 +4529,7 @@
     "ncbi": "428841",
     "eol": "3088881"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "次近爱尔斗蛸",
@@ -4529,6 +4567,7 @@
     "ncbi": "164545",
     "eol": "591639"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledone turqueti"
    ],
@@ -4569,6 +4608,7 @@
     "ncbi": "944982",
     "eol": "15532516"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "White Octopus"
@@ -4604,6 +4644,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "spiny-horn octopus"
@@ -4639,6 +4680,7 @@
     "ncbi": "478567",
     "eol": "592796"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Eledone brevis",
     "Eledone rotunda"
@@ -4675,6 +4717,7 @@
     "ncbi": "164548",
     "eol": "490515"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Gunter's Octopus",
@@ -4713,6 +4756,7 @@
     "ncbi": null,
     "eol": "3100015"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "马氏奇爱尔斗蛸",
@@ -4750,6 +4794,7 @@
     "ncbi": "478568",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -4783,6 +4828,7 @@
     "ncbi": "2563745",
     "eol": "3100016"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "蔡氏奇爱尔斗蛸",
@@ -4820,6 +4866,7 @@
     "ncbi": "478571",
     "eol": "469700"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Velodona togata capensis"
    ],
@@ -4861,6 +4908,7 @@
     "ncbi": null,
     "eol": "591304"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Charrua Octopus"
@@ -4896,6 +4944,7 @@
     "ncbi": "515832",
     "eol": "486377"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus abaculus"
    ],
@@ -4936,6 +4985,7 @@
     "ncbi": "515833",
     "eol": "491786"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus aculeatus",
     "Octopus harmandi"
@@ -4980,6 +5030,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus capricornicus"
    ],
@@ -5019,6 +5070,7 @@
     "ncbi": "2717852",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus guangdongensis"
    ],
@@ -5058,6 +5110,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus fimbriatus",
     "Octopus horridus"
@@ -5099,6 +5152,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus tenebricus"
    ],
@@ -5138,6 +5192,7 @@
     "ncbi": null,
     "eol": "491701"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus tonganus"
    ],
@@ -5177,6 +5232,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -5210,6 +5266,7 @@
     "ncbi": "264553",
     "eol": "581021"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Stringarm Octopus",
@@ -5248,6 +5305,7 @@
     "ncbi": "515815",
     "eol": "593204"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus aegina",
     "Octopus dollfusi",
@@ -5294,6 +5352,7 @@
     "ncbi": "703444",
     "eol": "3100028"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Short-armed Sand Octopus",
@@ -5332,6 +5391,7 @@
     "ncbi": "2447850",
     "eol": "492286"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus burryi",
     "Octopus vincenti"
@@ -5373,6 +5433,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus carolinensis"
    ],
@@ -5413,6 +5474,7 @@
     "ncbi": "264564",
     "eol": "491114"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus exannulatus"
    ],
@@ -5456,6 +5518,7 @@
     "ncbi": "515817",
     "eol": "488226"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Amphioctopus areolatus",
     "Octopus areolatus",
@@ -5509,6 +5572,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus granulatus"
    ],
@@ -5548,6 +5612,7 @@
     "ncbi": "158801",
     "eol": "595249"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus kagoshimensis"
    ],
@@ -5589,6 +5654,7 @@
     "ncbi": "505397",
     "eol": "591422"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus marginatus",
     "Octopus striolatus"
@@ -5639,6 +5705,7 @@
     "ncbi": "1792596",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus membranaceus"
    ],
@@ -5680,6 +5747,7 @@
     "ncbi": "102872",
     "eol": "491111"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus mototi"
    ],
@@ -5721,6 +5789,7 @@
     "ncbi": "2652711",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus neglectus"
    ],
@@ -5761,6 +5830,7 @@
     "ncbi": "515819",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus ovulum",
     "Polypus ovulum"
@@ -5803,6 +5873,7 @@
     "ncbi": null,
     "eol": "595474"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus polyzenia"
    ],
@@ -5843,6 +5914,7 @@
     "ncbi": "1792597",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus rex"
    ],
@@ -5884,6 +5956,7 @@
     "ncbi": null,
     "eol": "588423"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus robsoni"
    ],
@@ -5923,6 +5996,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus siamensis"
    ],
@@ -5964,6 +6038,7 @@
     "ncbi": null,
     "eol": "590563"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus varunae"
    ],
@@ -6003,6 +6078,7 @@
     "ncbi": "264559",
     "eol": "18655957"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus alphaeus",
     "Octopus alpheus"
@@ -6043,6 +6119,7 @@
     "ncbi": "515820",
     "eol": "581019"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus aspilosomatis"
    ],
@@ -6083,6 +6160,7 @@
     "ncbi": "264562",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus bunurong"
    ],
@@ -6123,6 +6201,7 @@
     "ncbi": "264563",
     "eol": "491441"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus dierythraeus"
    ],
@@ -6162,6 +6241,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Octopus bermudensis",
     "Octopus chromatus",
@@ -6201,6 +6281,7 @@
     "ncbi": "264565",
     "eol": "491113"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus graptus"
    ],
@@ -6240,6 +6321,7 @@
     "ncbi": null,
     "eol": "398556"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus cuvieri",
     "Octopus lechenaultii",
@@ -6281,6 +6363,7 @@
     "ncbi": "102869",
     "eol": "488801"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus luteus",
     "Polypus luteus"
@@ -6326,6 +6409,7 @@
     "ncbi": "257541",
     "eol": "492285"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus alderii",
     "Octopus didynamus",
@@ -6375,6 +6459,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -6408,6 +6493,7 @@
     "ncbi": null,
     "eol": "486378"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus nocturnus"
    ],
@@ -6447,6 +6533,7 @@
     "ncbi": "515821",
     "eol": "593212"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Callistoctopus arakawai",
     "Octopus ornatus"
@@ -6490,6 +6577,7 @@
     "ncbi": "2516896",
     "eol": "399012"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus rapanui"
    ],
@@ -6529,6 +6617,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -6562,6 +6651,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -6595,6 +6685,7 @@
     "ncbi": "1002736",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "White-spotted pouched octopus"
@@ -6630,6 +6721,7 @@
     "ncbi": "102880",
     "eol": "465636"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cistopus bursarius",
     "Octopus indicus"
@@ -6674,6 +6766,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -6707,6 +6800,7 @@
     "ncbi": "995026",
     "eol": "19650975"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Taiwan pouched octopus",
@@ -6746,6 +6840,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Berrya annae"
    ],
@@ -6781,6 +6876,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -6814,6 +6910,7 @@
     "ncbi": null,
     "eol": "488344"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Crescent Octopus",
@@ -6852,6 +6949,7 @@
     "ncbi": null,
     "eol": "394228"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "map octopus",
@@ -6890,6 +6988,7 @@
     "ncbi": null,
     "eol": "488187"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Tremoctopus scalenus"
    ],
@@ -6929,6 +7028,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Sharkclub Octopus",
@@ -6967,6 +7067,7 @@
     "ncbi": "264555",
     "eol": "488194"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Velvet Octopus",
@@ -7005,6 +7106,7 @@
     "ncbi": "264556",
     "eol": "581023"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus fasciatus",
     "Octopus pictus fasciata",
@@ -7016,7 +7118,6 @@
     "azb": "هاپالوچلانا فاسکیاتا",
     "cs": "chobotnice pruhovaná",
     "en": "Blue-lined octopus",
-    "it": "Hapalochaena fasciata",
     "ko": "파란선문어",
     "vi": "Bạch tuộc viền xanh",
     "zh": "藍紋章魚",
@@ -7055,6 +7156,7 @@
     "ncbi": "102866",
     "eol": "491995"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus lunulatus"
    ],
@@ -7113,6 +7215,7 @@
     "ncbi": "61716",
     "eol": "591395"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus maculosus",
     "Octopus pictus"
@@ -7124,12 +7227,10 @@
     "cs": "chobotnice skvrnitá",
     "da": "Blåringet blæksprutte",
     "en": "Southern blue-ringed octopus",
-    "es": "Hapalochaena maculosa",
     "fi": "sinitäplätursas",
     "fr": "Pieuvre aux anneaux bleus",
     "he": "תמנון כחול-טבעות דרומי",
     "id": "Gurita cincin biru selatan",
-    "it": "Hapalochaena maculosa",
     "lt": "Mėlynžiedis aštuonkojis",
     "pt": "Polvo-de-anéis-azuis",
     "th": "หมึกสายวงน้ำเงินใต้",
@@ -7178,6 +7279,7 @@
     "ncbi": null,
     "eol": "592681"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus nierstraszi",
     "Octopus nierstrazi"
@@ -7221,6 +7323,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -7254,6 +7357,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Zippy’s octopus"
@@ -7289,6 +7393,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -7322,6 +7427,7 @@
     "ncbi": null,
     "eol": "399201"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus winckworthi"
    ],
@@ -7362,6 +7468,7 @@
     "ncbi": "944980",
     "eol": "491696"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus communis",
     "Octopus flindersi",
@@ -7405,6 +7512,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -7421,7 +7529,7 @@
    "id": "Macrotritopus_defilippi",
    "scientificName": "Macrotritopus defilippi",
    "authority": "(Vérany, 1851)",
-   "en": "Longarm Octopus",
+   "en": "lilliput longarm octopus",
    "taxonomy": {
     "order": "Octopoda",
     "family": "Octopodidae",
@@ -7438,6 +7546,7 @@
     "ncbi": "2447876",
     "eol": "492847"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Macrotritopus dana",
     "Macrotritopus kempi",
@@ -7447,7 +7556,7 @@
     "Octopus kempi"
    ],
    "names": {
-    "en": "Longarm Octopus",
+    "en": "lilliput longarm octopus",
     "ja": "アトランティック・ロングアーム・オクトパス",
     "zh": "大西洋长腕蛸",
     "zh-cn": "大西洋长腕蛸",
@@ -7484,6 +7593,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [
     "Octopus equivocus",
     "Octopus gracilis"
@@ -7520,6 +7630,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus scorpio",
     "Polypus scorpio"
@@ -7556,6 +7667,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus alatus"
    ],
@@ -7595,6 +7707,7 @@
     "ncbi": "2594314",
     "eol": "491119"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Snakearm Octopus",
@@ -7633,6 +7746,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus bakerii",
     "Octopus eudora",
@@ -7670,6 +7784,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -7703,6 +7818,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ru": "Октопус аранеоидес",
@@ -7741,6 +7857,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus arborescens"
    ],
@@ -7780,6 +7897,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -7813,6 +7931,7 @@
     "ncbi": "264560",
     "eol": "591393"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Robsonella australis"
    ],
@@ -7853,6 +7972,7 @@
     "ncbi": null,
     "eol": "592759"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "巴氏蛸",
@@ -7890,6 +8010,7 @@
     "ncbi": null,
     "eol": "4776088"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "东蛸"
@@ -7925,6 +8046,7 @@
     "ncbi": "264561",
     "eol": "591173"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Southern Keeled Octopus",
@@ -7946,7 +8068,7 @@
    "id": "Octopus_bimaculatus",
    "scientificName": "Octopus bimaculatus",
    "authority": "A.E.Verrill, 1883",
-   "en": "two-spotted octopus",
+   "en": "California two-spot octopus",
    "taxonomy": {
     "order": "Octopoda",
     "family": "Octopodidae",
@@ -7963,9 +8085,10 @@
     "ncbi": "37652",
     "eol": "492291"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
-    "en": "two-spotted octopus",
+    "en": "California two-spot octopus",
     "zh": "双斑蛸",
     "zh-cn": "双斑蛸",
     "zh-hans": "双斑蛸"
@@ -8001,6 +8124,7 @@
     "ncbi": "37653",
     "eol": "492290"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "California two-spot octopus",
@@ -8041,6 +8165,7 @@
     "ncbi": "158821",
     "eol": "588429"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Bock's Pygmy Octopus",
@@ -8079,6 +8204,7 @@
     "ncbi": "1317735",
     "eol": "492284"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Caribbean reef octopus",
@@ -8120,6 +8246,7 @@
     "ncbi": null,
     "eol": "4776071"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Bulbtip Octopus"
@@ -8155,6 +8282,7 @@
     "ncbi": "37654",
     "eol": "492289"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus californicus"
    ],
@@ -8196,6 +8324,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8229,6 +8358,7 @@
     "ncbi": "1690670",
     "eol": "491693"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "lesser Pacific striped octopus",
@@ -8267,6 +8397,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8300,6 +8431,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8333,6 +8465,7 @@
     "ncbi": "294700",
     "eol": "591207"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Paroctopus conispadiceus",
     "Polypus conispadiceus"
@@ -8378,6 +8511,7 @@
     "ncbi": "34525",
     "eol": "593207"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Callistoctopus magnocellatus",
     "Octopus cyanea gracilis",
@@ -8431,6 +8565,7 @@
     "ncbi": null,
     "eol": "13065746"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8464,6 +8599,7 @@
     "ncbi": "2792785",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Western Rock Octopus"
@@ -8499,6 +8635,7 @@
     "ncbi": null,
     "eol": "593209"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "温蛸",
@@ -8536,6 +8673,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "丝蛸",
@@ -8573,6 +8711,7 @@
     "ncbi": "1690671",
     "eol": "400933"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Lilliput octopus",
@@ -8611,6 +8750,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus fujitai"
    ],
@@ -8650,6 +8790,7 @@
     "ncbi": null,
     "eol": "491694"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus gardineri"
    ],
@@ -8689,6 +8830,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "globe octopus",
@@ -8727,6 +8869,7 @@
     "ncbi": null,
     "eol": "4776114"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8760,6 +8903,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8793,6 +8937,7 @@
     "ncbi": null,
     "eol": "19650712"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Spaghetti Octopus"
@@ -8828,6 +8973,7 @@
     "ncbi": null,
     "eol": "488199"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus hattai"
    ],
@@ -8867,6 +9013,7 @@
     "ncbi": null,
     "eol": "18654791"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Hawaiian Octopus"
@@ -8902,6 +9049,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8935,6 +9083,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -8968,6 +9117,7 @@
     "ncbi": "441171",
     "eol": "46475914"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus megalops",
     "Octopus tenuicirrus",
@@ -9010,6 +9160,7 @@
     "ncbi": "1367629",
     "eol": "400931"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Hubbs' Octopus",
@@ -9048,6 +9199,7 @@
     "ncbi": null,
     "eol": "4776115"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9064,7 +9216,7 @@
    "id": "Octopus_hummelincki",
    "scientificName": "Octopus hummelincki",
    "authority": "Adam, 1936",
-   "en": "bumblebee two-spot octopus",
+   "en": "Caribbean two-spot octopus",
    "taxonomy": {
     "order": "Octopoda",
     "family": "Octopodidae",
@@ -9081,11 +9233,12 @@
     "ncbi": "1423835",
     "eol": "591394"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus filosus"
    ],
    "names": {
-    "en": "bumblebee two-spot octopus",
+    "en": "Caribbean two-spot octopus",
     "zh": "大黄蜂蛸",
     "zh-cn": "大黄蜂蛸",
     "zh-hans": "大黄蜂蛸"
@@ -9121,6 +9274,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9154,6 +9308,7 @@
     "ncbi": "515825",
     "eol": "12007206"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Large-eared Octopus"
@@ -9189,6 +9344,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9222,6 +9378,7 @@
     "ncbi": "1423836",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Brazil reef octopus",
@@ -9258,6 +9415,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9291,6 +9449,7 @@
     "ncbi": "1917152",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9324,6 +9483,7 @@
     "ncbi": "256139",
     "eol": "492283"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Paraoctopus joubini"
    ],
@@ -9364,6 +9524,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Kaharoa Octopus",
@@ -9402,6 +9563,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9435,6 +9597,7 @@
     "ncbi": "243731",
     "eol": "591172"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "southern sand octopus",
@@ -9473,6 +9636,7 @@
     "ncbi": "441172",
     "eol": "3099739"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Friendly Octopus"
@@ -9508,6 +9672,7 @@
     "ncbi": "515823",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus longispadiceus"
    ],
@@ -9549,6 +9714,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus pustulosus"
    ],
@@ -9584,6 +9750,7 @@
     "ncbi": null,
     "eol": "4776116"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9617,6 +9784,7 @@
     "ncbi": "623738",
     "eol": "492848"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Mexican four-eyed octopus",
@@ -9655,6 +9823,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9688,6 +9857,7 @@
     "ncbi": null,
     "eol": "591409"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "微酞蛸",
@@ -9725,6 +9895,7 @@
     "ncbi": "2594315",
     "eol": "492852"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "California Lilliput Octopus",
@@ -9763,6 +9934,7 @@
     "ncbi": null,
     "eol": "4776075"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Pygmy Keeled Octopus"
@@ -9798,6 +9970,7 @@
     "ncbi": "83531",
     "eol": "593211"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Northern Octopus",
@@ -9836,6 +10009,7 @@
     "ncbi": "515824",
     "eol": "46475916"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus minor minor",
     "Octopus minor pardalis",
@@ -9887,6 +10061,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9920,6 +10095,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -9953,6 +10129,7 @@
     "ncbi": null,
     "eol": "594185"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "残蛸",
@@ -9990,6 +10167,7 @@
     "ncbi": "995027",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "南海蛸",
@@ -10027,6 +10205,7 @@
     "ncbi": null,
     "eol": "491912"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Nanny Octopus",
@@ -10065,6 +10244,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "白蛸",
@@ -10102,6 +10282,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Ascension Octopus",
@@ -10140,6 +10321,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus ochotensis"
    ],
@@ -10163,7 +10345,7 @@
    "id": "Octopus_oculifer",
    "scientificName": "Octopus oculifer",
    "authority": "(Hoyle, 1904)",
-   "en": "Galapogos octopus",
+   "en": "reef octopus",
    "taxonomy": {
     "order": "Octopoda",
     "family": "Octopodidae",
@@ -10180,12 +10362,13 @@
     "ncbi": "264571",
     "eol": "491695"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus roosevelti",
     "Polypus oculifer"
    ],
    "names": {
-    "en": "Galapogos octopus",
+    "en": "reef octopus",
     "zh": "加拉帕戈斯蛸",
     "zh-cn": "加拉帕戈斯蛸",
     "zh-hans": "加拉帕戈斯蛸"
@@ -10221,6 +10404,7 @@
     "ncbi": "515822",
     "eol": "591477"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus oliveri"
    ],
@@ -10261,6 +10445,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -10294,6 +10479,7 @@
     "ncbi": "1233486",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus oshimai"
    ],
@@ -10336,6 +10522,7 @@
     "ncbi": "102874",
     "eol": "491716"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus boscii pallida"
    ],
@@ -10376,6 +10563,7 @@
     "ncbi": "294694",
     "eol": "590551"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus parvus"
    ],
@@ -10416,6 +10604,7 @@
     "ncbi": null,
     "eol": "492851"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "青灰蛸",
@@ -10453,6 +10642,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -10486,6 +10676,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "普拉氏蛸",
@@ -10523,6 +10714,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus pricei"
    ],
@@ -10562,6 +10754,7 @@
     "ncbi": null,
     "eol": "400000"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "朴米蛸",
@@ -10599,6 +10792,7 @@
     "ncbi": null,
     "eol": "4776074"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "皮卢姆蛸",
@@ -10636,6 +10830,7 @@
     "ncbi": "37655",
     "eol": "492281"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ar": "أخطبوط شرق المحيط الهادئ الأحمر",
@@ -10678,6 +10873,7 @@
     "ncbi": "106396",
     "eol": "488477"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus saluzzii"
    ],
@@ -10716,6 +10912,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus rugosus sanctaehelenae"
    ],
@@ -10756,6 +10953,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -10789,6 +10987,7 @@
     "ncbi": "294698",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "佐崎氏蛸",
@@ -10826,6 +11025,7 @@
     "ncbi": null,
     "eol": "488345"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "moon octopus"
@@ -10861,6 +11061,7 @@
     "ncbi": "2607531",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Madako",
@@ -10900,6 +11101,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus spinosus"
    ],
@@ -10939,6 +11141,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -10972,6 +11175,7 @@
     "ncbi": null,
     "eol": "491994"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus duplex",
     "Octopus westerniensis"
@@ -11013,6 +11217,7 @@
     "ncbi": "2480993",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11046,6 +11251,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11079,6 +11285,7 @@
     "ncbi": "2480994",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11112,6 +11319,7 @@
     "ncbi": "102875",
     "eol": "399285"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus lobensis"
    ],
@@ -11152,6 +11360,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11185,6 +11394,7 @@
     "ncbi": "61678",
     "eol": "491760"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus gibbsi"
    ],
@@ -11226,6 +11436,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus tsugarensis"
    ],
@@ -11265,6 +11476,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus validus"
    ],
@@ -11304,6 +11516,7 @@
     "ncbi": "158018",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus variabilis"
    ],
@@ -11344,6 +11557,7 @@
     "ncbi": "2594316",
     "eol": "492849"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "veiled octopus",
@@ -11382,6 +11596,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11415,6 +11630,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11448,6 +11664,7 @@
     "ncbi": null,
     "eol": "45409367"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "疣蛸",
@@ -11485,6 +11702,7 @@
     "ncbi": null,
     "eol": "491699"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "bighead octopus",
@@ -11523,6 +11741,7 @@
     "ncbi": "6645",
     "eol": "492280"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus albus",
     "Octopus americanus",
@@ -11639,6 +11858,7 @@
     "ncbi": null,
     "eol": "591174"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Club Pygmy Octopus",
@@ -11677,6 +11897,7 @@
     "ncbi": "158820",
     "eol": "488338"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus wolfi"
    ],
@@ -11718,6 +11939,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus yendoi"
    ],
@@ -11759,6 +11981,7 @@
     "ncbi": null,
     "eol": "592763"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Atlantic banded octopus",
@@ -11797,6 +12020,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11830,6 +12054,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": true,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -11863,6 +12088,7 @@
     "ncbi": "518744",
     "eol": "492846"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus digueti"
    ],
@@ -11903,6 +12129,7 @@
     "ncbi": "703445",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus mercatoris"
    ],
@@ -11943,6 +12170,7 @@
     "ncbi": "2563747",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus cordiformis"
    ],
@@ -11982,6 +12210,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Callistoctopus kermadecensis",
     "Octopus kermadecensis",
@@ -12024,6 +12253,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Sasakinella eurycephala"
    ],
@@ -12063,6 +12293,7 @@
     "ncbi": null,
     "eol": "490062"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Berrya hoylei",
     "Danoctopus hoylei",
@@ -12109,6 +12340,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Berrya keralensis",
     "Danoctopus keralensis"
@@ -12149,6 +12381,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Danoctopus schmidti"
    ],
@@ -12189,6 +12422,7 @@
     "ncbi": "2731759",
     "eol": "492408"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus cocco",
     "Octopus tetracirrhus",
@@ -12232,6 +12466,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -12265,6 +12500,7 @@
     "ncbi": "2563744",
     "eol": "488794"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus campbelli",
     "Polypus campbelli"
@@ -12289,7 +12525,7 @@
    "id": "Robsonella_fontaniana",
    "scientificName": "Robsonella fontaniana",
    "authority": "(d'Orbigny, 1835)",
-   "en": "Robsonella fontanianus",
+   "en": null,
    "taxonomy": {
     "order": "Octopoda",
     "family": "Octopodidae",
@@ -12306,46 +12542,13 @@
     "ncbi": "1353013",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Joubinia fontaniana",
     "Octopus fontanianus",
     "Sepia octopus"
    ],
-   "names": {
-    "an": "Robsonella fontanianus",
-    "ast": "Robsonella fontanianus",
-    "bg": "Robsonella fontanianus",
-    "ca": "Robsonella fontanianus",
-    "ceb": "Robsonella fontanianus",
-    "de": "Robsonella fontanianus",
-    "en": "Robsonella fontanianus",
-    "eo": "Robsonella fontanianus",
-    "es": "Robsonella fontanianus",
-    "eu": "Robsonella fontanianus",
-    "ext": "Robsonella fontanianus",
-    "fi": "Robsonella fontanianus",
-    "fr": "Robsonella fontanianus",
-    "ga": "Robsonella fontanianus",
-    "gl": "Robsonella fontanianus",
-    "ia": "Robsonella fontanianus",
-    "ie": "Robsonella fontanianus",
-    "io": "Robsonella fontanianus",
-    "it": "Robsonella fontanianus",
-    "la": "Robsonella fontanianus",
-    "mul": "Robsonella fontanianus",
-    "nl": "Robsonella fontanianus",
-    "oc": "Robsonella fontanianus",
-    "pl": "Robsonella fontanianus",
-    "pt": "Robsonella fontanianus",
-    "pt-br": "Robsonella fontanianus",
-    "ro": "Robsonella fontanianus",
-    "ru": "Robsonella fontanianus",
-    "sq": "Robsonella fontanianus",
-    "uk": "Robsonella fontanianus",
-    "vi": "Robsonella fontanianus",
-    "vo": "Robsonella fontanianus",
-    "war": "Robsonella fontanianus"
-   },
+   "names": {},
    "appearance": {
     "massG": null,
     "lengthCm": null,
@@ -12377,6 +12580,7 @@
     "ncbi": "2718168",
     "eol": "591053"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus adamsi",
     "Octopus huttoni"
@@ -12418,6 +12622,7 @@
     "ncbi": "2718174",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus mernoo"
    ],
@@ -12458,6 +12663,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -12491,6 +12697,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Atlantic warty octopus"
@@ -12526,6 +12733,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "左腕章魚",
@@ -12562,6 +12770,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -12595,6 +12804,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -12628,6 +12838,7 @@
     "ncbi": null,
     "eol": "591476"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Scaeurgus unicirrhus patagiatus"
    ],
@@ -12667,6 +12878,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -12700,6 +12912,7 @@
     "ncbi": "83533",
     "eol": "492406"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Macrotritopus danae",
     "Octopus cocco",
@@ -12744,6 +12957,7 @@
     "ncbi": null,
     "eol": "490511"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -12777,6 +12991,7 @@
     "ncbi": null,
     "eol": "591276"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Polypus pricei"
    ],
@@ -12816,6 +13031,7 @@
     "ncbi": "703449",
     "eol": "3100227"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ar": "الأخطبوط المقلد",
@@ -12875,6 +13091,7 @@
     "ncbi": "703450",
     "eol": "10504007"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Wunderpus",
@@ -12897,7 +13114,7 @@
    "id": "Ocythoe_tuberculata",
    "scientificName": "Ocythoe tuberculata",
    "authority": "Rafinesque, 1814",
-   "en": "tuberculate pelagic octopus",
+   "en": "Football octopus",
    "taxonomy": {
     "order": "Octopoda",
     "family": "Ocythoidae",
@@ -12914,6 +13131,7 @@
     "ncbi": "283371",
     "eol": "492781"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Hectocotylus argonautae",
     "Octopus carenae",
@@ -12927,7 +13145,7 @@
     "Tremoctopus doderleini"
    ],
    "names": {
-    "en": "tuberculate pelagic octopus",
+    "en": "Football octopus",
     "fa": "هشتپای زگیلدار آبهای آزاد",
     "hr": "Mujača",
     "ja": "アミダコ",
@@ -12964,6 +13182,7 @@
     "ncbi": "2733012",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Short-armed Flapjack Octopod"
@@ -12999,6 +13218,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Red Jellyhead",
@@ -13035,6 +13255,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Angle-shelled Dumbo Octopus"
@@ -13070,6 +13291,7 @@
     "ncbi": null,
     "eol": "488438"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "半深海菸灰蛸"
@@ -13105,6 +13327,7 @@
     "ncbi": null,
     "eol": "3035006"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Boyle's Flapjack Octopod"
@@ -13140,6 +13363,7 @@
     "ncbi": null,
     "eol": "3035001"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "查氏菸灰蛸"
@@ -13175,6 +13399,7 @@
     "ncbi": null,
     "eol": "3035004"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "de": "Dumbokrake",
@@ -13212,6 +13437,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Green's Dumbo Octopus"
@@ -13247,6 +13473,7 @@
     "ncbi": null,
     "eol": "592791"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Stauroteuthis hippocrepium"
    ],
@@ -13284,6 +13511,7 @@
     "ncbi": "2810151",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Emperor dumbo"
@@ -13319,6 +13547,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Enigmatiteuthis innominata"
    ],
@@ -13357,6 +13586,7 @@
     "ncbi": null,
     "eol": "491715"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis meangensis"
    ],
@@ -13394,6 +13624,7 @@
     "ncbi": null,
     "eol": "398745"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirrhoteuthis megaptera",
     "Cirroctopus megaptera",
@@ -13434,6 +13665,7 @@
     "ncbi": null,
     "eol": "592792"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis pacifica",
     "Enigmatiteuthis pacifica"
@@ -13472,6 +13704,7 @@
     "ncbi": null,
     "eol": "488446"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroctopus plena",
     "Cirroteuthis plena"
@@ -13510,6 +13743,7 @@
     "ncbi": null,
     "eol": "488441"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "塔氏菸灰蛸"
@@ -13545,6 +13779,7 @@
     "ncbi": null,
     "eol": "591412"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis umbellata"
    ],
@@ -13582,6 +13817,7 @@
     "ncbi": null,
     "eol": "3035007"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Stauroteuthis wuelkeri"
    ],
@@ -13620,6 +13856,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Stauroteuthis wulkeri"
    ],
@@ -13655,6 +13892,7 @@
     "ncbi": "167155",
     "eol": "3100020"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Toothed Flapjack Octopod",
@@ -13691,6 +13929,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "水試盧氏蛸",
@@ -13727,6 +13966,7 @@
     "ncbi": null,
     "eol": "401011"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "面蛸"
@@ -13762,6 +14002,7 @@
     "ncbi": null,
     "eol": "3020675"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Grimpoteuthis albatrossi",
     "Stauroteuthis albatrossi"
@@ -13801,6 +14042,7 @@
     "ncbi": "2764710",
     "eol": "3099840"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -13834,6 +14076,7 @@
     "ncbi": "2750023",
     "eol": "3020676"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Grimpoteuthis bruuni"
    ],
@@ -13871,6 +14114,7 @@
     "ncbi": "167140",
     "eol": "492782"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "flapjack octopus",
@@ -13911,6 +14155,7 @@
     "ncbi": "644800",
     "eol": "3034998"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "卡呂普索面蛸"
@@ -13946,6 +14191,7 @@
     "ncbi": "2718384",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Roughy Umbrella Octopus",
@@ -13982,6 +14228,7 @@
     "ncbi": "294701",
     "eol": "592790"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Japanese pancake devilfishes",
@@ -14019,6 +14266,7 @@
     "ncbi": null,
     "eol": "18655517"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {},
    "appearance": {
@@ -14052,6 +14300,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "東沙面蛸",
@@ -14088,6 +14337,7 @@
     "ncbi": null,
     "eol": "590641"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "長面蛸"
@@ -14123,6 +14373,7 @@
     "ncbi": "2932263",
     "eol": "592752"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis caudani",
     "Cirroteuthis grimaldii",
@@ -14163,6 +14414,7 @@
     "ncbi": "202432",
     "eol": "7160820"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "哈氏面蛸"
@@ -14198,6 +14450,7 @@
     "ncbi": null,
     "eol": "594182"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "ja": "センベイダコ",
@@ -14238,6 +14491,7 @@
     "ncbi": "164543",
     "eol": "3034993"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Cirroteuthis massyae",
     "Cirroteuthopsis massyae",
@@ -14278,6 +14532,7 @@
     "ncbi": null,
     "eol": "399124"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "水母面蛸"
@@ -14313,6 +14568,7 @@
     "ncbi": "2718385",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Mero's Umbrella Octopus",
@@ -14349,6 +14605,7 @@
     "ncbi": null,
     "eol": "591317"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "泊瑟芬面蛸"
@@ -14384,6 +14641,7 @@
     "ncbi": null,
     "eol": "590562"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "菲氏面蛸"
@@ -14419,6 +14677,7 @@
     "ncbi": null,
     "eol": "393715"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "zh": "冥面蛸"
@@ -14454,6 +14713,7 @@
     "ncbi": null,
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Deep-water Umbrella Octopus",
@@ -14490,6 +14750,7 @@
     "ncbi": "202435",
     "eol": "490601"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Chunioteuthis gilchristi",
     "Cirroteuthis gilchristi"
@@ -14528,6 +14789,7 @@
     "ncbi": "61746",
     "eol": "493012"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Chunioteuthis ebersbachii"
    ],
@@ -14566,6 +14828,7 @@
     "ncbi": null,
     "eol": "590642"
    },
+   "gbifOnly": false,
    "synonyms": [],
    "names": {
     "en": "Gelatinous Blanket Octopus",
@@ -14602,6 +14865,7 @@
     "ncbi": "2517772",
     "eol": null
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus gracilis",
     "Tremoctopus violaceus gracialis",
@@ -14642,6 +14906,7 @@
     "ncbi": "2678267",
     "eol": "10306693"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Tremoctopus robsoni"
    ],
@@ -14679,6 +14944,7 @@
     "ncbi": "102883",
     "eol": "492783"
    },
+   "gbifOnly": false,
    "synonyms": [
     "Octopus atlanticus",
     "Octopus koellikeri",

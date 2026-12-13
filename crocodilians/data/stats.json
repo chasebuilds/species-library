@@ -1,0 +1,113 @@
+{
+ "species": 36,
+ "fossil_species_set_aside": 201,
+ "families": 3,
+ "genera": 9,
+ "gbif_only": 6,
+ "with_wikidata": 30,
+ "with_english_name": 28,
+ "with_inaturalist_id": 27,
+ "with_appearance_data": 0,
+ "with_looks_note": 0,
+ "appearance_fields_filled": {
+  "massG": 0,
+  "lengthCm": 0,
+  "colors": 0
+ },
+ "appearance_from": {},
+ "languages": 130,
+ "top_languages": [
+  [
+   "en",
+   28
+  ],
+  [
+   "he",
+   27
+  ],
+  [
+   "de",
+   26
+  ],
+  [
+   "nl",
+   26
+  ],
+  [
+   "zh",
+   25
+  ],
+  [
+   "ar",
+   24
+  ],
+  [
+   "arz",
+   24
+  ],
+  [
+   "az",
+   24
+  ],
+  [
+   "bg",
+   24
+  ],
+  [
+   "cs",
+   24
+  ],
+  [
+   "fa",
+   24
+  ],
+  [
+   "id",
+   24
+  ],
+  [
+   "nb",
+   24
+  ],
+  [
+   "nv",
+   24
+  ],
+  [
+   "pt",
+   24
+  ],
+  [
+   "hi",
+   24
+  ],
+  [
+   "br",
+   23
+  ],
+  [
+   "fi",
+   23
+  ],
+  [
+   "hu",
+   23
+  ],
+  [
+   "ja",
+   23
+  ]
+ ],
+ "iucn": {
+  "none": 13,
+  "LC": 12,
+  "CR": 7,
+  "VU": 3,
+  "EN": 1
+ },
+ "largest_families": {
+  "Crocodylidae": 25,
+  "Alligatoridae": 9,
+  "Gavialidae": 2
+ }
+}

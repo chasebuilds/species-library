@@ -160,5 +160,36 @@ class SvgTest(unittest.TestCase):
         self.assertNotEqual(render_svg.palette(rec("frogs", "Hylidae"))[0], render_svg.palette(rec("frogs", "Bufonidae"))[0])
 
 
+class EveryGroupIsWired(unittest.TestCase):
+    """A group added to build.ANIMALS must also have trait fields, a note template and a drawing."""
+
+    def test_each_group_has_fields_note_and_portrait(self):
+        import xml.dom.minidom
+        import build
+        for group in build.ANIMALS:
+            with self.subTest(group=group):
+                self.assertIn(group, traits.FIELDS)
+                self.assertIn(group, render_svg.GROUPS)
+                svg = render_svg.render(group, rec(group, "Testidae"))
+                xml.dom.minidom.parseString(svg)
+                self.assertLess(len(svg.encode("utf-8")), render_svg.MAX_BYTES)
+                self.assertIsNone(traits.looks_note(group, {}))
+
+    def test_groups_without_a_size_scale_state_numbers_only(self):
+        self.assertEqual(traits.looks_note("crocodilians", {"lengthCm": 420}), "Reported length 4.2 m.")
+
+    def test_english_name_is_the_one_sources_use_most(self):
+        import build
+        self.assertEqual(build.most_used(["Bastard Sea Turtle", "Olive Ridley", "olive ridley", "Pacific Ridley"]), "Olive Ridley")
+        self.assertEqual(build.most_used(["Pond Slider", "Slider"]), "Pond Slider")
+        self.assertIsNone(build.most_used([]))
+
+    def test_snake_families_get_the_legless_outline(self):
+        snake = render_svg.render("lizards-snakes", rec("lizards-snakes", "Elapidae"))
+        lizard = render_svg.render("lizards-snakes", rec("lizards-snakes", "Varanidae"))
+        self.assertIn("legless form", snake)
+        self.assertIn("four-legged form", lizard)
+
+
 if __name__ == "__main__":
     unittest.main()

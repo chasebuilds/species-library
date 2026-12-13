@@ -1,0 +1,127 @@
+{
+ "species": 12244,
+ "fossil_species_set_aside": 453,
+ "families": 73,
+ "genera": 1185,
+ "gbif_only": 560,
+ "with_wikidata": 11619,
+ "with_english_name": 10654,
+ "with_inaturalist_id": 10346,
+ "with_appearance_data": 182,
+ "with_looks_note": 182,
+ "appearance_fields_filled": {
+  "massG": 154,
+  "lengthCm": 178,
+  "colors": 6
+ },
+ "appearance_from": {
+  "wikidata": 182
+ },
+ "languages": 245,
+ "top_languages": [
+  [
+   "en",
+   10654
+  ],
+  [
+   "nv",
+   2435
+  ],
+  [
+   "zh",
+   1889
+  ],
+  [
+   "zh-cn",
+   1522
+  ],
+  [
+   "zh-tw",
+   1262
+  ],
+  [
+   "pnb",
+   1219
+  ],
+  [
+   "nl",
+   936
+  ],
+  [
+   "de",
+   818
+  ],
+  [
+   "arz",
+   814
+  ],
+  [
+   "zh-hans",
+   770
+  ],
+  [
+   "uk",
+   697
+  ],
+  [
+   "bg",
+   670
+  ],
+  [
+   "ar",
+   652
+  ],
+  [
+   "ru",
+   595
+  ],
+  [
+   "fa",
+   567
+  ],
+  [
+   "hi",
+   533
+  ],
+  [
+   "ja",
+   502
+  ],
+  [
+   "he",
+   460
+  ],
+  [
+   "ta",
+   444
+  ],
+  [
+   "cs",
+   371
+  ]
+ ],
+ "iucn": {
+  "LC": 6302,
+  "none": 2277,
+  "DD": 1460,
+  "EN": 738,
+  "VU": 556,
+  "NT": 533,
+  "CR": 346,
+  "EX": 24,
+  "NE": 6,
+  "EW": 2
+ },
+ "largest_families": {
+  "Colubridae": 2186,
+  "Scincidae": 1846,
+  "Gekkonidae": 1617,
+  "Agamidae": 655,
+  "Elapidae": 472,
+  "Dactyloidae": 447,
+  "Viperidae": 438,
+  "Lacertidae": 385,
+  "Liolaemidae": 345,
+  "Gymnophthalmidae": 293
+ }
+}

@@ -1,0 +1,4073 @@
+{
+ "animal": "salamanders",
+ "title": "Salamanders and newts (order Caudata)",
+ "built": "2026-12-13",
+ "sources": {
+  "checklist": "GBIF Backbone Taxonomy, taxon 953 (https://www.gbif.org/species/953)",
+  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
+  "appearance": {
+   "wikidata": {
+    "name": "Wikidata (properties P2067 mass, P2043 length, P462 colour)",
+    "license": "CC0 1.0",
+    "url": "https://www.wikidata.org/"
+   }
+  }
+ },
+ "count": 117,
+ "species": [
+  {
+   "id": "Apricosiren_ensomi",
+   "scientificName": "Apricosiren ensomi",
+   "authority": "Evans & McGowan, 2002",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Apricosiren"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8487016,
+    "wikidata": "Q20717034",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Egoria_malashichevi",
+   "scientificName": "Egoria malashichevi",
+   "authority": "Skutschas, Kolchanov, Krasnolutskii, Averianov, Schellhorn, Schultz & Martin, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Egoria"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11197836,
+    "wikidata": "Q97273050",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Galverpeton_ibericum",
+   "scientificName": "Galverpeton ibericum",
+   "authority": "Estes & Sanchíz, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Galverpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964824,
+    "wikidata": "Q20718112",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Heteroclitotriton_zitteli",
+   "scientificName": "Heteroclitotriton zitteli",
+   "authority": "De Stefano, 1903",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Heteroclitotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9291567,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Hylaeobatrachus_croyii",
+   "scientificName": "Hylaeobatrachus croyii",
+   "authority": "Dollo, 1884",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Hylaeobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8442120,
+    "wikidata": "Q20718436",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kulgeriherpeton_ultimus",
+   "scientificName": "Kulgeriherpeton ultimus",
+   "authority": "Skutschas et al., 2018",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Kulgeriherpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11175263,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Marmorerpeton_freemani",
+   "scientificName": "Marmorerpeton freemani",
+   "authority": "Evans et al., 1988",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Marmorerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8557034,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Marmorerpeton_kermacki",
+   "scientificName": "Marmorerpeton kermacki",
+   "authority": "Evans et al., 1988",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Marmorerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8642122,
+    "wikidata": "Q20718693",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Marmorerpeton_wakei",
+   "scientificName": "Marmorerpeton wakei",
+   "authority": "Jones et al., 2022",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Marmorerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11432485,
+    "wikidata": "Q113084606",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ukrainurus_hypsognathus",
+   "scientificName": "Ukrainurus hypsognathus",
+   "authority": "Vasilyan et al., 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Ukrainurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11147560,
+    "wikidata": "Q21406051",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Urupia_monstrosa",
+   "scientificName": "Urupia monstrosa",
+   "authority": "Skutschas & Krasnolutskii, 2011",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Unknown",
+    "genus": "Urupia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8697715,
+    "wikidata": "Q33494862",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Amblystoma_minshalli",
+   "scientificName": "Amblystoma minshalli",
+   "authority": "Tihen & Chantell, 1963",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Amblystoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9373568,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ambystoma_hibbardi",
+   "scientificName": "Ambystoma hibbardi",
+   "authority": "Tihen, 1955",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Amblystoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11171628,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ambystoma_kansense",
+   "scientificName": "Ambystoma kansense",
+   "authority": "Adams & Martin, 1929",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Amblystoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8785479,
+    "wikidata": "Q102037614",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "堪薩斯鈍口螈",
+    "zh-cn": "堪萨斯钝口螈",
+    "zh-hans": "堪萨斯钝口螈",
+    "zh-hant": "堪薩斯鈍口螈",
+    "zh-tw": "堪薩斯鈍口螈"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ambystoma_minshalli",
+   "scientificName": "Ambystoma minshalli",
+   "authority": "Tihen & Chantell, 1963",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Amblystoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964822,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ambystoma_tiheni",
+   "scientificName": "Ambystoma tiheni",
+   "authority": "Holman, 1968",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Amblystoma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11155126,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ambystomichnus_montanensis",
+   "scientificName": "Ambystomichnus montanensis",
+   "authority": "Gilmore, 1928",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Ambystomichnus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11142830,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Amphitriton_brevis",
+   "scientificName": "Amphitriton brevis",
+   "authority": "Rogers, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Amphitriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11122977,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Bargmannia_wettsteini",
+   "scientificName": "Bargmannia wettsteini",
+   "authority": "Herre, 1955",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Bargmannia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11131885,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chrysotriton_tiheni",
+   "scientificName": "Chrysotriton tiheni",
+   "authority": "Estes, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Chrysotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8456644,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Dicamptodon_antiquus",
+   "scientificName": "Dicamptodon antiquus",
+   "authority": "Naylor & Fox, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Dicamptodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8661972,
+    "wikidata": "Q130225566",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Geyeriella_mertensi",
+   "scientificName": "Geyeriella mertensi",
+   "authority": "Herre, 1950",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Geyeriella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11194823,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Wolterstorffiella_wiggeri",
+   "scientificName": "Wolterstorffiella wiggeri",
+   "authority": "Herre, 1950",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Ambystomatidae",
+    "genus": "Wolterstorffiella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11175091,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Amphiuma_jepseni",
+   "scientificName": "Amphiuma jepseni",
+   "authority": "Estes, 1969",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Amphiumidae",
+    "genus": "Amphiuma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8650099,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Paleoamphiuma_tetradactylum",
+   "scientificName": "Paleoamphiuma tetradactylum",
+   "authority": "Rieppel & Grande, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Amphiumidae",
+    "genus": "Paleoamphiuma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964857,
+    "wikidata": "Q20718960",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Piceoerpeton_naylori",
+   "scientificName": "Piceoerpeton naylori",
+   "authority": "Gardner, 2012",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Amphiumidae",
+    "genus": "Piceoerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8629953,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Piceoerpeton_willwoodensis",
+   "scientificName": "Piceoerpeton willwoodensis",
+   "authority": "Meszoely, 1967",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Amphiumidae",
+    "genus": "Piceoerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8967583,
+    "wikidata": "Q20719058",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Piceoerpeton willwoodense"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Proamphiuma_cretacea",
+   "scientificName": "Proamphiuma cretacea",
+   "authority": "Estes, 1969",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Amphiumidae",
+    "genus": "Proamphiuma"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8446485,
+    "wikidata": "Q20719107",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Batrachosauroides_dissimulans",
+   "scientificName": "Batrachosauroides dissimulans",
+   "authority": "Taylor & Hesse, 1943",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Batrachosauroides"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964838,
+    "wikidata": "Q20717140",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Batrachosauroides_gotoi",
+   "scientificName": "Batrachosauroides gotoi",
+   "authority": "Estes, 1969",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Batrachosauroides"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8645037,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Opisthotriton_gidleyi",
+   "scientificName": "Opisthotriton gidleyi",
+   "authority": "Sullivan, 1991",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Opisthotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8469685,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Opisthotriton_kayi",
+   "scientificName": "Opisthotriton kayi",
+   "authority": "Auffenberg, 1961",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Opisthotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964836,
+    "wikidata": "Q20718901",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Palaeoproteus_gallicus",
+   "scientificName": "Palaeoproteus gallicus",
+   "authority": "Estes et al., 1967",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Palaeoproteus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8594184,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Palaeoproteus_klatti",
+   "scientificName": "Palaeoproteus klatti",
+   "authority": "Herre, 1935",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Palaeoproteus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11211924,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Parrisia_neocesariensis",
+   "scientificName": "Parrisia neocesariensis",
+   "authority": "Denton & O'Neill, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Parrisia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964837,
+    "wikidata": "Q20719011",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Peratosauroides_problematica",
+   "scientificName": "Peratosauroides problematica",
+   "authority": "Naylor, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Batrachosauroididae",
+    "genus": "Peratosauroides"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9053304,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Andrias_bohemicus",
+   "scientificName": "Andrias bohemicus",
+   "authority": "Laube, 1897",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Andrias"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964852,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Andrias_scheuchzeri",
+   "scientificName": "Andrias scheuchzeri",
+   "authority": "(Tschudi, 1837)",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Andrias"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8502387,
+    "wikidata": "Q134989",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Andrias tschudi",
+    "Cryptobranchus scheuchzeri"
+   ],
+   "names": {
+    "he": "סלמנדרת שויכצרי",
+    "nl": "Homo diluvii testis et theoskopos",
+    "zh": "薛氏鲵",
+    "zh-cn": "薛氏鲵",
+    "zh-tw": "薛氏鯢"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Aviturus_exsecratus",
+   "scientificName": "Aviturus exsecratus",
+   "authority": "Gubin, 1991",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Aviturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8474080,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Ulanurus fractus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chunerpeton_tianyiensis",
+   "scientificName": "Chunerpeton tianyiensis",
+   "authority": "Gao & Shubin, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Chunerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964856,
+    "wikidata": "Q5116269",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "es": "Chunerpeton",
+    "fi": "Chunerpeton",
+    "fr": "Chunerpeton",
+    "ja": "チュネルペトン",
+    "nl": "Chunerpeton",
+    "pt": "Chunerpeton",
+    "zh": "天义初螈",
+    "zh-cn": "天义初螈",
+    "zh-hans": "天义初螈"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Cryptobranchus_saskatchewanensis",
+   "scientificName": "Cryptobranchus saskatchewanensis",
+   "authority": "Naylor, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Cryptobranchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964850,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eoscapherpeton_asiaticum",
+   "scientificName": "Eoscapherpeton asiaticum",
+   "authority": "Nessov, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Eoscapherpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8649697,
+    "wikidata": "Q20717943",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Mynbulakia surgayi"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eoscapherpeton_superum",
+   "scientificName": "Eoscapherpeton superum",
+   "authority": "Nessov, 1997",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Eoscapherpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8549976,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Plicagnathus_matthewi",
+   "scientificName": "Plicagnathus matthewi",
+   "authority": "(Cook, 1917)",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Andrias"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9248222,
+    "wikidata": "Q113647995",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Andrias matthewi",
+    "Cryptobranchus matthewi",
+    "Cryptobranchus mccalli"
+   ],
+   "names": {
+    "he": "סלמנדרת מתאו"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Zaissanurus_beliajevae",
+   "scientificName": "Zaissanurus beliajevae",
+   "authority": "Chernov, 1959",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Cryptobranchidae",
+    "genus": "Zaissanurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11157943,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Karaurus_sharovi",
+   "scientificName": "Karaurus sharovi",
+   "authority": "Ivachnenko, 1978",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Karauridae",
+    "genus": "Karaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8690333,
+    "wikidata": "Q94874",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "ar": "ذو الرأس الذيلي",
+    "ca": "Karaurus",
+    "es": "Karaurus",
+    "fi": "Karaurus",
+    "fr": "Karaurus",
+    "ja": "カラウルス",
+    "mn": "Караурус",
+    "nl": "Karaurus",
+    "oc": "Karaurus",
+    "pl": "Karaurus",
+    "ru": "Караурус",
+    "sv": "Karaurus",
+    "tr": "Karaurus",
+    "uk": "Караурус"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kokartus_honorarius",
+   "scientificName": "Kokartus honorarius",
+   "authority": "Nessov, 1988",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Karauridae",
+    "genus": "Kokartus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964864,
+    "wikidata": "Q6426564",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "es": "Kokartus",
+    "nl": "Kokartus"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Noterpeton_bolivianum",
+   "scientificName": "Noterpeton bolivianum",
+   "authority": "Rage et al., 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Noterpetontidae",
+    "genus": "Noterpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964849,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Palaeoplethodon_hispaniolae",
+   "scientificName": "Palaeoplethodon hispaniolae",
+   "authority": "Poinar & Wake, 2015",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Plethodontidae",
+    "genus": "Palaeoplethodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11374052,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Prosiren_elinorae",
+   "scientificName": "Prosiren elinorae",
+   "authority": "Goin & Auffenberg, 1958",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Prosirenidae",
+    "genus": "Prosiren"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8634974,
+    "wikidata": "Q20719133",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Ramonellus_longispinus",
+   "scientificName": "Ramonellus longispinus",
+   "authority": "Nevo & Estes, 1969",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Prosirenidae",
+    "genus": "Ramonellus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964845,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Euronecturus_grogu",
+   "scientificName": "Euronecturus grogu",
+   "authority": "Macaluso, Villa & Mörs, 2021",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Euronecturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11710108,
+    "wikidata": "Q122738211",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Mioproteus_caucasicus",
+   "scientificName": "Mioproteus caucasicus",
+   "authority": "Estes & Darevsky, 1978",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Mioproteus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11208405,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Mioproteus_gardneri",
+   "scientificName": "Mioproteus gardneri",
+   "authority": "Venczel & Codrea, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Mioproteus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11124109,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Necturus_krausei",
+   "scientificName": "Necturus krausei",
+   "authority": "Naylor, 1978",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Necturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964839,
+    "wikidata": "Q65063479",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Orthophyia_longa",
+   "scientificName": "Orthophyia longa",
+   "authority": "Meyer, 1845",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Orthophyia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11182730,
+    "wikidata": "Q53442626",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Paranecturus_garbanii",
+   "scientificName": "Paranecturus garbanii",
+   "authority": "DeMar, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Paranecturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8561049,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Proteus_bavaricus",
+   "scientificName": "Proteus bavaricus",
+   "authority": "Brunner, 1956",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Proteidae",
+    "genus": "Proteus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11176194,
+    "wikidata": "Q121358731",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Archaeotriton_basalticus",
+   "scientificName": "Archaeotriton basalticus",
+   "authority": "Meyer, 1859",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Archaeotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11141042,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Bishara_backa",
+   "scientificName": "Bishara backa",
+   "authority": "Nessov, 1997",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Bishara"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964827,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Brachycormus_noachius",
+   "scientificName": "Brachycormus noachius",
+   "authority": "Goldfuss, 1831",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Brachycormus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11133675,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chelotriton_ogygius",
+   "scientificName": "Chelotriton ogygius",
+   "authority": "Goldfuss, 1831",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Chelotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11193055,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chelotriton_paradoxus",
+   "scientificName": "Chelotriton paradoxus",
+   "authority": "Pomel, 1853",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Chelotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964829,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chelotriton_robustus",
+   "scientificName": "Chelotriton robustus",
+   "authority": "Westphal, 1979",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Chelotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11197961,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Chioglossa_meini",
+   "scientificName": "Chioglossa meini",
+   "authority": "Estes & Hoffstetter, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Chioglossa"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11145925,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Koalliella_genzeli",
+   "scientificName": "Koalliella genzeli",
+   "authority": "Herre, 1950",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Koalliella"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11160799,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Megalotriton_filholi",
+   "scientificName": "Megalotriton filholi",
+   "authority": "Zittel, 1890",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Megalotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9267506,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Megalotriton_portisi",
+   "scientificName": "Megalotriton portisi",
+   "authority": "De Stefano, 1903",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Megalotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9502854,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Notophthalmus_crassus",
+   "scientificName": "Notophthalmus crassus",
+   "authority": "Tihen, 1974",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Notophthalmus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 5935806,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Notophthalmus_robustus",
+   "scientificName": "Notophthalmus robustus",
+   "authority": "Estes, 1963",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Notophthalmus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8495632,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Notophthalmus_slaughteri",
+   "scientificName": "Notophthalmus slaughteri",
+   "authority": "Holman, 1966",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Notophthalmus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8497848,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Oligosemia_spinosa",
+   "scientificName": "Oligosemia spinosa",
+   "authority": "Longinos Navás, 1922",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Oligosemia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8572980,
+    "wikidata": "Q20718895",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Palaeopleurodeles_hauffi",
+   "scientificName": "Palaeopleurodeles hauffi",
+   "authority": "Herre, 1941",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Palaeopleurodeles"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11180761,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Palaeotaricha_oligocenica",
+   "scientificName": "Palaeotaricha oligocenica",
+   "authority": "(van Frank, 1955)",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Taricha"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9457056,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Taricha oligocenica"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Phosphotriton_sigei",
+   "scientificName": "Phosphotriton sigei",
+   "authority": "Tissier, Rage, Boistel, Fernandez, Pollet, Garcia & Laurin, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Phosphotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9531089,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Procynops_miocenicus",
+   "scientificName": "Procynops miocenicus",
+   "authority": "Young, 1965",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Procynops"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11150609,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Taricha_lindoei",
+   "scientificName": "Taricha lindoei",
+   "authority": "Naylor, 1979",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Taricha"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11188361,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Taricha_miocenica",
+   "scientificName": "Taricha miocenica",
+   "authority": "Tihen, 1974",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Taricha"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964830,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_lacasianum",
+   "scientificName": "Triturus lacasianum",
+   "authority": "Lartet, 1851",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11148658,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_megacephalus",
+   "scientificName": "Triturus megacephalus",
+   "authority": "Costa, 1864",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11206971,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_minimus",
+   "scientificName": "Triturus minimus",
+   "authority": "Giebel, 1847",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11168531,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_opalinus",
+   "scientificName": "Triturus opalinus",
+   "authority": "Meyer, 1851",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11158119,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_roehrsi",
+   "scientificName": "Triturus roehrsi",
+   "authority": "Herre, 1955",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8657282,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_sansaniense",
+   "scientificName": "Triturus sansaniense",
+   "authority": "Lartet, 1851",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11200690,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_schnaitheimi",
+   "scientificName": "Triturus schnaitheimi",
+   "authority": "Herre & Lunau, 1950",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11116540,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triturus_wintershofi",
+   "scientificName": "Triturus wintershofi",
+   "authority": "Lunau, 1950",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Triturus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11210317,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tylototriton_primigenius",
+   "scientificName": "Tylototriton primigenius",
+   "authority": "Noble, 1928",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Tylototriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964828,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Tylototriton_weigelti",
+   "scientificName": "Tylototriton weigelti",
+   "authority": "Herre, 1935",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Salamandridae",
+    "genus": "Tylototriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11138363,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Lisserpeton_bairdi",
+   "scientificName": "Lisserpeton bairdi",
+   "authority": "Estes, 1965",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Scapherpetontidae",
+    "genus": "Lisserpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964862,
+    "wikidata": "Q20718645",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Scapherpeton_tectum",
+   "scientificName": "Scapherpeton tectum",
+   "authority": "Cope, 1876",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Scapherpetontidae",
+    "genus": "Scapherpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964860,
+    "wikidata": "Q20719269",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Hemitrypus jordanianus",
+    "Scapherpeton excisum",
+    "Scapherpeton favosum",
+    "Scapherpeton laticolle"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Habrosaurus_dilatus",
+   "scientificName": "Habrosaurus dilatus",
+   "authority": "Gilmore, 1928",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Sirenidae",
+    "genus": "Habrosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964842,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Adelphesiren olivae"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Habrosaurus_prodilatus",
+   "scientificName": "Habrosaurus prodilatus",
+   "authority": "Gardner, 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Sirenidae",
+    "genus": "Habrosaurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8591740,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kababisha_humarensis",
+   "scientificName": "Kababisha humarensis",
+   "authority": "Evans et al., 1996",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Sirenidae",
+    "genus": "Kababisha"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8526934,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kababisha_sudanensis",
+   "scientificName": "Kababisha sudanensis",
+   "authority": "Evans et al., 1996",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Sirenidae",
+    "genus": "Kababisha"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8674834,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Pseudobranchus_robustus",
+   "scientificName": "Pseudobranchus robustus",
+   "authority": "Goin & Auffenberg, 1955",
+   "en": "dwarf siren",
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Sirenidae",
+    "genus": "Pseudobranchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964843,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {
+    "en": "dwarf siren"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Pseudobranchus_vetustus",
+   "scientificName": "Pseudobranchus vetustus",
+   "authority": "Goin & Auffenberg, 1955",
+   "en": "dwarf siren",
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Sirenidae",
+    "genus": "Pseudobranchus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8689900,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {
+    "en": "dwarf siren"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Prodesmodon_copei",
+   "scientificName": "Prodesmodon copei",
+   "authority": "Estes, 1964",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Triassuridae",
+    "genus": "Prodesmodon"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964846,
+    "wikidata": "Q20719117",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [
+    "Cuttysarkus mcnallyi"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triassurus_sixtelae",
+   "scientificName": "Triassurus sixtelae",
+   "authority": "Ivakhnenko, 1978",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Triassuridae",
+    "genus": "Triassurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8544499,
+    "wikidata": "Q17638891",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Balveherpeton_hoennetalensis",
+   "scientificName": "Balveherpeton hoennetalensis",
+   "authority": "Skutschas et al., 2020",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Balveherpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11687776,
+    "wikidata": "Q104518870",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Beiyanerpeton_jianpingensis",
+   "scientificName": "Beiyanerpeton jianpingensis",
+   "authority": "Gao & Shubin, 2012",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Beiyanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8480717,
+    "wikidata": "Q3282440",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "eo": "Beiyanerpeton",
+    "nl": "Beiyanerpeton",
+    "zh": "建平北燕螈",
+    "zh-cn": "建平北燕螈",
+    "zh-hans": "建平北燕螈"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Horezmia_gracile",
+   "scientificName": "Horezmia gracile",
+   "authority": "Nessov, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Horezmia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9301790,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Iridotriton_hechti",
+   "scientificName": "Iridotriton hechti",
+   "authority": "Evans et al., 2005",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Iridotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964835,
+    "wikidata": "Q20718480",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Jeholotriton_paradoxus",
+   "scientificName": "Jeholotriton paradoxus",
+   "authority": "Wang, 2000",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Jeholotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964823,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kiyatriton_krasnolutskii",
+   "scientificName": "Kiyatriton krasnolutskii",
+   "authority": "Skutschas, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Kiyatriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8845628,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Kiyatriton_leshchinskiyi",
+   "scientificName": "Kiyatriton leshchinskiyi",
+   "authority": "Averianov & Voronkevich, 2002",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Kiyatriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964847,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Laccotriton_subsolanus",
+   "scientificName": "Laccotriton subsolanus",
+   "authority": "Gao et al., 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Laccotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8637470,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Liaoxitriton_daohugouensis",
+   "scientificName": "Liaoxitriton daohugouensis",
+   "authority": "Wang, 2004",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Liaoxitriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8694715,
+    "wikidata": "Q129933641",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Liaoxitriton_zhongjiani",
+   "scientificName": "Liaoxitriton zhongjiani",
+   "authority": "Dong & Wang, 1998",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Liaoxitriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8484492,
+    "wikidata": "Q20718635",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Linglongtriton_daxishanensis",
+   "scientificName": "Linglongtriton daxishanensis",
+   "authority": "Jia & Gao, 2019",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Linglongtriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9879186,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Nesovtriton_mynbulakensis",
+   "scientificName": "Nesovtriton mynbulakensis",
+   "authority": "Skutschas, 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Nesovtriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8561426,
+    "wikidata": "Q20072328",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Nuominerpeton_aquilonaris",
+   "scientificName": "Nuominerpeton aquilonaris",
+   "authority": "Jia & Gao, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Nuominerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8759782,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Pangerpeton_sinensis",
+   "scientificName": "Pangerpeton sinensis",
+   "authority": "Wang & Evans, 2006",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Pangerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8531580,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Qinglongtriton_gangouensis",
+   "scientificName": "Qinglongtriton gangouensis",
+   "authority": "Jia & Gao, 2016",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Qinglongtriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8884413,
+    "wikidata": "Q121345034",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Regalerpeton_weichangensis",
+   "scientificName": "Regalerpeton weichangensis",
+   "authority": "Zhang et al., 2009",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Regalerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8599011,
+    "wikidata": "Q129937624",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Seminobatrachus_boltyschkensis",
+   "scientificName": "Seminobatrachus boltyschkensis",
+   "authority": "Skutschas & Gubin, 2012",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Seminobatrachus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8610627,
+    "wikidata": "Q21235307",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Sinerpeton_fengshanensis",
+   "scientificName": "Sinerpeton fengshanensis",
+   "authority": "Gao & Shubin, 2001",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Sinerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8484850,
+    "wikidata": "Q20719315",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Valdotriton_gracilis",
+   "scientificName": "Valdotriton gracilis",
+   "authority": "Evans & Milner, 1996",
+   "en": null,
+   "taxonomy": {
+    "order": "Caudata",
+    "family": "Urodeles",
+    "genus": "Valdotriton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964833,
+    "wikidata": "Q20719526",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  }
+ ]
+}

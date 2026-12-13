@@ -1,0 +1,138 @@
+{
+ "species": 12616,
+ "fossil_species_set_aside": 1884,
+ "families": 251,
+ "genera": 2522,
+ "gbif_only": 969,
+ "with_wikidata": 11637,
+ "with_english_name": 11386,
+ "with_inaturalist_id": 10866,
+ "with_appearance_data": 10966,
+ "with_looks_note": 10965,
+ "appearance_fields_filled": {
+  "massG": 10965,
+  "lengthCm": 8,
+  "colors": 14,
+  "beakLengthCulmenMm": 10935,
+  "beakLengthNaresMm": 10935,
+  "beakWidthMm": 10935,
+  "beakDepthMm": 10935,
+  "wingLengthMm": 10935,
+  "tailLengthMm": 10935,
+  "tarsusLengthMm": 10935,
+  "habitat": 10839,
+  "trophicNiche": 10925,
+  "traitsInferred": 10935
+ },
+ "appearance_from": {
+  "avonet": 10935,
+  "wikidata": 52
+ },
+ "languages": 370,
+ "top_languages": [
+  [
+   "en",
+   11386
+  ],
+  [
+   "sv",
+   10897
+  ],
+  [
+   "pl",
+   10516
+  ],
+  [
+   "nb",
+   10507
+  ],
+  [
+   "sk",
+   10478
+  ],
+  [
+   "da",
+   10119
+  ],
+  [
+   "ja",
+   9856
+  ],
+  [
+   "cs",
+   9806
+  ],
+  [
+   "fi",
+   9784
+  ],
+  [
+   "cy",
+   9014
+  ],
+  [
+   "nl",
+   8977
+  ],
+  [
+   "ca",
+   8488
+  ],
+  [
+   "fa",
+   8398
+  ],
+  [
+   "fr",
+   7488
+  ],
+  [
+   "hu",
+   7164
+  ],
+  [
+   "nv",
+   6874
+  ],
+  [
+   "he",
+   6742
+  ],
+  [
+   "eo",
+   6094
+  ],
+  [
+   "zh",
+   5882
+  ],
+  [
+   "et",
+   5803
+  ]
+ ],
+ "iucn": {
+  "LC": 8502,
+  "none": 1731,
+  "NT": 941,
+  "VU": 657,
+  "EN": 368,
+  "CR": 207,
+  "EX": 160,
+  "DD": 41,
+  "EW": 5,
+  "NE": 4
+ },
+ "largest_families": {
+  "Psittacidae": 442,
+  "Tyrannidae": 438,
+  "Columbidae": 409,
+  "Muscicapidae": 408,
+  "Thraupidae": 395,
+  "Trochilidae": 381,
+  "Furnariidae": 342,
+  "Fringillidae": 309,
+  "Accipitridae": 282,
+  "Picidae": 271
+ }
+}

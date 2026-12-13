@@ -1,16 +1,28 @@
 {
- "species": 7697,
+ "species": 7659,
  "fossil_species_set_aside": 130,
- "families": 58,
- "genera": 465,
+ "families": 57,
+ "genera": 463,
+ "gbif_only": 130,
  "with_wikidata": 7503,
- "with_english_name": 6181,
+ "with_english_name": 6162,
  "with_inaturalist_id": 6836,
- "languages": 179,
+ "with_appearance_data": 4529,
+ "with_looks_note": 4529,
+ "appearance_fields_filled": {
+  "massG": 506,
+  "lengthCm": 4519,
+  "colors": 2
+ },
+ "appearance_from": {
+  "amphibio": 4528,
+  "wikidata": 2
+ },
+ "languages": 178,
  "top_languages": [
   [
    "en",
-   6181
+   6162
   ],
   [
    "nv",
@@ -21,16 +33,16 @@
    792
   ],
   [
-   "nl",
-   731
-  ],
-  [
    "zh-cn",
    713
   ],
   [
    "arz",
    711
+  ],
+  [
+   "nl",
+   682
   ],
   [
    "hi",
@@ -49,31 +61,23 @@
    342
   ],
   [
-   "vi",
-   334
-  ],
-  [
-   "bg",
-   298
-  ],
-  [
    "ta",
    289
   ],
   [
-   "ru",
-   265
+   "vi",
+   260
+  ],
+  [
+   "bg",
+   258
   ],
   [
    "fa",
    245
   ],
   [
-   "uk",
-   235
-  ],
-  [
-   "de",
+   "ru",
    230
   ],
   [
@@ -81,8 +85,16 @@
    219
   ],
   [
+   "uk",
+   203
+  ],
+  [
    "zh-hant",
    201
+  ],
+  [
+   "de",
+   187
   ],
   [
    "ja",
@@ -90,27 +102,27 @@
   ]
  ],
  "iucn": {
-  "LC": 3381,
-  "EN": 1024,
-  "DD": 819,
-  "VU": 704,
-  "none": 675,
-  "CR": 668,
-  "NT": 386,
-  "EX": 34,
+  "LC": 3395,
+  "EN": 1096,
+  "DD": 803,
+  "VU": 694,
+  "CR": 640,
+  "none": 610,
+  "NT": 382,
+  "EX": 33,
   "NE": 4,
   "EW": 2
  },
  "largest_families": {
-  "Craugastoridae": 913,
-  "Hylidae": 761,
-  "Microhylidae": 736,
-  "Bufonidae": 655,
-  "Rhacophoridae": 453,
-  "Ranidae": 447,
-  "Megophryidae": 283,
+  "Craugastoridae": 912,
+  "Hylidae": 759,
+  "Microhylidae": 728,
+  "Bufonidae": 649,
+  "Rhacophoridae": 451,
+  "Ranidae": 446,
+  "Megophryidae": 282,
   "Mantellidae": 265,
-  "Leptodactylidae": 241,
-  "Eleutherodactylidae": 238
+  "Leptodactylidae": 239,
+  "Eleutherodactylidae": 236
  }
 }

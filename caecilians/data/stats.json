@@ -1,0 +1,122 @@
+{
+ "species": 215,
+ "fossil_species_set_aside": 19,
+ "families": 11,
+ "genera": 33,
+ "gbif_only": 2,
+ "with_wikidata": 213,
+ "with_english_name": 191,
+ "with_inaturalist_id": 208,
+ "with_appearance_data": 0,
+ "with_looks_note": 0,
+ "appearance_fields_filled": {
+  "massG": 0,
+  "lengthCm": 0,
+  "colors": 0
+ },
+ "appearance_from": {},
+ "languages": 39,
+ "top_languages": [
+  [
+   "en",
+   191
+  ],
+  [
+   "nv",
+   26
+  ],
+  [
+   "hi",
+   24
+  ],
+  [
+   "arz",
+   23
+  ],
+  [
+   "te",
+   22
+  ],
+  [
+   "uk",
+   18
+  ],
+  [
+   "vi",
+   18
+  ],
+  [
+   "ta",
+   16
+  ],
+  [
+   "kn",
+   16
+  ],
+  [
+   "bg",
+   14
+  ],
+  [
+   "ml",
+   13
+  ],
+  [
+   "zh",
+   12
+  ],
+  [
+   "zh-cn",
+   12
+  ],
+  [
+   "nl",
+   10
+  ],
+  [
+   "zh-hans",
+   10
+  ],
+  [
+   "fa",
+   7
+  ],
+  [
+   "ru",
+   6
+  ],
+  [
+   "de",
+   6
+  ],
+  [
+   "cs",
+   6
+  ],
+  [
+   "id",
+   5
+  ]
+ ],
+ "iucn": {
+  "DD": 93,
+  "LC": 87,
+  "EN": 15,
+  "none": 8,
+  "NT": 4,
+  "CR": 4,
+  "VU": 4
+ },
+ "largest_families": {
+  "Ichthyophiidae": 57,
+  "Caeciliidae": 45,
+  "Siphonopidae": 27,
+  "Indotyphlidae": 24,
+  "Dermophiidae": 14,
+  "Typhlonectidae": 14,
+  "Rhinatrematidae": 13,
+  "Herpelidae": 10,
+  "Scolecomorphidae": 6,
+  "Chikilidae": 4
+ }
+}

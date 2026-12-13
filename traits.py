@@ -44,6 +44,10 @@ FIELDS = {
     "sharks": COMMON,
     "turtles": COMMON,
     "octopuses": COMMON,
+    "lizards-snakes": COMMON,
+    "crocodilians": COMMON,
+    "salamanders": COMMON,
+    "caecilians": COMMON,
 }
 TRAIT_SOURCE = {"birds": "avonet", "mammals": "elton", "frogs": "amphibio"}
 
@@ -302,7 +306,8 @@ def looks_note(group, a):
         if d:
             s += "; diet is mixed" if d == "mixed" else f"; eats mostly {d}"
         return s + "." + colour_text
-    if group == "octopuses":
+    kinds = {"frogs": ("frog", FROG_SIZES), "sharks": ("shark or ray", SHARK_SIZES), "turtles": ("turtle", TURTLE_SIZES)}
+    if group not in kinds:  # no size scale agreed for the group: state the numbers, no size word
         values = []
         if a.get("lengthCm"):
             values.append(f"reported length {_length_text(a['lengthCm'])}")
@@ -311,8 +316,7 @@ def looks_note(group, a):
         if colors:
             values.append("recorded colour " + ", ".join(colors))
         return (", ".join(values).capitalize() + ".") if values else None
-    kind = {"frogs": ("frog", FROG_SIZES), "sharks": ("shark or ray", SHARK_SIZES),
-            "turtles": ("turtle", TURTLE_SIZES)}[group]
+    kind = kinds[group]
     length, mass = a.get("lengthCm"), a.get("massG")
     if not (length or mass):
         return ("Colour per Wikidata: " + ", ".join(colors) + ".") if colors else None

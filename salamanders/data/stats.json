@@ -1,0 +1,124 @@
+{
+ "species": 795,
+ "fossil_species_set_aside": 117,
+ "families": 9,
+ "genera": 72,
+ "gbif_only": 6,
+ "with_wikidata": 786,
+ "with_english_name": 774,
+ "with_inaturalist_id": 730,
+ "with_appearance_data": 1,
+ "with_looks_note": 1,
+ "appearance_fields_filled": {
+  "massG": 1,
+  "lengthCm": 1,
+  "colors": 0
+ },
+ "appearance_from": {
+  "wikidata": 1
+ },
+ "languages": 128,
+ "top_languages": [
+  [
+   "en",
+   774
+  ],
+  [
+   "nl",
+   302
+  ],
+  [
+   "nv",
+   200
+  ],
+  [
+   "zh",
+   156
+  ],
+  [
+   "vi",
+   144
+  ],
+  [
+   "zh-cn",
+   137
+  ],
+  [
+   "arz",
+   135
+  ],
+  [
+   "uk",
+   129
+  ],
+  [
+   "bg",
+   118
+  ],
+  [
+   "zh-hans",
+   117
+  ],
+  [
+   "ja",
+   97
+  ],
+  [
+   "ru",
+   93
+  ],
+  [
+   "hi",
+   88
+  ],
+  [
+   "de",
+   77
+  ],
+  [
+   "sv",
+   72
+  ],
+  [
+   "fa",
+   61
+  ],
+  [
+   "pl",
+   46
+  ],
+  [
+   "zh-tw",
+   46
+  ],
+  [
+   "zh-hant",
+   40
+  ],
+  [
+   "ar",
+   36
+  ]
+ ],
+ "iucn": {
+  "LC": 218,
+  "EN": 183,
+  "CR": 129,
+  "VU": 106,
+  "NT": 68,
+  "DD": 47,
+  "none": 42,
+  "EX": 2
+ },
+ "largest_families": {
+  "Plethodontidae": 500,
+  "Salamandridae": 136,
+  "Hynobiidae": 93,
+  "Ambystomatidae": 37,
+  "Proteidae": 12,
+  "Sirenidae": 6,
+  "Cryptobranchidae": 4,
+  "Rhyacotritonidae": 4,
+  "Amphiumidae": 3
+ }
+}

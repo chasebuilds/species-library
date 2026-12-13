@@ -81,7 +81,11 @@ const DATA = __DATA__;
 const NAMES = {frogs:["Frogs and toads","Order Anura. Size class drives the drawing."], birds:["Birds","Class Aves. Beak, wing, tail and leg proportions come from AVONET where measured."],
   mammals:["Mammals","Class Mammalia. Body size from EltonTraits."], sharks:["Sharks and rays","Class Elasmobranchii. Body length from Wikidata where listed."],
   turtles:["Turtles and tortoises","Order Testudines. Shell size from Wikidata where listed."],
-  octopuses:["Octopuses","Order Octopoda. Stylized portraits use a shared eight-arm outline."]};
+  octopuses:["Octopuses","Order Octopoda. Stylized portraits use a shared eight-arm outline."],
+  "lizards-snakes":["Lizards and snakes","Squamata. One coiled outline for snakes and limbless families, one four-legged outline for the rest."],
+  crocodilians:["Crocodilians","Crocodylia. Shared outline; gharials get a thin snout."],
+  salamanders:["Salamanders and newts","Order Caudata. Shared outline."],
+  caecilians:["Caecilians","Order Gymnophiona. Shared ringed, limbless outline."]};
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let group = Object.keys(NAMES).find(g => DATA.some(d => d.g === g));

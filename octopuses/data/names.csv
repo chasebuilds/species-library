@@ -55,53 +55,16 @@ Argonauta_argo,Argonauta argo,lt,Argonautas
 Argonauta_argo,Argonauta argo,nb,Papirbåt
 Argonauta_argo,Argonauta argo,pl,Żeglarek argo
 Argonauta_argo,Argonauta argo,pt,Argonauta
-Argonauta_argo,Argonauta argo,sr,Argonaut argo
 Argonauta_argo,Argonauta argo,tr,Argonot
 Argonauta_argo,Argonauta argo,zh,扁船蛸
 Argonauta_argo,Argonauta argo,zh-tw,船蛸
-Argonauta_hians,Argonauta hians,ceb,Argonauta böttgeri
 Argonauta_hians,Argonauta hians,en,winged argonaut
 Argonauta_hians,Argonauta hians,ja,タコブネ
 Argonauta_hians,Argonauta hians,ko,집낙지
-Argonauta_hians,Argonauta hians,sv,Argonauta böttgeri
-Argonauta_hians,Argonauta hians,war,Argonauta böttgeri
 Argonauta_hians,Argonauta hians,zh,闊船蛸
 Argonauta_hians,Argonauta hians,zh-tw,闊船蛸
-Argonauta_nodosus,Argonauta nodosus,an,Argonauta nodosa
 Argonauta_nodosus,Argonauta nodosus,ar,عنقريط ذو عقد
-Argonauta_nodosus,Argonauta nodosus,ast,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,bg,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ca,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ceb,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,de,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,en,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,eo,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,es,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,eu,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ext,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,fi,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,fr,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ga,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,gl,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ia,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ie,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,io,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,it,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,la,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,mul,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,nl,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,oc,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,pl,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,pt,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,pt-br,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ro,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,ru,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,sq,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,sv,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,uk,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,vi,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,vo,Argonauta nodosa
-Argonauta_nodosus,Argonauta nodosus,war,Argonauta nodosa
+Argonauta_nodosus,Argonauta nodosus,en,knobby argonaut
 Argonauta_nouryi,Argonauta nouryi,en,rough-keeled argonaut
 Argonauta_nouryi,Argonauta nouryi,zh,諾氏船蛸
 Bathypolypus_arcticus,Bathypolypus arcticus,en,North Atlantic Octopus
@@ -225,11 +188,8 @@ Enteroctopus_magnificus,Enteroctopus magnificus,en,giant octopus
 Enteroctopus_magnificus,Enteroctopus magnificus,zh,庄严肠腕蛸
 Enteroctopus_magnificus,Enteroctopus magnificus,zh-cn,庄严肠腕蛸
 Enteroctopus_magnificus,Enteroctopus magnificus,zh-hans,庄严肠腕蛸
-Enteroctopus_megalocyathus,Enteroctopus megalocyathus,ceb,Enteroctopus membranaceus
 Enteroctopus_megalocyathus,Enteroctopus megalocyathus,en,Red Octopus
 Enteroctopus_megalocyathus,Enteroctopus megalocyathus,fa,هشتپای سرخ جنوبی
-Enteroctopus_megalocyathus,Enteroctopus megalocyathus,sv,Enteroctopus membranaceus
-Enteroctopus_megalocyathus,Enteroctopus megalocyathus,war,Enteroctopus membranaceus
 Enteroctopus_megalocyathus,Enteroctopus megalocyathus,zh,红色肠腕蛸
 Enteroctopus_megalocyathus,Enteroctopus megalocyathus,zh-cn,红色肠腕蛸
 Enteroctopus_megalocyathus,Enteroctopus megalocyathus,zh-hans,红色肠腕蛸
@@ -643,7 +603,6 @@ Hapalochlaena_fasciata,Hapalochlaena fasciata,arz,اخطبوط ازرق الحل
 Hapalochlaena_fasciata,Hapalochlaena fasciata,azb,هاپالوچلانا فاسکیاتا
 Hapalochlaena_fasciata,Hapalochlaena fasciata,cs,chobotnice pruhovaná
 Hapalochlaena_fasciata,Hapalochlaena fasciata,en,Blue-lined octopus
-Hapalochlaena_fasciata,Hapalochlaena fasciata,it,Hapalochaena fasciata
 Hapalochlaena_fasciata,Hapalochlaena fasciata,ko,파란선문어
 Hapalochlaena_fasciata,Hapalochlaena fasciata,vi,Bạch tuộc viền xanh
 Hapalochlaena_fasciata,Hapalochlaena fasciata,zh,藍紋章魚
@@ -671,12 +630,10 @@ Hapalochlaena_maculosa,Hapalochlaena maculosa,azb,گونئی ماوی هالکا
 Hapalochlaena_maculosa,Hapalochlaena maculosa,cs,chobotnice skvrnitá
 Hapalochlaena_maculosa,Hapalochlaena maculosa,da,Blåringet blæksprutte
 Hapalochlaena_maculosa,Hapalochlaena maculosa,en,Southern blue-ringed octopus
-Hapalochlaena_maculosa,Hapalochlaena maculosa,es,Hapalochaena maculosa
 Hapalochlaena_maculosa,Hapalochlaena maculosa,fi,sinitäplätursas
 Hapalochlaena_maculosa,Hapalochlaena maculosa,fr,Pieuvre aux anneaux bleus
 Hapalochlaena_maculosa,Hapalochlaena maculosa,he,תמנון כחול-טבעות דרומי
 Hapalochlaena_maculosa,Hapalochlaena maculosa,id,Gurita cincin biru selatan
-Hapalochlaena_maculosa,Hapalochlaena maculosa,it,Hapalochaena maculosa
 Hapalochlaena_maculosa,Hapalochlaena maculosa,lt,Mėlynžiedis aštuonkojis
 Hapalochlaena_maculosa,Hapalochlaena maculosa,pt,Polvo-de-anéis-azuis
 Hapalochlaena_maculosa,Hapalochlaena maculosa,th,หมึกสายวงน้ำเงินใต้
@@ -702,7 +659,7 @@ Macroctopus_maorum,Macroctopus maorum,ko,마오리문어
 Macroctopus_maorum,Macroctopus maorum,zh,毛利蛸
 Macroctopus_maorum,Macroctopus maorum,zh-cn,毛利蛸
 Macroctopus_maorum,Macroctopus maorum,zh-hans,毛利蛸
-Macrotritopus_defilippi,Macrotritopus defilippi,en,Longarm Octopus
+Macrotritopus_defilippi,Macrotritopus defilippi,en,lilliput longarm octopus
 Macrotritopus_defilippi,Macrotritopus defilippi,ja,アトランティック・ロングアーム・オクトパス
 Macrotritopus_defilippi,Macrotritopus defilippi,zh,大西洋长腕蛸
 Macrotritopus_defilippi,Macrotritopus defilippi,zh-cn,大西洋长腕蛸
@@ -733,7 +690,7 @@ Octopus_berrima,Octopus berrima,en,Southern Keeled Octopus
 Octopus_berrima,Octopus berrima,zh,南方脊蛸
 Octopus_berrima,Octopus berrima,zh-cn,南方脊蛸
 Octopus_berrima,Octopus berrima,zh-hans,南方脊蛸
-Octopus_bimaculatus,Octopus bimaculatus,en,two-spotted octopus
+Octopus_bimaculatus,Octopus bimaculatus,en,California two-spot octopus
 Octopus_bimaculatus,Octopus bimaculatus,zh,双斑蛸
 Octopus_bimaculatus,Octopus bimaculatus,zh-cn,双斑蛸
 Octopus_bimaculatus,Octopus bimaculatus,zh-hans,双斑蛸
@@ -814,7 +771,7 @@ Octopus_hubbsorum,Octopus hubbsorum,en,Hubbs' Octopus
 Octopus_hubbsorum,Octopus hubbsorum,zh,哈勃氏蛸
 Octopus_hubbsorum,Octopus hubbsorum,zh-cn,哈勃氏蛸
 Octopus_hubbsorum,Octopus hubbsorum,zh-hans,哈勃氏蛸
-Octopus_hummelincki,Octopus hummelincki,en,bumblebee two-spot octopus
+Octopus_hummelincki,Octopus hummelincki,en,Caribbean two-spot octopus
 Octopus_hummelincki,Octopus hummelincki,zh,大黄蜂蛸
 Octopus_hummelincki,Octopus hummelincki,zh-cn,大黄蜂蛸
 Octopus_hummelincki,Octopus hummelincki,zh-hans,大黄蜂蛸
@@ -886,7 +843,7 @@ Octopus_ochotensis,Octopus ochotensis,en,Okhotsk octopus
 Octopus_ochotensis,Octopus ochotensis,zh,奥绍特蛸
 Octopus_ochotensis,Octopus ochotensis,zh-cn,奥绍特蛸
 Octopus_ochotensis,Octopus ochotensis,zh-hans,奥绍特蛸
-Octopus_oculifer,Octopus oculifer,en,Galapogos octopus
+Octopus_oculifer,Octopus oculifer,en,reef octopus
 Octopus_oculifer,Octopus oculifer,zh,加拉帕戈斯蛸
 Octopus_oculifer,Octopus oculifer,zh-cn,加拉帕戈斯蛸
 Octopus_oculifer,Octopus oculifer,zh-hans,加拉帕戈斯蛸
@@ -1093,39 +1050,6 @@ Robsonella_campbelli,Robsonella campbelli,en,Campbell's Octopus
 Robsonella_campbelli,Robsonella campbelli,zh,坎氏蛸
 Robsonella_campbelli,Robsonella campbelli,zh-cn,坎氏蛸
 Robsonella_campbelli,Robsonella campbelli,zh-hans,坎氏蛸
-Robsonella_fontaniana,Robsonella fontaniana,an,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ast,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,bg,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ca,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ceb,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,de,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,en,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,eo,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,es,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,eu,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ext,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,fi,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,fr,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ga,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,gl,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ia,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ie,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,io,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,it,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,la,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,mul,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,nl,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,oc,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,pl,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,pt,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,pt-br,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ro,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,ru,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,sq,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,uk,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,vi,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,vo,Robsonella fontanianus
-Robsonella_fontaniana,Robsonella fontaniana,war,Robsonella fontanianus
 Robsonella_huttoni,Robsonella huttoni,en,Midget Octopus
 Robsonella_huttoni,Robsonella huttoni,zh,亚氏蛸
 Robsonella_huttoni,Robsonella huttoni,zh-cn,亚氏蛸
@@ -1177,7 +1101,7 @@ Wunderpus_photogenicus,Wunderpus photogenicus,he,תמנון וונדרפוס
 Wunderpus_photogenicus,Wunderpus photogenicus,hi,वंडरपस फोटोजेनिकस
 Wunderpus_photogenicus,Wunderpus photogenicus,th,หมึกสายมหัศจรรย์
 Wunderpus_photogenicus,Wunderpus photogenicus,zh,斑馬章魚
-Ocythoe_tuberculata,Ocythoe tuberculata,en,tuberculate pelagic octopus
+Ocythoe_tuberculata,Ocythoe tuberculata,en,Football octopus
 Ocythoe_tuberculata,Ocythoe tuberculata,fa,هشتپای زگیلدار آبهای آزاد
 Ocythoe_tuberculata,Ocythoe tuberculata,hr,Mujača
 Ocythoe_tuberculata,Ocythoe tuberculata,ja,アミダコ

@@ -1,0 +1,676 @@
+{
+ "animal": "caecilians",
+ "title": "Caecilians (order Gymnophiona)",
+ "built": "2026-12-13",
+ "sources": {
+  "checklist": "GBIF Backbone Taxonomy, taxon 775 (https://www.gbif.org/species/775)",
+  "names_and_ids": "Wikidata (CC0), matched by GBIF ID (P846) and scientific name (P225), synonyms included",
+  "appearance": {
+   "wikidata": {
+    "name": "Wikidata (properties P2067 mass, P2043 length, P462 colour)",
+    "license": "CC0 1.0",
+    "url": "https://www.wikidata.org/"
+   }
+  }
+ },
+ "count": 19,
+ "species": [
+  {
+   "id": "Rubricacaecilia_monbaroni",
+   "scientificName": "Rubricacaecilia monbaroni",
+   "authority": "Evans & Sigogneau-Russell, 2001",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Unknown",
+    "genus": "Rubricacaecilia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8647194,
+    "wikidata": "Q3942171",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_arthridion",
+   "scientificName": "Albanerpeton arthridion",
+   "authority": "Fox & Naylor, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964719,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_cifellii",
+   "scientificName": "Albanerpeton cifellii",
+   "authority": "Gardner, 1999",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8600073,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_galaktion",
+   "scientificName": "Albanerpeton galaktion",
+   "authority": "Fox & Naylor, 1982",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964717,
+    "wikidata": "Q52413112",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_gracilis",
+   "scientificName": "Albanerpeton gracilis",
+   "authority": "Gardner, 2000",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8548580,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Albanerpeton gracile"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_inexpectatum",
+   "scientificName": "Albanerpeton inexpectatum",
+   "authority": "Estes & Hoffstetter, 1976",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964720,
+    "wikidata": "Q20716927",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_nexuosus",
+   "scientificName": "Albanerpeton nexuosus",
+   "authority": "Estes, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 4964718,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Albanerpeton_pannonicum",
+   "scientificName": "Albanerpeton pannonicum",
+   "authority": "Venczel & Gardner, 2005",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Albanerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8597580,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Anoualerpeton_priscus",
+   "scientificName": "Anoualerpeton priscus",
+   "authority": "Gardner et al., 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Anoualerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8569602,
+    "wikidata": "Q41162589",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Anoualerpeton_unicus",
+   "scientificName": "Anoualerpeton unicus",
+   "authority": "Gardner et al., 2003",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Anoualerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8628924,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Celtedens_ibericus",
+   "scientificName": "Celtedens ibericus",
+   "authority": "McGowan & Evans, 1995",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Celtedens"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8518994,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Nukusurus_insuetus",
+   "scientificName": "Nukusurus insuetus",
+   "authority": "Nessov, 1981",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Nukusurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8550996,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Nukusurus_sodalis",
+   "scientificName": "Nukusurus sodalis",
+   "authority": "Nessov, 1997",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Nukusurus"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8648616,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Shirerpeton_isajii",
+   "scientificName": "Shirerpeton isajii",
+   "authority": "Matsumoto & Evans, 2018",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Shirerpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9426109,
+    "wikidata": "Q52658847",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Triton_megacephalus",
+   "scientificName": "Triton megacephalus",
+   "authority": "(Costa, 1864)",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Celtedens"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 9308190,
+    "wikidata": null,
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": true,
+   "synonyms": [
+    "Albanerpeton megacephalus",
+    "Celtedens megacephalus"
+   ],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Wesserpeton_evansae",
+   "scientificName": "Wesserpeton evansae",
+   "authority": "Sweetman & Gardner, 2013",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Wesserpeton"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8651205,
+    "wikidata": "Q13409564",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "fa": "وسکسخزنده"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Yaksha_perettii",
+   "scientificName": "Yaksha perettii",
+   "authority": "Daza, Stanley, Bolet, Bauer, Arias, Čerňanský, Bevitt, Wagner & Evans, 2020",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Albanerpetontidae",
+    "genus": "Yaksha"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 11201399,
+    "wikidata": "Q101227193",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {
+    "zh": "佩氏夜叉螈",
+    "zh-hant": "佩氏夜叉螈",
+    "zh-tw": "佩氏夜叉螈"
+   },
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Apodops_pricei",
+   "scientificName": "Apodops pricei",
+   "authority": "Estes & Wake, 1972",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Caeciliidae",
+    "genus": "Apodops"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8699979,
+    "wikidata": "Q20717032",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  },
+  {
+   "id": "Eocaecilia_micropodia",
+   "scientificName": "Eocaecilia micropodia",
+   "authority": "Jenkins & Walsh, 1993",
+   "en": null,
+   "taxonomy": {
+    "order": "Gymnophiona",
+    "family": "Eocaeciliaidae",
+    "genus": "Eocaecilia"
+   },
+   "iucnStatus": null,
+   "extinctionStatus": null,
+   "ids": {
+    "gbif": 8488930,
+    "wikidata": "Q18822506",
+    "inaturalist": null,
+    "iucn": null,
+    "amphibiaweb": null,
+    "ncbi": null,
+    "eol": null
+   },
+   "gbifOnly": false,
+   "synonyms": [],
+   "names": {},
+   "appearance": {
+    "massG": null,
+    "lengthCm": null,
+    "colors": null
+   },
+   "sources": [],
+   "looksNote": null,
+   "noteSource": null,
+   "sticker": null
+  }
+ ]
+}
