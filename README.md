@@ -15,6 +15,10 @@ The [octopus collection](octopuses/README.md) includes 377 species, names in 85 
 
 Browse 2025 adult butterfly and moth sightings by county and month in the [Kentucky flight calendar](butterflies-moths/kentucky-calendar/README.md).
 
+## American bullfrog food web
+
+[Browse cited feeding records](frogs/bullfrog-food-web/README.md) from GloBI in both directions.
+
 ## Build a group
 
 ```
