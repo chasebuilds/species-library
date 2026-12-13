@@ -19,6 +19,10 @@ Browse 2025 adult butterfly and moth sightings by county and month in the [Kentu
 
 [Browse cited feeding records](frogs/bullfrog-food-web/README.md) from GloBI in both directions.
 
+## Kentucky frog atlas
+
+[Explore county and month sightings](frogs/kentucky-atlas/README.md) using the frog collection.
+
 ## Build a group
 
 ```

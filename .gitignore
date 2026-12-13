@@ -2,3 +2,6 @@
 */raw/
 __pycache__/
 *.pyc
+
+/frogs/kentucky-atlas/gbif.json.gz
+/frogs/kentucky-atlas/atlas.sqlite

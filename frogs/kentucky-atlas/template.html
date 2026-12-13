@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kentucky frog atlas</title>
+<style>
+*{box-sizing:border-box}html{min-height:100%;background:#ede9d9 radial-gradient(ellipse at 85% 8%,#ccd8af,transparent 65%) fixed}
+body{color:#26382a;font:1rem/1.55 'Segoe UI',sans-serif;margin:0 auto;max-width:56rem;padding:clamp(1rem,5vw,4rem)}
+h1{font:normal clamp(2.6rem,7vw,5rem)/1.08 Georgia,serif;margin:.6em 0 .25em}
+nav a,a{color:#285838}section{background:#fffdf4ac;border:1px solid #fff9;border-radius:1.4rem;padding:clamp(1rem,3vw,2rem);backdrop-filter:blur(14px)}
+.filters{display:flex;gap:1rem;flex-wrap:wrap}label{display:grid;gap:.3rem;font-weight:600}select{font:inherit;border:1px solid #8f9b83;border-radius:2rem;padding:.45rem 1rem;color:inherit;background:#fffdf6}
+details{border-top:1px solid #aab49e;padding:.8rem 0}summary{cursor:pointer}summary strong{font-size:1.1rem}small{display:block;color:#425440;margin-left:1.2rem}
+footer{font-size:.86rem;margin:1rem 0}dl{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem}dd{margin:0}
+</style>
+<nav><a href="../../gallery.html">Species Library</a></nav>
+<h1>Kentucky frog atlas</h1><p>Explore recorded sightings of frogs and toads by county and month.</p>
+<section><div class="filters"><label>County<select id="county"><option value="">All counties</option></select></label>
+<label>Month<select id="month"><option value="">All months</option></select></label></div>
+<p id="count" role="status"></p><div id="results"></div></section>
+<footer>Counts reflect submitted observations. A blank result can mean nobody reported a sighting.
+<br><a href="https://www.gbif.org/occurrence/search">GBIF occurrence records</a> · <span id="date"></span> · <a href="README.md">Sources and methods</a></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const data=JSON.parse(document.querySelector('#data').textContent);
+const county=document.querySelector('#county'), month=document.querySelector('#month');
+const element=(tag,text)=>{const node=document.createElement(tag);node.textContent=text;return node};
+for(const name of data.counties) county.add(new Option(name,name));
+for(let i=1;i<=12;i++) month.add(new Option(new Date(2020,i-1,1).toLocaleString('en',{month:'long'}),i));
+function render(){
+  const totals=new Map();
+  for(const [place,m,id,n,y] of data.rows){
+    if((county.value && place!==county.value)||(month.value && m!==Number(month.value))) continue;
+    const prev=totals.get(id)||[0,0];
+    totals.set(id,[prev[0]+n,Math.max(prev[1],y)]);
+  }
+  const results=document.querySelector('#results');results.replaceChildren();
+  let observations=0;
+  for(const [id,[n,y]] of [...totals].sort((a,b)=>b[1][0]-a[1][0])){
+    observations+=n;
+    const [common,scientific,names]=data.species[id];
+    const item=element('details',''), heading=element('summary','');
+    heading.append(element('strong',common||scientific),element('small',scientific+' · '+n.toLocaleString()+' sighting'+(n===1?'':'s')+' · latest '+y));
+    const dl=element('dl','');
+    for(const [lang,name] of Object.entries(names).sort()){
+      dl.append(element('dt',lang),element('dd',name));
+    }
+    const link=element('a','Species record on GBIF');link.href='https://www.gbif.org/species/'+id;
+    item.append(heading,link,dl);results.append(item);
+  }
+  document.querySelector('#count').textContent=totals.size ? totals.size+' species · '+observations.toLocaleString()+' observations' : 'No matching observations in this snapshot.';
+}
+county.onchange=render;month.onchange=render;document.querySelector('#date').textContent='Snapshot '+data.date;render();
+</script></html>
